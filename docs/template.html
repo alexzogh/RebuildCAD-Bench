@@ -6,12 +6,15 @@
 <header><b>◈ &nbsp; RebuildCAD Bench</b><a href="https://github.com/alexzogh/RebuildCAD-Bench">Source & test packs ↗</a></header>
 <main><h1>Reconstruction results</h1>
 <p>Explore the geometry and editable models each converter produced. All published runs here are self-reported. Automatic runs allow no operator corrections.</p>
-<nav><label>Dataset and tool<select id="tool"></select></label><label>Case selection<select id="filter"><option>All cases</option><option>STEP failures</option><option>STEP passed, native failed</option><option>Native passed</option></select></label></nav>
+<nav><label>Dataset and tool<select id="tool"></select></label><label>Case selection<select id="filter"><option>All cases</option><option>STEP failures</option><option>STEP passed, native failed</option><option>Native passed</option><option>Design intent differed</option><option>No unique mapping</option></select></label></nav>
 <p id="context"></p><section id="metrics" aria-live="polite"></section>
+<details id="intent"><summary>Did the right dimension change? &nbsp; 62 of 67 mapped cases matched</summary>
+<p>In a separate assisted test, each change had to match a specific edited reference. All five hollow elbows regenerated but kept wall thickness constant. The reference kept the bore constant. Another 28 cases lacked a unique supported mapping and five lacked passing native results.</p>
+<a href="https://github.com/alexzogh/RebuildCAD-Bench/blob/main/docs/mechanical100-semantic.json">Inspect the edit evidence</a></details>
 <h2>Runs with matching test settings</h2><aside><table><thead><tr><th>Application</th><th>STEP</th><th>Native</th><th>Edits</th></tr></thead><tbody id="compare"></tbody></table></aside>
 <p>Counts include missing outputs. Edit totals only cover exercised controls. The distance column shows the largest sampled deviation across both directions.</p>
 <nav><h2 id="count">Cases</h2><input id="search" type="search" placeholder="Search part or ID" aria-label="Search part or ID"></nav>
-<aside><table><thead><tr><th>Case</th><th>Design</th><th>STEP</th><th>Native</th><th>Edits</th><th><button id="sort">Max mm ↕</button></th><th>Seconds</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></aside>
+<aside><table><thead><tr><th>Case</th><th>Design</th><th>STEP</th><th>Native</th><th>Edits</th><th><button id="sort">Max mm ↕</button></th><th>Seconds</th><th>Status</th><th>Intent test</th></tr></thead><tbody id="rows"></tbody></table></aside>
 </main><footer><a href="https://github.com/alexzogh/RebuildCAD-Bench/blob/main/docs/PROTOCOL.md">Read the scoring rules ↗</a></footer>
 <script>
 const data=/*DATA*/[], el=id=>document.getElementById(id);
@@ -22,15 +25,17 @@ function stats(d){let sum=i=>d.rows.reduce((n,r)=>n+Number(r[i]),0),n=d.rows.len
 function ratio([a,b]){return b?a+' / '+b:'—'}
 function render(){
 let d=data[el('tool').selectedIndex];if(!d)return;
-let s=d.settings; el('context').textContent=[s.mode=='run'?'Automatic':'Assisted export','FreeCAD '+s.freecad,s.jobs+' workers','Pack '+s.pack.slice(0,12)].join('   ·   ');
+let s=d.settings;let hasIntent=d.rows.some(r=>r[9]);el('intent').hidden=!hasIntent;
+for(let option of [...el('filter').options].slice(4))option.disabled=!hasIntent;
+ el('context').textContent=[s.mode=='run'?'Automatic':'Assisted export','FreeCAD '+s.freecad,s.jobs+' workers','Pack '+s.pack.slice(0,12)].join('   ·   ');
 for(let id of ['metrics','rows','compare'])el(id).replaceChildren();
 stats(d).forEach(([a,b],i)=>{let panel=document.createElement('article'),num=document.createElement('strong'),bar=document.createElement('progress');panel.textContent=['STEP geometry','Native models','Signed edits'][i];num.textContent=ratio([a,b]);panel.append(num);if(b){bar.value=a;bar.max=b;bar.setAttribute('aria-label',panel.firstChild.textContent);panel.append(bar)}el('metrics').append(panel)});
 data.filter(x=>x.format==d.format&&JSON.stringify(x.settings)==JSON.stringify(s)).forEach(x=>row('compare',[x.tool,...stats(x).map(ratio)]));
-let list=d.rows.filter(r=>[true,!r[2],s.native&&r[2]&&!r[3],r[3]][el('filter').selectedIndex]&&r.slice(0,2).join(' ').toLowerCase().includes(el('search').value.toLowerCase()));
+let list=d.rows.filter(r=>[true,!r[2],s.native&&r[2]&&!r[3],r[3],r[9]=='fail',r[9]=='unmapped'][el('filter').selectedIndex]&&r.slice(0,2).join(' ').toLowerCase().includes(el('search').value.toLowerCase()));
 if(order)list.sort((a,b)=>order*((a[7]??-1)-(b[7]??-1)));
 el('count').textContent=list.length+' of '+d.rows.length+' cases';
 let flag=x=>x?'Pass':'Fail';
-for(let [id,name,step,native,ok,n,t,mm,status] of list)row('rows',[id,name,flag(step),s.native?flag(native):'—',ratio([ok,n]),mm?.toFixed(5)??'—',t?.toFixed(2)??'—',status]);
+for(let [id,name,step,native,ok,n,t,mm,status,intent] of list)row('rows',[id,name,flag(step),s.native?flag(native):'—',ratio([ok,n]),mm?.toFixed(5)??'—',t?.toFixed(2)??'—',status,intent??'-']);
 }
 el('tool').onchange=()=>{el('filter').selectedIndex=0;el('search').value='';render()};el('filter').onchange=el('search').oninput=render;el('sort').onclick=()=>{order=order===-1?1:-1;render()};render()
 </script></html>

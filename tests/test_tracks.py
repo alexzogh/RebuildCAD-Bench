@@ -10,12 +10,45 @@ import numpy as np
 import bench
 import dashboard
 import packs
+import semantic_batch
 import verify
 
 EXAMPLE = bench.HERE / "examples/stepsculpt-mechanical100.json"
 
 
 class Tracks(unittest.TestCase):
+    def test_semantic_mapping(self):
+        c = dict(control="hole_diameter", mm=12)
+        one = dict(original_mm=12, control="Dimensions.HoleDiameter")
+        other = dict(original_mm=12, control="Dimensions.OuterDiameter")
+        self.assertEqual(semantic_batch.choose(c, [one, one]), [one["control"]])
+        self.assertEqual(len(semantic_batch.choose(c, [one, other])), 2)
+        self.assertEqual(semantic_batch.choose(c, [dict(one, original_mm=12.3)]), [])
+        self.assertFalse(semantic_batch.choose(dict(control="depth", mm=12), [one]))
+
+    @unittest.skipUnless(os.getenv("CAD_PYTHON"), "Set CAD_PYTHON")
+    def test_scan_pairs(self):
+        with tempfile.TemporaryDirectory() as root:
+            folder = Path(root)
+            for group in ("models_cad", "models_reconst"):
+                (folder / group).mkdir()
+                for i in range(1, 31):
+                    (folder / group / f"obj_{i:06}.ply").write_text(
+                        "ply\nformat ascii 1.0\nelement vertex 3\nproperty float x\nproperty float y\nproperty float z\nelement face 1\nproperty list uchar int vertex_indices\nend_header\n0 0 0\n1 0 0\n0 1 0\n3 0 1 2\n"
+                    )
+            cmd = [
+                os.environ["CAD_PYTHON"],
+                bench.HERE / "measured.py",
+                folder,
+                folder / "paired",
+            ]
+            subprocess.run(cmd, check=True)
+            result = folder / "out.json"
+            subprocess.run(cmd + ["--outputs", folder, "--report", result], check=True)
+            rows = bench.read(result)["rows"]
+            self.assertEqual(len(rows), 30)
+            self.assertTrue(all(r["status"] == "missing" for r in rows))
+
     def test_degradation(self):
         x = np.arange(3000).reshape(-1, 3)
         y = packs.degrade(x, 19)

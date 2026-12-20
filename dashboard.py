@@ -12,6 +12,15 @@ def build(paths, dest):
     sets = []
     for path in paths:
         data = verify.audit(path)
+        evidence = {}
+        if path.resolve() == bench.HERE / "examples/stepsculpt-mechanical100.json":
+            extra = bench.read(bench.HERE / "docs/mechanical100-semantic.json")
+            bench.check(
+                extra["pack"] == data["settings"]["pack"]
+                and extra["tool"] == data["tool"],
+                "Semantic report mismatch",
+            )
+            evidence = {r["case"]: r["status"] for r in extra["rows"]}
         for fmt in data["settings"]["formats"]:
             rows = []
             for r in data["rows"]:
@@ -31,6 +40,7 @@ def build(paths, dest):
                         if g
                         else None,
                         r["status"],
+                        evidence.get(r["case"]),
                     ]
                 )
             sets.append(

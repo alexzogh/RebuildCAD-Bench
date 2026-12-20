@@ -60,6 +60,16 @@ Each generated design has one intended control. Map it to a corresponding native
 
 For scripted CAD, set `$cadpy` to a separate Python interpreter with the corresponding package (tested with Python 3.12, CadQuery 2.8.0 and build123d 0.15.0). A trusted source must expose `build(**overrides)` returning a native object, with defaults reproducing the original, and accept the named dimension in mm. A fresh process rebuilds each variant. The included plates are adapter calibration examples and cannot count toward reconstruction results.
 
+### Assisted batch test
+
+~~~powershell
+python semantic_batch.py packs/mechanical-100 runs/trial runs/mappings --cad-python "$fc" --jobs 4
+~~~
+
+The mapper looks only at passing native cases. It accepts exactly one control within 0.001 mm of the target with a matching name fragment (Diameter, CornerRadius or WallThickness). Multiple plausible controls and unsupported types stay unmapped. Evidence includes changed geometry and restoration. No search for an alternative control after failure is permitted.
+
+[StepSculpt Mechanical-100 semantic results](mechanical100-semantic.json) cover 62 matching cases, five nonmatching hollow elbows, 28 without unique supported mappings and five without passing native outputs. The reference elbow keeps the bore fixed when the outer diameter changes. The reconstructed elbow exposes independent wall thickness and keeps it fixed. Both models regenerate. The test measures one specified design intent.
+
 ## RB-08 · Blind testing
 
 ~~~powershell

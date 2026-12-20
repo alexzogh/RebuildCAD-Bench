@@ -10,15 +10,15 @@ RebuildCAD Bench runs converters locally on the same inputs, checks their output
 
 ## Mechanical-100 and Mechanical-500
 
-[Interactive results](https://alexzogh.github.io/RebuildCAD-Bench/) · [Download the packs](https://github.com/alexzogh/RebuildCAD-Bench/releases/tag/v1.1.0) · [Run the extended tracks](docs/TRACKS.md) · [Submit results](https://github.com/alexzogh/RebuildCAD-Bench/issues/new?template=results.md)
+[Interactive results](https://alexzogh.github.io/RebuildCAD-Bench/) Â· [Download the packs](https://github.com/alexzogh/RebuildCAD-Bench/releases/tag/v1.1.0) Â· [Run the extended tracks](docs/TRACKS.md) Â· [Submit results](https://github.com/alexzogh/RebuildCAD-Bench/issues/new?template=results.md)
 
 Mechanical-500 spans 20 construction families. Mechanical-100 is its first 100 cases. The extended tools support controlled degradation, T-LESS pairs, feature diagnostics, semantic edits in FreeCAD, CadQuery and build123d, withheld variants and independent rerun checks. Install NumPy for pack tools and the full test suite.
 
 ### First self-reported Mechanical-100 STL run
 
-StepSculpt EA–EJ converted all 100 STLs **automatically without human input**. [100/100 passed STEP geometry and 95/100 passed native tests](examples/stepsculpt-mechanical100.json). All 980 signed edits on 490 tested controls passed. Run settings were eight workers, 360 seconds per adapter and FreeCAD 1.0.2. The local converter SHA-256 was `e175b2edd085e5435d508caea44a29736aa110e83ccbb00194d7436917a77a5b`.
+StepSculpt EAâ€“EJ converted all 100 STLs **automatically without human input**. [100/100 passed STEP geometry and 95/100 passed native tests](examples/stepsculpt-mechanical100.json). All 980 signed edits on 490 tested controls passed. Run settings were eight workers, 360 seconds per adapter and FreeCAD 1.0.2. The local converter SHA-256 was `e175b2edd085e5435d508caea44a29736aa110e83ccbb00194d7436917a77a5b`.
 
-Five domes produced STEP only. Three used surfaces of revolution and two used thousands of planar faces. [Feature counts](docs/mechanical100-features.json) matched exactly on 80 designs. Different surface representations can describe the same shape. A separate [semantic check](docs/mechanical100-hole.json) tested the hole diameter of case 001 against two edited reference designs. These public synthetic results do not predict performance on real scans or establish independent verification.
+Five domes produced STEP only. Three used surfaces of revolution and two used thousands of planar faces. [Feature counts](docs/mechanical100-features.json) matched exactly on 80 designs. Different surface representations can describe the same shape. A separate [reference-assisted edit test](docs/mechanical100-semantic.json) matched 62 of 67 mapped cases, including [case 001](docs/mechanical100-hole.json). Five hollow elbows preserved wall thickness when the reference preserved the bore. 28 cases had no unique supported mapping, and five lacked passing native results. These public synthetic results do not predict performance on real scans or establish independent verification.
 
 ## Compare two runs in under a minute
 
