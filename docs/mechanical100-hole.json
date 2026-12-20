@@ -1,0 +1,74 @@
+{
+  "baseline": {
+    "actual_solids": 1,
+    "area_error": 8.758249681051211e-10,
+    "expected_solids": 1,
+    "forward": {
+      "max_mm": 1.857998248925711e-07,
+      "p95_mm": 1.44422815698329e-07,
+      "samples": 512
+    },
+    "pass": true,
+    "reverse": {
+      "max_mm": 1.8579982464067535e-07,
+      "p95_mm": 1.7928856657424284e-07,
+      "samples": 512
+    },
+    "volume_error": 2.3933472981241266e-09
+  },
+  "case": "001",
+  "control": "Dimensions.HoleDiameter",
+  "engine": "freecad",
+  "model": "36f287c1c7786a8f41e171a332df848bcace306e614eeb5ef54415e01bdcba7f",
+  "pack": "84a55dc9866517f849ab21323ad9238924fe630cf742584244e92709e13b31aa",
+  "passed": true,
+  "semantic": {
+    "control": "hole_diameter",
+    "family": "mount",
+    "mm": 12
+  },
+  "trials": [
+    {
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 8.861652522895724e-10,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 1.8295178618567897e-07,
+          "p95_mm": 1.5105808286476877e-07,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 1.82951781207571e-07,
+          "p95_mm": 1.7562879736956296e-07,
+          "samples": 512
+        },
+        "volume_error": 2.1337762667883453e-09
+      },
+      "restored": true,
+      "target_mm": 11.399999999999999
+    },
+    {
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 8.605894885604926e-10,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 1.886478649328978e-07,
+          "p95_mm": 1.3957889055172664e-07,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 1.886478666064414e-07,
+          "p95_mm": 1.7952606213200527e-07,
+          "samples": 512
+        },
+        "volume_error": 2.6731967750492913e-09
+      },
+      "restored": true,
+      "target_mm": 12.600000000000001
+    }
+  ]
+}

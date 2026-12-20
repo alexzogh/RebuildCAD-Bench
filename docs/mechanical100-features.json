@@ -1,0 +1,1516 @@
+{
+  "pack": "84a55dc9866517f849ab21323ad9238924fe630cf742584244e92709e13b31aa",
+  "precision": 0.03251741089717329,
+  "recall": 0.9657794676806084,
+  "rows": [
+    {
+      "actual": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 6
+      },
+      "case": "001-stl",
+      "expected": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 6
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 4,
+        "boss": 1,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 2
+      },
+      "case": "002-stl",
+      "expected": {
+        "bore": 4,
+        "boss": 1,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 2
+      },
+      "matched": 16,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 8,
+        "equal_bore_groups": 2,
+        "inner_loops": 12,
+        "planar": 10
+      },
+      "case": "003-stl",
+      "expected": {
+        "bore": 8,
+        "equal_bore_groups": 2,
+        "inner_loops": 12,
+        "planar": 10
+      },
+      "matched": 32,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 4,
+        "planar": 10
+      },
+      "case": "004-stl",
+      "expected": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 4,
+        "planar": 10
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "case": "005-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 2,
+        "inner_loops": 3,
+        "planar": 3
+      },
+      "case": "006-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 2,
+        "inner_loops": 4,
+        "planar": 4
+      },
+      "matched": 9,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 4,
+        "inner_loops": 5,
+        "planar": 5
+      },
+      "case": "007-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 4,
+        "inner_loops": 6,
+        "planar": 6
+      },
+      "matched": 15,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 3,
+        "inner_loops": 4,
+        "planar": 4
+      },
+      "case": "008-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 3,
+        "inner_loops": 6,
+        "planar": 6
+      },
+      "matched": 12,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "cone": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "case": "009-stl",
+      "expected": {
+        "bore": 1,
+        "cone": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 2,
+        "planar": 10
+      },
+      "case": "010-stl",
+      "expected": {
+        "inner_loops": 2,
+        "planar": 10
+      },
+      "matched": 12,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 10
+      },
+      "case": "011-stl",
+      "expected": {
+        "planar": 10
+      },
+      "matched": 10,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 8
+      },
+      "case": "012-stl",
+      "expected": {
+        "planar": 8
+      },
+      "matched": 8,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 1,
+        "planar": 11,
+        "pocket_floor": 1
+      },
+      "case": "013-stl",
+      "expected": {
+        "inner_loops": 1,
+        "planar": 11,
+        "pocket_floor": 1
+      },
+      "matched": 13,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 12,
+        "pocket_floor": 1
+      },
+      "case": "014-stl",
+      "expected": {
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 12,
+        "pocket_floor": 1
+      },
+      "matched": 16,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 14
+      },
+      "case": "015-stl",
+      "expected": {
+        "planar": 14
+      },
+      "matched": 14,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "cylindrical_arc": 4,
+        "planar": 6,
+        "quarter_round": 4
+      },
+      "case": "016-stl",
+      "expected": {
+        "cylindrical_arc": 4,
+        "planar": 6,
+        "quarter_round": 4
+      },
+      "matched": 14,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 2,
+        "toroid": 1
+      },
+      "case": "017-stl",
+      "expected": {
+        "planar": 2,
+        "toroid": 1
+      },
+      "matched": 3,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 2,
+        "planar": 2,
+        "toroid": 2
+      },
+      "case": "018-stl",
+      "expected": {
+        "inner_loops": 2,
+        "planar": 2,
+        "toroid": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 1,
+        "surfaceofrevolution": 1
+      },
+      "case": "019-stl",
+      "expected": {
+        "planar": 1,
+        "sphere": 1
+      },
+      "matched": 1,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "boss": 1,
+        "planar": 8
+      },
+      "case": "020-stl",
+      "expected": {
+        "boss": 1,
+        "planar": 8
+      },
+      "matched": 9,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 6
+      },
+      "case": "021-stl",
+      "expected": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 6
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 5,
+        "boss": 1,
+        "equal_bore_groups": 1,
+        "inner_loops": 10,
+        "planar": 2
+      },
+      "case": "022-stl",
+      "expected": {
+        "bore": 5,
+        "boss": 1,
+        "equal_bore_groups": 1,
+        "inner_loops": 10,
+        "planar": 2
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 8,
+        "equal_bore_groups": 2,
+        "inner_loops": 12,
+        "planar": 10
+      },
+      "case": "023-stl",
+      "expected": {
+        "bore": 8,
+        "equal_bore_groups": 2,
+        "inner_loops": 12,
+        "planar": 10
+      },
+      "matched": 32,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 4,
+        "planar": 10
+      },
+      "case": "024-stl",
+      "expected": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 4,
+        "planar": 10
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "case": "025-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 2,
+        "inner_loops": 3,
+        "planar": 3
+      },
+      "case": "026-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 2,
+        "inner_loops": 4,
+        "planar": 4
+      },
+      "matched": 9,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 4,
+        "inner_loops": 5,
+        "planar": 5
+      },
+      "case": "027-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 4,
+        "inner_loops": 6,
+        "planar": 6
+      },
+      "matched": 15,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 3,
+        "inner_loops": 4,
+        "planar": 4
+      },
+      "case": "028-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 3,
+        "inner_loops": 6,
+        "planar": 6
+      },
+      "matched": 12,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "cone": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "case": "029-stl",
+      "expected": {
+        "bore": 1,
+        "cone": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 2,
+        "planar": 10
+      },
+      "case": "030-stl",
+      "expected": {
+        "inner_loops": 2,
+        "planar": 10
+      },
+      "matched": 12,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 10
+      },
+      "case": "031-stl",
+      "expected": {
+        "planar": 10
+      },
+      "matched": 10,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 8
+      },
+      "case": "032-stl",
+      "expected": {
+        "planar": 8
+      },
+      "matched": 8,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 1,
+        "planar": 11,
+        "pocket_floor": 1
+      },
+      "case": "033-stl",
+      "expected": {
+        "inner_loops": 1,
+        "planar": 11,
+        "pocket_floor": 1
+      },
+      "matched": 13,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 12,
+        "pocket_floor": 1
+      },
+      "case": "034-stl",
+      "expected": {
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 12,
+        "pocket_floor": 1
+      },
+      "matched": 16,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 18
+      },
+      "case": "035-stl",
+      "expected": {
+        "planar": 18
+      },
+      "matched": 18,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "cylindrical_arc": 4,
+        "planar": 6,
+        "quarter_round": 4
+      },
+      "case": "036-stl",
+      "expected": {
+        "cylindrical_arc": 4,
+        "planar": 6,
+        "quarter_round": 4
+      },
+      "matched": 14,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 2,
+        "toroid": 1
+      },
+      "case": "037-stl",
+      "expected": {
+        "planar": 2,
+        "toroid": 1
+      },
+      "matched": 3,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 2,
+        "planar": 2,
+        "toroid": 2
+      },
+      "case": "038-stl",
+      "expected": {
+        "inner_loops": 2,
+        "planar": 2,
+        "toroid": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 1,
+        "surfaceofrevolution": 1
+      },
+      "case": "039-stl",
+      "expected": {
+        "planar": 1,
+        "sphere": 1
+      },
+      "matched": 1,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "boss": 1,
+        "planar": 8
+      },
+      "case": "040-stl",
+      "expected": {
+        "boss": 1,
+        "planar": 8
+      },
+      "matched": 9,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 6
+      },
+      "case": "041-stl",
+      "expected": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 6
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 6,
+        "boss": 1,
+        "equal_bore_groups": 1,
+        "inner_loops": 12,
+        "planar": 2
+      },
+      "case": "042-stl",
+      "expected": {
+        "bore": 6,
+        "boss": 1,
+        "equal_bore_groups": 1,
+        "inner_loops": 12,
+        "planar": 2
+      },
+      "matched": 22,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 8,
+        "equal_bore_groups": 2,
+        "inner_loops": 12,
+        "planar": 10
+      },
+      "case": "043-stl",
+      "expected": {
+        "bore": 8,
+        "equal_bore_groups": 2,
+        "inner_loops": 12,
+        "planar": 10
+      },
+      "matched": 32,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 4,
+        "planar": 10
+      },
+      "case": "044-stl",
+      "expected": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 4,
+        "planar": 10
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "case": "045-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 2,
+        "inner_loops": 3,
+        "planar": 3
+      },
+      "case": "046-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 2,
+        "inner_loops": 4,
+        "planar": 4
+      },
+      "matched": 9,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 4,
+        "inner_loops": 5,
+        "planar": 5
+      },
+      "case": "047-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 4,
+        "inner_loops": 6,
+        "planar": 6
+      },
+      "matched": 15,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 3,
+        "inner_loops": 4,
+        "planar": 4
+      },
+      "case": "048-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 3,
+        "inner_loops": 6,
+        "planar": 6
+      },
+      "matched": 12,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "cone": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "case": "049-stl",
+      "expected": {
+        "bore": 1,
+        "cone": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 2,
+        "planar": 10
+      },
+      "case": "050-stl",
+      "expected": {
+        "inner_loops": 2,
+        "planar": 10
+      },
+      "matched": 12,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 10
+      },
+      "case": "051-stl",
+      "expected": {
+        "planar": 10
+      },
+      "matched": 10,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 8
+      },
+      "case": "052-stl",
+      "expected": {
+        "planar": 8
+      },
+      "matched": 8,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 1,
+        "planar": 11,
+        "pocket_floor": 1
+      },
+      "case": "053-stl",
+      "expected": {
+        "inner_loops": 1,
+        "planar": 11,
+        "pocket_floor": 1
+      },
+      "matched": 13,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 12,
+        "pocket_floor": 1
+      },
+      "case": "054-stl",
+      "expected": {
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 12,
+        "pocket_floor": 1
+      },
+      "matched": 16,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 22
+      },
+      "case": "055-stl",
+      "expected": {
+        "planar": 22
+      },
+      "matched": 22,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "cylindrical_arc": 4,
+        "planar": 6,
+        "quarter_round": 4
+      },
+      "case": "056-stl",
+      "expected": {
+        "cylindrical_arc": 4,
+        "planar": 6,
+        "quarter_round": 4
+      },
+      "matched": 14,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 2,
+        "toroid": 1
+      },
+      "case": "057-stl",
+      "expected": {
+        "planar": 2,
+        "toroid": 1
+      },
+      "matched": 3,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 2,
+        "planar": 2,
+        "toroid": 2
+      },
+      "case": "058-stl",
+      "expected": {
+        "inner_loops": 2,
+        "planar": 2,
+        "toroid": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 17437
+      },
+      "case": "059-stl",
+      "expected": {
+        "planar": 1,
+        "sphere": 1
+      },
+      "matched": 1,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "boss": 1,
+        "planar": 8
+      },
+      "case": "060-stl",
+      "expected": {
+        "boss": 1,
+        "planar": 8
+      },
+      "matched": 9,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 6
+      },
+      "case": "061-stl",
+      "expected": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 6
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 7,
+        "boss": 1,
+        "equal_bore_groups": 1,
+        "inner_loops": 14,
+        "planar": 2
+      },
+      "case": "062-stl",
+      "expected": {
+        "bore": 7,
+        "boss": 1,
+        "equal_bore_groups": 1,
+        "inner_loops": 14,
+        "planar": 2
+      },
+      "matched": 25,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 8,
+        "equal_bore_groups": 2,
+        "inner_loops": 12,
+        "planar": 10
+      },
+      "case": "063-stl",
+      "expected": {
+        "bore": 8,
+        "equal_bore_groups": 2,
+        "inner_loops": 12,
+        "planar": 10
+      },
+      "matched": 32,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 4,
+        "planar": 10
+      },
+      "case": "064-stl",
+      "expected": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 4,
+        "planar": 10
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "case": "065-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 2,
+        "inner_loops": 3,
+        "planar": 3
+      },
+      "case": "066-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 2,
+        "inner_loops": 4,
+        "planar": 4
+      },
+      "matched": 9,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 4,
+        "inner_loops": 5,
+        "planar": 5
+      },
+      "case": "067-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 4,
+        "inner_loops": 6,
+        "planar": 6
+      },
+      "matched": 15,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 3,
+        "inner_loops": 4,
+        "planar": 4
+      },
+      "case": "068-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 3,
+        "inner_loops": 6,
+        "planar": 6
+      },
+      "matched": 12,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "cone": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "case": "069-stl",
+      "expected": {
+        "bore": 1,
+        "cone": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 2,
+        "planar": 10
+      },
+      "case": "070-stl",
+      "expected": {
+        "inner_loops": 2,
+        "planar": 10
+      },
+      "matched": 12,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 10
+      },
+      "case": "071-stl",
+      "expected": {
+        "planar": 10
+      },
+      "matched": 10,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 8
+      },
+      "case": "072-stl",
+      "expected": {
+        "planar": 8
+      },
+      "matched": 8,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 1,
+        "planar": 11,
+        "pocket_floor": 1
+      },
+      "case": "073-stl",
+      "expected": {
+        "inner_loops": 1,
+        "planar": 11,
+        "pocket_floor": 1
+      },
+      "matched": 13,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 12,
+        "pocket_floor": 1
+      },
+      "case": "074-stl",
+      "expected": {
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 12,
+        "pocket_floor": 1
+      },
+      "matched": 16,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 26
+      },
+      "case": "075-stl",
+      "expected": {
+        "planar": 26
+      },
+      "matched": 26,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "cylindrical_arc": 4,
+        "planar": 6,
+        "quarter_round": 4
+      },
+      "case": "076-stl",
+      "expected": {
+        "cylindrical_arc": 4,
+        "planar": 6,
+        "quarter_round": 4
+      },
+      "matched": 14,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 2,
+        "toroid": 1
+      },
+      "case": "077-stl",
+      "expected": {
+        "planar": 2,
+        "toroid": 1
+      },
+      "matched": 3,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 2,
+        "planar": 2,
+        "toroid": 2
+      },
+      "case": "078-stl",
+      "expected": {
+        "inner_loops": 2,
+        "planar": 2,
+        "toroid": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 20348
+      },
+      "case": "079-stl",
+      "expected": {
+        "planar": 1,
+        "sphere": 1
+      },
+      "matched": 1,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "boss": 1,
+        "planar": 8
+      },
+      "case": "080-stl",
+      "expected": {
+        "boss": 1,
+        "planar": 8
+      },
+      "matched": 9,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 6
+      },
+      "case": "081-stl",
+      "expected": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 8,
+        "planar": 6
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 8,
+        "boss": 1,
+        "equal_bore_groups": 1,
+        "inner_loops": 16,
+        "planar": 2
+      },
+      "case": "082-stl",
+      "expected": {
+        "bore": 8,
+        "boss": 1,
+        "equal_bore_groups": 1,
+        "inner_loops": 16,
+        "planar": 2
+      },
+      "matched": 28,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 8,
+        "equal_bore_groups": 2,
+        "inner_loops": 12,
+        "planar": 10
+      },
+      "case": "083-stl",
+      "expected": {
+        "bore": 8,
+        "equal_bore_groups": 2,
+        "inner_loops": 12,
+        "planar": 10
+      },
+      "matched": 32,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 4,
+        "planar": 10
+      },
+      "case": "084-stl",
+      "expected": {
+        "bore": 4,
+        "equal_bore_groups": 1,
+        "inner_loops": 4,
+        "planar": 10
+      },
+      "matched": 19,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "case": "085-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 2,
+        "inner_loops": 3,
+        "planar": 3
+      },
+      "case": "086-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 2,
+        "inner_loops": 4,
+        "planar": 4
+      },
+      "matched": 9,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 4,
+        "inner_loops": 5,
+        "planar": 5
+      },
+      "case": "087-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 4,
+        "inner_loops": 6,
+        "planar": 6
+      },
+      "matched": 15,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "boss": 3,
+        "inner_loops": 4,
+        "planar": 4
+      },
+      "case": "088-stl",
+      "expected": {
+        "bore": 1,
+        "boss": 3,
+        "inner_loops": 6,
+        "planar": 6
+      },
+      "matched": 12,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "bore": 1,
+        "cone": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "case": "089-stl",
+      "expected": {
+        "bore": 1,
+        "cone": 1,
+        "inner_loops": 2,
+        "planar": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 2,
+        "planar": 10
+      },
+      "case": "090-stl",
+      "expected": {
+        "inner_loops": 2,
+        "planar": 10
+      },
+      "matched": 12,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 10
+      },
+      "case": "091-stl",
+      "expected": {
+        "planar": 10
+      },
+      "matched": 10,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 8
+      },
+      "case": "092-stl",
+      "expected": {
+        "planar": 8
+      },
+      "matched": 8,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 1,
+        "planar": 11,
+        "pocket_floor": 1
+      },
+      "case": "093-stl",
+      "expected": {
+        "inner_loops": 1,
+        "planar": 11,
+        "pocket_floor": 1
+      },
+      "matched": 13,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 12,
+        "pocket_floor": 1
+      },
+      "case": "094-stl",
+      "expected": {
+        "boss": 1,
+        "inner_loops": 2,
+        "planar": 12,
+        "pocket_floor": 1
+      },
+      "matched": 16,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 30
+      },
+      "case": "095-stl",
+      "expected": {
+        "planar": 30
+      },
+      "matched": 30,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "cylindrical_arc": 4,
+        "planar": 6,
+        "quarter_round": 4
+      },
+      "case": "096-stl",
+      "expected": {
+        "cylindrical_arc": 4,
+        "planar": 6,
+        "quarter_round": 4
+      },
+      "matched": 14,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 2,
+        "toroid": 1
+      },
+      "case": "097-stl",
+      "expected": {
+        "planar": 2,
+        "toroid": 1
+      },
+      "matched": 3,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "inner_loops": 2,
+        "planar": 2,
+        "toroid": 2
+      },
+      "case": "098-stl",
+      "expected": {
+        "inner_loops": 2,
+        "planar": 2,
+        "toroid": 2
+      },
+      "matched": 6,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "planar": 1,
+        "surfaceofrevolution": 1
+      },
+      "case": "099-stl",
+      "expected": {
+        "planar": 1,
+        "sphere": 1
+      },
+      "matched": 1,
+      "status": "ok"
+    },
+    {
+      "actual": {
+        "boss": 1,
+        "planar": 8
+      },
+      "case": "100-stl",
+      "expected": {
+        "boss": 1,
+        "planar": 8
+      },
+      "matched": 9,
+      "status": "ok"
+    }
+  ],
+  "tool": "StepSculpt EA-EJ"
+}

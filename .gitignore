@@ -14,3 +14,6 @@ outputs/
 *.log
 *.exe
 .env
+private/
+**/manifest.json
+*.ply
