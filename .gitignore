@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+packs/
+runs/
+outputs/
+*.FCStd*
+*.step
+*.stl
+*.npy
+*.xyz
+*.zip
+*.log
+*.exe
+.env

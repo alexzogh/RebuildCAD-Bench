@@ -1,0 +1,65 @@
+# RebuildCAD Bench
+
+How often can a converter turn a mesh or point cloud into a geometrically faithful solid? When it produces a native model, can its dimensions actually be changed?
+
+RebuildCAD Bench runs converters locally on the same inputs, checks their output against reference CAD, and shows exactly which parts improved or regressed. The common test accepts **STEP from any application**. An optional FreeCAD test exercises editable dimensions. The runner needs no StepSculpt installation or account.
+
+[Download Mechanical-8 v1](https://github.com/alexzogh/RebuildCAD-Bench/releases/download/v1.0.0/mechanical-8-v1.zip) · [Scoring rules](docs/PROTOCOL.md) · [Add a converter](#test-a-converter)
+
+![Offline report showing individual reconstruction and edit results](docs/report.png)
+
+## Compare two runs in under a minute
+
+From a checkout with Python 3.10 or newer, run the following command. No CAD software is needed to compare saved results.
+
+~~~sh
+python bench.py compare examples/stepsculpt-d1617a0.json examples/stepsculpt-8023559.json --fail-on-regression
+~~~
+
+These are self-reported, fully automatic runs with **no user intervention during conversion**. Each cell counts passing models out of all eight inputs in that category.
+
+| StepSculpt build | STL → STEP | Complete cloud → STEP | Native models passing (STL / cloud) | Successful signed edits on tested controls |
+|---|---:|---:|---:|---:|
+| [d1617a0](examples/stepsculpt-d1617a0.json) | 8/8 | 4/8 | 8/8 • 4/8 | 142/142 |
+| [8023559](examples/stepsculpt-8023559.json) | 8/8 | 5/8 | 8/8 • 5/8 | 146/146 |
+
+The new build gained the quarter-bend cloud (007-npy). Three clouds still failed. The eight original designs are public regression examples. Their synthetic clouds share the same designs as the STLs. They cannot establish accuracy on unseen parts or real scans. Edit counts only cover controls that reached testing.
+
+## Test a converter
+
+1. Extract the [fixture ZIP](https://github.com/alexzogh/RebuildCAD-Bench/releases/tag/v1.0.0) under `packs/`. Verify the ZIP and manifest against the [published hashes](docs/PROTOCOL.md).
+2. Install a Python runtime that can import `FreeCAD`, `Part` and `numpy`. We tested FreeCAD 1.0.2 on Windows. Use the same version and settings for comparisons.
+3. Point `CONVERTER_CLI` at a program accepting input and output STEP paths. For other interfaces, copy [the example adapter](adapters/example.py) and change the invocation. The runner passes two absolute paths to each adapter, the input file and a fresh job directory. Write `model.step` there and exit zero on success.
+
+~~~powershell
+$fc = "C:\Program Files\FreeCAD 1.0\bin\python.exe"
+& $fc -c "import FreeCAD, Part, numpy"
+$env:CONVERTER_CLI = "C:\Tools\converter.exe"
+python bench.py validate packs/mechanical-8
+python bench.py run packs/mechanical-8 runs/trial --adapter adapters/example.py --tool "My converter 1.0" --cad-python "$fc" --jobs 4 --timeout 360
+~~~
+
+Open `runs/trial/report.html` locally and keep `results.json` for comparison. Use a fresh destination for every run. Compare STEP-only products with native testing disabled on both runs. For a trusted adapter that also writes `model.FCStd`, add `--native`. To match the included examples use that flag, the commands above with `--adapter adapters/stepsculpt.py`, and `STEPSCULPT_CLI` pointing at a separately installed StepSculpt CLI. No converter binaries are included.
+
+**Only run trusted software and files.** The runner launches processes and opens CAD documents. It provides no sandbox. Review logs and outputs before sharing.
+
+### GUI applications
+
+Place exported files at `outputs/001-stl/model.step` through `outputs/008-stl/model.step`. Missing outputs count as failures. Keep assisted exports in their own comparison group.
+
+~~~powershell
+python bench.py score packs/mechanical-8 runs/manual --outputs outputs --tool "GUI export 1.0" --formats stl --cad-python "$fc"
+~~~
+
+### Build your own test set
+
+~~~powershell
+python bench.py build packs/generated --cad-python "$fc"
+python bench.py build packs/custom --source reference-parts --cad-python "$fc"
+~~~
+
+The first command generates the eight designs. The second takes STEP/STP files you supply. Add `--scans aligned-scans` for matching measured N×3 NumPy files in millimetres and run with `--formats scan`. Install NumPy in the runner environment for scan import. Use only data you have permission to share. Generated packs can vary across CAD versions, so distribute the exact same pack to both testers.
+
+## Contribute
+
+Propose an adapter, a reproducible false positive or negative, or a new fixture with clear rights and expected results in [Issues](https://github.com/alexzogh/RebuildCAD-Bench/issues). Include the tool version, settings and affected case IDs. Never upload confidential models. Run `python -m unittest discover -s tests -v` before submitting changes. Set `CAD_PYTHON` to the FreeCAD interpreter to include CAD integration tests. Changes to acceptance rules require a versioned protocol and fresh baselines.

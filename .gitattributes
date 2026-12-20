@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+# Preserve the exact v1 worker bytes recorded in benchmark reports.
+cad_worker.py -text

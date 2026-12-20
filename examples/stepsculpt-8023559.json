@@ -1,0 +1,535 @@
+{
+  "adapter": "4f5e23d35ef0a4d09ed9577954c4d69c7f246e8ff13f31a31eb057798d929cc8",
+  "rows": [
+    {
+      "artifacts": {
+        "model.FCStd": "1e3fb3102385fee8b49f642dcabeb7b962612cff3e1949bebd617479ad3451a9",
+        "model.step": "94ca7540fb6d28f4243bd26af4f76efc617d8c275fb97175ee38062c64c5bdfe"
+      },
+      "case": "001-npy",
+      "controls": 6,
+      "edits": 12,
+      "format": "npy",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 2.4375146898347744e-05,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 0.0009561191018468634,
+          "p95_mm": 0.0004447774541737786,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 0.0009945878195073176,
+          "p95_mm": 0.00045170143372638303,
+          "samples": 512
+        },
+        "volume_error": 7.674735480311945e-05
+      },
+      "native": true,
+      "passed_edits": 12,
+      "seconds": 3.839,
+      "status": "native_pass",
+      "step": true,
+      "title": "bolt-plate"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "04c0d722f5f940421a661ed2931c3f0634a91aa1878487dcbb0e2dead18c2253",
+        "model.step": "02780cd8b1fe70f5937c708647227d3b850a2591f22dad4b49b702852b876540"
+      },
+      "case": "001-stl",
+      "controls": 6,
+      "edits": 12,
+      "format": "stl",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 1.0319733956265509e-10,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 5.262586231911351e-08,
+          "p95_mm": 7.597001698004358e-09,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 5.2606474744217944e-08,
+          "p95_mm": 4.739553051393829e-08,
+          "samples": 512
+        },
+        "volume_error": 4.150126908797347e-10
+      },
+      "native": true,
+      "passed_edits": 12,
+      "seconds": 1.884,
+      "status": "native_pass",
+      "step": true,
+      "title": "bolt-plate"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "57265c0b598fad3803e3e98be30c13990ed35d8276f805d99d7a2f70800f8665",
+        "model.step": "9af3f538644a7137fc5f4f1c014cdcadac22a73b4f843cce2f9ca14fb71d5d8b"
+      },
+      "case": "002-npy",
+      "controls": 5,
+      "edits": 10,
+      "format": "npy",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 0.00022852511641191509,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 0.00928520383364924,
+          "p95_mm": 0.00885596179339699,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 0.008532306686172888,
+          "p95_mm": 0.005537074307628971,
+          "samples": 512
+        },
+        "volume_error": 0.0003246681413894281
+      },
+      "native": true,
+      "passed_edits": 10,
+      "seconds": 1.557,
+      "status": "native_pass",
+      "step": true,
+      "title": "stepped-hub"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "308116110f5aa01bbcb0190d2aa2597a8b2585b0507625623c53442c2660017d",
+        "model.step": "b5be1b8b81fbb86d2a11edd44f8f7c2e974907742d807f41808c5bce80e29817"
+      },
+      "case": "002-stl",
+      "controls": 5,
+      "edits": 10,
+      "format": "stl",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 3.856208463659527e-09,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 6.843747786306294e-08,
+          "p95_mm": 6.843747210919154e-08,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 6.845100493614776e-08,
+          "p95_mm": 6.845100044998634e-08,
+          "samples": 512
+        },
+        "volume_error": 5.547133641314872e-09
+      },
+      "native": true,
+      "passed_edits": 10,
+      "seconds": 1.215,
+      "status": "native_pass",
+      "step": true,
+      "title": "stepped-hub"
+    },
+    {
+      "artifacts": {},
+      "case": "003-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 2.271,
+      "status": "adapter_error",
+      "step": false,
+      "title": "island-pocket"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "25e0902dbc5bb8756c2ca93941f7736a2f972994cb65c17f2c677590a11f64a3",
+        "model.step": "61079c3e0f6e97629bd3e75998a9316a2ebac9a3af3a8ae04e307d3948bfbd26"
+      },
+      "case": "003-stl",
+      "controls": 3,
+      "edits": 6,
+      "format": "stl",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 7.107981980780664e-10,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 1.9578960342921811e-07,
+          "p95_mm": 1.5091999088507234e-07,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 1.9565780230930696e-07,
+          "p95_mm": 1.4757479187783065e-07,
+          "samples": 512
+        },
+        "volume_error": 1.326954879310449e-09
+      },
+      "native": true,
+      "passed_edits": 6,
+      "seconds": 2.319,
+      "status": "native_pass",
+      "step": true,
+      "title": "island-pocket"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "094ca6086aeff3a8c0f433845fb8a603c58c7d187aa4cada413f1bb58b51303a",
+        "model.step": "317d164e57f8cca3aaf7b3097592d61f8bd2983e64313811943b45253c529066"
+      },
+      "case": "004-npy",
+      "controls": 7,
+      "edits": 14,
+      "format": "npy",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 0.0,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 0.0,
+          "p95_mm": 0.0,
+          "samples": 400
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 0.0,
+          "p95_mm": 0.0,
+          "samples": 400
+        },
+        "volume_error": 0.0
+      },
+      "native": true,
+      "passed_edits": 14,
+      "seconds": 2.307,
+      "status": "native_pass",
+      "step": true,
+      "title": "hollow-rail"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "27c723f0eb202b6fcf9365e1124ce3a12b3506cd2813a06f9ff0c85c90626402",
+        "model.step": "317d164e57f8cca3aaf7b3097592d61f8bd2983e64313811943b45253c529066"
+      },
+      "case": "004-stl",
+      "controls": 4,
+      "edits": 8,
+      "format": "stl",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 0.0,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 0.0,
+          "p95_mm": 0.0,
+          "samples": 400
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 0.0,
+          "p95_mm": 0.0,
+          "samples": 400
+        },
+        "volume_error": 0.0
+      },
+      "native": true,
+      "passed_edits": 8,
+      "seconds": 1.305,
+      "status": "native_pass",
+      "step": true,
+      "title": "hollow-rail"
+    },
+    {
+      "artifacts": {},
+      "case": "005-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 0.528,
+      "status": "adapter_error",
+      "step": false,
+      "title": "rounded-cap"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "c243a80b5041fbee884f39d82cdfae6093058407ff9f0866c2eea6f7daca8062",
+        "model.step": "8760e0db18cde36384e731950142f7fd88ce6c105d63d287baac7d66aed9e472"
+      },
+      "case": "005-stl",
+      "controls": 5,
+      "edits": 10,
+      "format": "stl",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 5.5744761695564193e-08,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 1.1026417145678288e-06,
+          "p95_mm": 1.061614416265217e-06,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 1.1045797504858837e-06,
+          "p95_mm": 1.073384747189451e-06,
+          "samples": 512
+        },
+        "volume_error": 8.226200565175645e-08
+      },
+      "native": true,
+      "passed_edits": 10,
+      "seconds": 2.485,
+      "status": "native_pass",
+      "step": true,
+      "title": "rounded-cap"
+    },
+    {
+      "artifacts": {},
+      "case": "006-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 0.437,
+      "status": "adapter_error",
+      "step": false,
+      "title": "tapered-boss"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "ea8a9fd884a246c6349fd807d15e6e70bfb59ba5e1448cc8a6d6bdf4d89d23e1",
+        "model.step": "a1ee59d8ea64ba0db05957761a99b9e289b42852f34c5dc96055f919f7538636"
+      },
+      "case": "006-stl",
+      "controls": 4,
+      "edits": 8,
+      "format": "stl",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 4.572385792211975e-08,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 7.840140040477258e-07,
+          "p95_mm": 7.840139987048894e-07,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 7.838590270728374e-07,
+          "p95_mm": 7.838590241579334e-07,
+          "samples": 512
+        },
+        "volume_error": 5.694315852178278e-08
+      },
+      "native": true,
+      "passed_edits": 8,
+      "seconds": 1.852,
+      "status": "native_pass",
+      "step": true,
+      "title": "tapered-boss"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "89c6e3f837125a0c0104e9cb82a85f82bd6fbecbc7bbe51c349cc692f7abd3f8",
+        "model.step": "5b55eb774194368e4c2666caedef595ef011db3043e5a1640308d1987d5a0191"
+      },
+      "case": "007-npy",
+      "controls": 2,
+      "edits": 4,
+      "format": "npy",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 0.000354177231545183,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 0.013185989822628025,
+          "p95_mm": 0.009694315193513171,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 0.011787808564495447,
+          "p95_mm": 0.006996192261342736,
+          "samples": 512
+        },
+        "volume_error": 0.0005545000791520316
+      },
+      "native": true,
+      "passed_edits": 4,
+      "seconds": 1.787,
+      "status": "native_pass",
+      "step": true,
+      "title": "quarter-bend"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "f86e847b13686ef5c9f0fe6bb08794bbbf491d95931104dc9b15b73f28fd5f9e",
+        "model.step": "217aa2dba8e6a553f8c8d824767d9a47b26830c9e7a7c0869bb8615fa7a7d95e"
+      },
+      "case": "007-stl",
+      "controls": 2,
+      "edits": 4,
+      "format": "stl",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 1,
+        "area_error": 1.0560523788782916e-08,
+        "expected_solids": 1,
+        "forward": {
+          "max_mm": 0.007882753729090013,
+          "p95_mm": 0.0052902898032277336,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 0.0073746345294560525,
+          "p95_mm": 0.0048964229634968805,
+          "samples": 512
+        },
+        "volume_error": 2.034842916387447e-08
+      },
+      "native": true,
+      "passed_edits": 4,
+      "seconds": 3.54,
+      "status": "native_pass",
+      "step": true,
+      "title": "quarter-bend"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "0d5b3c382a15ebbabb1759a871283a3aac78d6f06e0a51aec479e746acfb25c5",
+        "model.step": "fd221294608cae10abdd5cdb6677fc0a00fed89b7d5542a753bb6d900ca6b649"
+      },
+      "case": "008-npy",
+      "controls": 14,
+      "edits": 28,
+      "format": "npy",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 2,
+        "area_error": 0.00012321855538832693,
+        "expected_solids": 2,
+        "forward": {
+          "max_mm": 0.009417302082825863,
+          "p95_mm": 0.008338652704666336,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 0.008914476146147224,
+          "p95_mm": 0.004332066466990076,
+          "samples": 512
+        },
+        "volume_error": 0.00022783365108713927
+      },
+      "native": true,
+      "passed_edits": 28,
+      "seconds": 4.262,
+      "status": "native_pass",
+      "step": true,
+      "title": "pair"
+    },
+    {
+      "artifacts": {
+        "model.FCStd": "004af0b3c5ad35f2d370b2b816664e4278f3fcf6df74de75523815206178be43",
+        "model.step": "32d089e6efbdbd9ccd900534f1d554f510205de6146ce56868264efaae6d6ec9"
+      },
+      "case": "008-stl",
+      "controls": 10,
+      "edits": 20,
+      "format": "stl",
+      "freecad": "1.0.2",
+      "fully_constrained": true,
+      "geometry": {
+        "actual_solids": 2,
+        "area_error": 7.87952303404893e-09,
+        "expected_solids": 2,
+        "forward": {
+          "max_mm": 1.0105985928628141e-06,
+          "p95_mm": 8.022815608085527e-07,
+          "samples": 512
+        },
+        "pass": true,
+        "reverse": {
+          "max_mm": 1.0098535096482577e-06,
+          "p95_mm": 8.327977394049361e-07,
+          "samples": 512
+        },
+        "volume_error": 1.88673099366099e-09
+      },
+      "native": true,
+      "passed_edits": 20,
+      "seconds": 1.897,
+      "status": "native_pass",
+      "step": true,
+      "title": "pair"
+    }
+  ],
+  "settings": {
+    "designs": 8,
+    "formats": [
+      "npy",
+      "stl"
+    ],
+    "freecad": "1.0.2",
+    "jobs": 4,
+    "mode": "run",
+    "native": true,
+    "pack": "3ae016dbb9c8c11cbe4568c93b8e1df126a3bb06b075f04f393d06479a6444fb",
+    "protocol": "rebuildcad/1",
+    "runner": "76772c4147321986b19991f238ea5eb5b369cc530c301f6e34f68dcce4e402aa",
+    "timeout": 360,
+    "worker": "52ea3f45b2c90cb4fdc922e45e6653de26f28d27e2da48cff1b19e5be522d583"
+  },
+  "suite": "mechanical-8",
+  "summary": {
+    "npy": {
+      "controls": 34,
+      "edits": 68,
+      "inputs": 8,
+      "native": 5,
+      "passed_edits": 68,
+      "step": 5
+    },
+    "stl": {
+      "controls": 39,
+      "edits": 78,
+      "inputs": 8,
+      "native": 8,
+      "passed_edits": 78,
+      "step": 8
+    }
+  },
+  "tool": "StepSculpt 8023559"
+}
