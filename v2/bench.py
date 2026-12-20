@@ -132,7 +132,9 @@ def build(args):
 def validate(root):
     pack = read(root / "manifest.json")
     check(
-        pack["schema"] == PROTOCOL and pack["units"] == "mm" and pack["cases"],
+        pack["schema"] in ("rebuildcad/1", PROTOCOL)
+        and pack["units"] == "mm"
+        and pack["cases"],
         "Unsupported or empty pack",
     )
     files = FILES + (("scan.npy",) if pack.get("scans") else ())
