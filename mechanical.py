@@ -12,7 +12,18 @@ P, V = cad.Part, cad.V
 FAMILIES = "mount flange counterbore blind-bore tube hub shaft pulley tapered-bushing rail channel angle pocket island fins rounded-block bend elbow dome pair".split()
 
 
-def design(i, seed, scale=1):
+def _random_pose(rng):
+    """Deterministic uniform SO(3) rotation + translation for frame-neutral packs."""
+    axis = V(rng.gauss(0, 1), rng.gauss(0, 1), rng.gauss(0, 1))
+    if axis.Length < 1e-6:
+        axis = V(1, 2, 3)
+    axis.normalize()
+    angle = rng.uniform(15.0, 345.0)
+    shift = V(rng.uniform(-40.0, 40.0), rng.uniform(-40.0, 40.0), rng.uniform(-40.0, 40.0))
+    return cad.App.Placement(shift, cad.App.Rotation(axis, angle))
+
+
+def design(i, seed, scale=1, rotate=False):
     rng = random.Random(f"{seed}/{i}")
     family = FAMILIES[i % 20]
     w, d, h, r = [rng.randint(a, b) for a, b in [(65, 99), (42, 60), (14, 26), (3, 6)]]
@@ -108,15 +119,22 @@ def design(i, seed, scale=1):
         )
 
     shape, control, value = make()
-    return shape, dict(family=family, control=control, mm=value)
+    spec = dict(family=family, control=control, mm=value)
+    if rotate:
+        shape = shape.copy()
+        shape.Placement = _random_pose(random.Random(f"{seed}/rot/{i}")).multiply(
+            shape.Placement
+        )
+        spec["rotated"] = True
+    return shape, spec
 
 
-def generate(root, size, seed):
+def generate(root, size, seed, rotate=False):
     specs = []
 
     def parts():
         for i in range(size):
-            shape, spec = design(i, seed)
+            shape, spec = design(i, seed, rotate=rotate)
             specs.append(spec)
             yield f"{spec['family']}-{i // 20 + 1:02}", shape
 
@@ -151,4 +169,5 @@ def generate(root, size, seed):
 
 
 if __name__ == "__main__":
-    generate(Path(sys.argv[1]), int(sys.argv[2]), sys.argv[3])
+    rotate = "--rotate" in sys.argv[4:]
+    generate(Path(sys.argv[1]), int(sys.argv[2]), sys.argv[3], rotate=rotate)

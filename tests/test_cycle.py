@@ -23,8 +23,15 @@ class Cycle(unittest.TestCase):
             dict(control="Dimensions." + k, original_mm=v) for k, v in values.items()
         ]
         case = dict(control="outer_diameter", mm=8)
+        # Neutral core returns single-control match only without converter rules.
         self.assertEqual(
-            semantic_batch.correspondence(case, trials),
+            semantic_batch.correspondence(case, trials), ["Dimensions.OuterDiameter"]
+        )
+        rules, _ = semantic_batch.load_rules(
+            bench.HERE / "adapters/mappings/stepsculpt-affine.json"
+        )
+        self.assertEqual(
+            semantic_batch.correspondence(case, trials, rules=rules),
             ["Dimensions.OuterDiameter@1,Dimensions.WallThickness@0.5"],
         )
         self.assertEqual(
