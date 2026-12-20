@@ -1,0 +1,2010 @@
+{
+  "pack": "84a55dc9866517f849ab21323ad9238924fe630cf742584244e92709e13b31aa",
+  "rows": [
+    {
+      "case": "001-stl",
+      "control": "Dimensions.HoleDiameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 2.1337762667883453e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 2.6731967750492913e-09
+        }
+      ]
+    },
+    {
+      "case": "002-stl",
+      "control": "Dimensions.CutZ1Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 6.455568746233098e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 6.555591403056837e-09
+        }
+      ]
+    },
+    {
+      "case": "003-stl",
+      "control": "Dimensions.CutZ5Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 1.1620560069758312e-10
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 9.340921369727084e-10
+        }
+      ]
+    },
+    {
+      "case": "004-stl",
+      "control": "Dimensions.CutZ1Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 5.984476247888892e-10
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 7.336324880924394e-10
+        }
+      ]
+    },
+    {
+      "case": "005-stl",
+      "control": "Dimensions.BoreDiameter",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 9.391369792943749e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 9.469918849092096e-09
+        }
+      ]
+    },
+    {
+      "case": "006-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 5.45926304162947e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 5.450218276692453e-09
+        }
+      ]
+    },
+    {
+      "case": "007-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 1.7468925417318815e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 1.7523293927013128e-08
+        }
+      ]
+    },
+    {
+      "case": "008-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 5.542314163164974e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 5.51470713539004e-09
+        }
+      ]
+    },
+    {
+      "case": "009-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 1.0780569770219017e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 1.0831924246446079e-09
+        }
+      ]
+    },
+    {
+      "case": "010-stl",
+      "control": "Dimensions.WallThickness",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.8,
+          "volume_error": 6.661338147750939e-16
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 4.2,
+          "volume_error": 6.661338147750939e-16
+        }
+      ]
+    },
+    {
+      "case": "011-stl",
+      "control": "Dimensions.FloorZ1,Dimensions.WebGapX1,Dimensions.WebGapX2",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.8,
+          "volume_error": 4.440892098500626e-16
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 4.2,
+          "volume_error": 1.1102230246251565e-15
+        }
+      ]
+    },
+    {
+      "case": "012-stl",
+      "control": "Dimensions.Boss1Width,Dimensions.Thickness,Dimensions.Boss1Height@-1",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.8,
+          "volume_error": 4.440892098500626e-16
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 4.2,
+          "volume_error": 3.3306690738754696e-16
+        }
+      ]
+    },
+    {
+      "case": "013-stl",
+      "control": "Dimensions.FloorThickness@-1",
+      "expected": "depth",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 13.109999999999998,
+          "volume_error": 7.927538070440221e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 14.49,
+          "volume_error": 8.409906104844822e-09
+        }
+      ]
+    },
+    {
+      "case": "014-stl",
+      "control": "Dimensions.StationZ2Rise@1,Dimensions.Thickness@-1",
+      "expected": "depth",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.12,
+          "volume_error": 5.204947584047659e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.08,
+          "volume_error": 5.49010970019026e-09
+        }
+      ]
+    },
+    {
+      "case": "015-stl",
+      "control": "Dimensions.Thickness@1",
+      "expected": "fin_height",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 16.15,
+          "volume_error": 3.3306690738754696e-16
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 17.85,
+          "volume_error": 4.440892098500626e-16
+        }
+      ]
+    },
+    {
+      "case": "016-stl",
+      "control": "Dimensions.CornerRadius",
+      "expected": "fillet_radius",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.8,
+          "volume_error": 0.0
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 4.2,
+          "volume_error": 0.0
+        }
+      ]
+    },
+    {
+      "case": "017-stl",
+      "control": "Dimensions.OuterDiameter",
+      "expected": "outer_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 3.1869126226879985e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 3.186912511665696e-09
+        }
+      ]
+    },
+    {
+      "case": "018-stl",
+      "control": "Dimensions.OuterDiameter@1,Dimensions.WallThickness@0.5",
+      "expected": "outer_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 3.2471580091453234e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 2.7995529006119568e-08
+        }
+      ]
+    },
+    {
+      "case": "019-stl",
+      "control": "Dimensions.DomeRadius",
+      "expected": "radius",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 39.9,
+          "volume_error": 3.1047240334203252e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 44.1,
+          "volume_error": 3.10472425546493e-09
+        }
+      ]
+    },
+    {
+      "case": "020-stl",
+      "control": "Dimensions001.OuterDiameter",
+      "expected": "pin_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 0.0
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 0.0
+        }
+      ]
+    },
+    {
+      "case": "021-stl",
+      "control": "Dimensions.HoleDiameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 1.4771292855542129e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 1.605596500198203e-08
+        }
+      ]
+    },
+    {
+      "case": "022-stl",
+      "control": "Dimensions.CutZ1Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 3.083000632564392e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 3.1006501810537657e-09
+        }
+      ]
+    },
+    {
+      "case": "023-stl",
+      "control": "Dimensions.CutZ5Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 6.801746721407653e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 7.0926360340450856e-09
+        }
+      ]
+    },
+    {
+      "case": "024-stl",
+      "control": "Dimensions.CutZ1Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 6.136049890415052e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 5.394859448060174e-09
+        }
+      ]
+    },
+    {
+      "case": "025-stl",
+      "control": "Dimensions.BoreDiameter",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 9.605926498679196e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 9.655725330404152e-09
+        }
+      ]
+    },
+    {
+      "case": "026-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 1.5517820362020984e-10
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 2.1860657728467459e-10
+        }
+      ]
+    },
+    {
+      "case": "027-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 2.2837258528696225e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 2.2898572149543384e-08
+        }
+      ]
+    },
+    {
+      "case": "028-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 5.351883380910749e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 5.3377484654504315e-09
+        }
+      ]
+    },
+    {
+      "case": "029-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 1.4469881959300324e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 1.4587074881333706e-09
+        }
+      ]
+    },
+    {
+      "case": "030-stl",
+      "control": "Dimensions.WallThickness",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 2.8499999999999996,
+          "volume_error": 5.997951912917188e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.1500000000000004,
+          "volume_error": 6.045479672422971e-09
+        }
+      ]
+    },
+    {
+      "case": "031-stl",
+      "control": "Dimensions.FloorZ1,Dimensions.WebGapX1,Dimensions.WebGapX2",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 2.8499999999999996,
+          "volume_error": 4.655856145063808e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.1500000000000004,
+          "volume_error": 4.684441501368042e-09
+        }
+      ]
+    },
+    {
+      "case": "032-stl",
+      "control": "Dimensions.Boss1Width,Dimensions.Thickness,Dimensions.Boss1Height@-1",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 6.077584435715266e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 6.126387175342529e-09
+        }
+      ]
+    },
+    {
+      "case": "033-stl",
+      "control": "Dimensions.FloorThickness@-1",
+      "expected": "depth",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.259999999999998,
+          "volume_error": 1.866618748458393e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.34,
+          "volume_error": 2.620644035111752e-09
+        }
+      ]
+    },
+    {
+      "case": "034-stl",
+      "control": "Dimensions.StationZ2Rise@1,Dimensions.Thickness@-1",
+      "expected": "depth",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.83,
+          "volume_error": 2.2355524098571777e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.97,
+          "volume_error": 1.5092094240998222e-09
+        }
+      ]
+    },
+    {
+      "case": "035-stl",
+      "control": "Dimensions.Thickness@1",
+      "expected": "fin_height",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 22.799999999999997,
+          "volume_error": 1.0640716752163826e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 25.200000000000003,
+          "volume_error": 1.064071741829764e-08
+        }
+      ]
+    },
+    {
+      "case": "036-stl",
+      "control": "Dimensions.CornerRadius",
+      "expected": "fillet_radius",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 4.75,
+          "volume_error": 9.584312676835793e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.25,
+          "volume_error": 9.595810146478811e-09
+        }
+      ]
+    },
+    {
+      "case": "037-stl",
+      "control": "Dimensions.OuterDiameter",
+      "expected": "outer_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 9.53695217242867e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 9.536952072508598e-08
+        }
+      ]
+    },
+    {
+      "case": "038-stl",
+      "control": "Dimensions.OuterDiameter@1,Dimensions.WallThickness@0.5",
+      "expected": "outer_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 5.2142476780758784e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 2.5216558841023584e-08
+        }
+      ]
+    },
+    {
+      "case": "039-stl",
+      "control": "Dimensions.DomeRadius",
+      "expected": "radius",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 54.169,
+          "volume_error": 4.2181997894630285e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 59.87100000000001,
+          "volume_error": 4.216069715567983e-09
+        }
+      ]
+    },
+    {
+      "case": "040-stl",
+      "control": "Dimensions001.OuterDiameter",
+      "expected": "pin_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 9.576861303983719e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 9.542401091522379e-09
+        }
+      ]
+    },
+    {
+      "case": "041-stl",
+      "control": "Dimensions.HoleDiameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 1.488946543837244e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 1.468874288867994e-08
+        }
+      ]
+    },
+    {
+      "case": "042-stl",
+      "control": "Dimensions.CutZ1Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 5.6645304002955754e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 5.9993798817714605e-09
+        }
+      ]
+    },
+    {
+      "case": "043-stl",
+      "control": "Dimensions.CutZ5Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 1.4543809712108668e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 1.4185936869637317e-08
+        }
+      ]
+    },
+    {
+      "case": "044-stl",
+      "control": "Dimensions.CutZ1Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 1.762818668815669e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 1.7995847256813136e-08
+        }
+      ]
+    },
+    {
+      "case": "045-stl",
+      "control": "Dimensions.BoreDiameter",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 5.250508583465319e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 5.281960202552227e-09
+        }
+      ]
+    },
+    {
+      "case": "046-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 4.7083489329580175e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 4.810370657359897e-09
+        }
+      ]
+    },
+    {
+      "case": "047-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 1.0012097817480026e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 9.325626937339848e-10
+        }
+      ]
+    },
+    {
+      "case": "048-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 4.653394336529004e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 4.7816586246085535e-09
+        }
+      ]
+    },
+    {
+      "case": "049-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 8.287128760997575e-10
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 7.91694487745076e-10
+        }
+      ]
+    },
+    {
+      "case": "050-stl",
+      "control": "Dimensions.Cutout1StartX,Dimensions.Cutout1StartY,Dimensions.Cutout1Length@-2,Dimensions.Cutout1Width@-2",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 2.8499999999999996,
+          "volume_error": 1.3396654896524751e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.1500000000000004,
+          "volume_error": 1.3515314201129058e-08
+        }
+      ]
+    },
+    {
+      "case": "051-stl",
+      "control": "Dimensions.FloorZ1,Dimensions.WebGapX1,Dimensions.WebGapX2",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 4.75,
+          "volume_error": 1.2282363348603553e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.25,
+          "volume_error": 1.2449379749313039e-08
+        }
+      ]
+    },
+    {
+      "case": "052-stl",
+      "control": "Dimensions.Boss1Width,Dimensions.Thickness,Dimensions.Boss1Height@-1",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 2.8499999999999996,
+          "volume_error": 1.1709007763371915e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.1500000000000004,
+          "volume_error": 1.1754106576944423e-08
+        }
+      ]
+    },
+    {
+      "case": "053-stl",
+      "control": "Dimensions.FloorThickness@-1",
+      "expected": "depth",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.69,
+          "volume_error": 2.5871915054764827e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.709999999999999,
+          "volume_error": 2.556578548862376e-08
+        }
+      ]
+    },
+    {
+      "case": "054-stl",
+      "control": "Dimensions.StationZ2Rise@1,Dimensions.Thickness@-1",
+      "expected": "depth",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.12,
+          "volume_error": 1.89203208655897e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.08,
+          "volume_error": 1.8208939245312195e-08
+        }
+      ]
+    },
+    {
+      "case": "055-stl",
+      "control": "Dimensions.Thickness@1",
+      "expected": "fin_height",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 21.849999999999998,
+          "volume_error": 2.1777530445632465e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 24.150000000000002,
+          "volume_error": 2.177752933540944e-08
+        }
+      ]
+    },
+    {
+      "case": "056-stl",
+      "control": "Dimensions.CornerRadius",
+      "expected": "fillet_radius",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 2.8499999999999996,
+          "volume_error": 2.036363944135644e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.1500000000000004,
+          "volume_error": 2.0371780484751412e-08
+        }
+      ]
+    },
+    {
+      "case": "057-stl",
+      "control": "Dimensions.OuterDiameter",
+      "expected": "outer_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 1.5594890712122833e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 1.5594890934167438e-08
+        }
+      ]
+    },
+    {
+      "case": "058-stl",
+      "control": "Dimensions.OuterDiameter@1,Dimensions.WallThickness@0.5",
+      "expected": "outer_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 1.1741069028126105e-07
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 9.050333171778391e-08
+        }
+      ]
+    },
+    {
+      "case": "059-stl",
+      "control": "Dimensions.DomeRadius",
+      "expected": "radius",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 49.437999999999995,
+          "volume_error": 8.588551869692651e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 54.642,
+          "volume_error": 8.587984989816277e-09
+        }
+      ]
+    },
+    {
+      "case": "060-stl",
+      "control": "Dimensions001.OuterDiameter",
+      "expected": "pin_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 2.1292389629223862e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 2.1187790855137223e-08
+        }
+      ]
+    },
+    {
+      "case": "061-stl",
+      "control": "Dimensions.HoleDiameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 2.8763146975308018e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 3.010213833753994e-08
+        }
+      ]
+    },
+    {
+      "case": "062-stl",
+      "control": "Dimensions.CutZ1Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 4.732630287662687e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 5.1806585688041196e-09
+        }
+      ]
+    },
+    {
+      "case": "063-stl",
+      "control": "Dimensions.CutZ5Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 2.782703689696575e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 2.827912082281614e-08
+        }
+      ]
+    },
+    {
+      "case": "064-stl",
+      "control": "Dimensions.CutZ1Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 3.348374444378521e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 3.419767602430568e-08
+        }
+      ]
+    },
+    {
+      "case": "065-stl",
+      "control": "Dimensions.BoreDiameter",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 1.3251360675425872e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 1.3429453105118228e-08
+        }
+      ]
+    },
+    {
+      "case": "066-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 4.671901088215691e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 4.7708184069961135e-09
+        }
+      ]
+    },
+    {
+      "case": "067-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 2.864328474405653e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 2.8754753245152642e-08
+        }
+      ]
+    },
+    {
+      "case": "068-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 1.1481797734802512e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 1.2082064237972645e-09
+        }
+      ]
+    },
+    {
+      "case": "069-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 9.5,
+          "volume_error": 1.9018400188031137e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.5,
+          "volume_error": 2.0213393181478523e-09
+        }
+      ]
+    },
+    {
+      "case": "070-stl",
+      "control": "Dimensions.Cutout1StartX,Dimensions.Cutout1StartY,Dimensions.Cutout1Length@-2,Dimensions.Cutout1Width@-2",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 4.75,
+          "volume_error": 2.5640236378521308e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.25,
+          "volume_error": 2.6128063934649504e-08
+        }
+      ]
+    },
+    {
+      "case": "071-stl",
+      "control": "Dimensions.FloorZ1,Dimensions.WebGapX1,Dimensions.WebGapX2",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 2.8499999999999996,
+          "volume_error": 1.9518064942047886e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.1500000000000004,
+          "volume_error": 1.9685938212887777e-08
+        }
+      ]
+    },
+    {
+      "case": "072-stl",
+      "control": "Dimensions.Boss1Width,Dimensions.Thickness,Dimensions.Boss1Height@-1",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 4.75,
+          "volume_error": 1.6889570852995917e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.25,
+          "volume_error": 1.699407281563481e-08
+        }
+      ]
+    },
+    {
+      "case": "073-stl",
+      "control": "Dimensions.FloorThickness@-1",
+      "expected": "depth",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.9799999999999995,
+          "volume_error": 1.3747863736313093e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.82,
+          "volume_error": 1.2462709086946688e-08
+        }
+      ]
+    },
+    {
+      "case": "074-stl",
+      "control": "Dimensions.StationZ2Rise@1,Dimensions.Thickness@-1",
+      "expected": "depth",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.9799999999999995,
+          "volume_error": 1.5770854178143168e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.82,
+          "volume_error": 1.429720075662999e-08
+        }
+      ]
+    },
+    {
+      "case": "075-stl",
+      "control": "Dimensions.Thickness@1",
+      "expected": "fin_height",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 20.9,
+          "volume_error": 2.7432900173707253e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 23.1,
+          "volume_error": 2.7432901061885673e-08
+        }
+      ]
+    },
+    {
+      "case": "076-stl",
+      "control": "Dimensions.CornerRadius",
+      "expected": "fillet_radius",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 2.8499999999999996,
+          "volume_error": 2.591927916739678e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.1500000000000004,
+          "volume_error": 2.5927588076513075e-08
+        }
+      ]
+    },
+    {
+      "case": "077-stl",
+      "control": "Dimensions.OuterDiameter",
+      "expected": "outer_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 7.769192800211044e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 7.769192778006584e-08
+        }
+      ]
+    },
+    {
+      "case": "078-stl",
+      "control": "Dimensions.OuterDiameter@1,Dimensions.WallThickness@0.5",
+      "expected": "outer_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 1.3345371252526661e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 1.0590626153827998e-08
+        }
+      ]
+    },
+    {
+      "case": "079-stl",
+      "control": "Dimensions.DomeRadius",
+      "expected": "radius",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 57.057,
+          "volume_error": 5.863612151379982e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 63.063,
+          "volume_error": 5.860706031590723e-09
+        }
+      ]
+    },
+    {
+      "case": "080-stl",
+      "control": "Dimensions001.OuterDiameter",
+      "expected": "pin_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 3.140592852446389e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 3.130010428620267e-08
+        }
+      ]
+    },
+    {
+      "case": "081-stl",
+      "control": "Dimensions.HoleDiameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 3.920225277731504e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 3.946554150147108e-08
+        }
+      ]
+    },
+    {
+      "case": "082-stl",
+      "control": "Dimensions.CutZ1Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 4.1612082668507355e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 4.506629291967101e-09
+        }
+      ]
+    },
+    {
+      "case": "083-stl",
+      "control": "Dimensions.CutZ5Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 3.38364340990438e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 3.3429835122333884e-08
+        }
+      ]
+    },
+    {
+      "case": "084-stl",
+      "control": "Dimensions.CutZ1Diameter",
+      "expected": "hole_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 3.1634458830254175e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 3.15333119615957e-08
+        }
+      ]
+    },
+    {
+      "case": "085-stl",
+      "control": "Dimensions.BoreDiameter",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 9.451534666027328e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 9.452066684900728e-09
+        }
+      ]
+    },
+    {
+      "case": "086-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 9.013512158873027e-10
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 8.887810487578918e-10
+        }
+      ]
+    },
+    {
+      "case": "087-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 7.6,
+          "volume_error": 1.1854363934915568e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 8.4,
+          "volume_error": 1.1903038776850394e-08
+        }
+      ]
+    },
+    {
+      "case": "088-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 3.877572152255482e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 4.0226758590833356e-09
+        }
+      ]
+    },
+    {
+      "case": "089-stl",
+      "control": "Dimensions.Diameter1",
+      "expected": "bore_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 2.193768167124688e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 2.344035521240073e-09
+        }
+      ]
+    },
+    {
+      "case": "090-stl",
+      "control": "Dimensions.Cutout1StartX,Dimensions.Cutout1StartY,Dimensions.Cutout1Length@-2,Dimensions.Cutout1Width@-2",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 3.230512879426328e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 3.300387008131622e-08
+        }
+      ]
+    },
+    {
+      "case": "091-stl",
+      "control": "Dimensions.WallX1,Dimensions.FloorZ1,Dimensions.WallX2@-1",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 2.4194698022839134e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 2.4584515756487235e-08
+        }
+      ]
+    },
+    {
+      "case": "092-stl",
+      "control": "Dimensions.Boss1Width,Dimensions.Thickness,Dimensions.Boss1Height@-1",
+      "expected": "wall",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 2.8499999999999996,
+          "volume_error": 3.199466536152329e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 3.1500000000000004,
+          "volume_error": 3.21632653843551e-08
+        }
+      ]
+    },
+    {
+      "case": "093-stl",
+      "control": "Dimensions.FloorThickness@-1",
+      "expected": "depth",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 10.83,
+          "volume_error": 2.0371992981438325e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.97,
+          "volume_error": 1.9160490305480948e-08
+        }
+      ]
+    },
+    {
+      "case": "094-stl",
+      "control": "Dimensions.StationZ2Rise@1,Dimensions.Thickness@-1",
+      "expected": "depth",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.54,
+          "volume_error": 3.622935329516963e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 13.86,
+          "volume_error": 3.516140245629629e-08
+        }
+      ]
+    },
+    {
+      "case": "095-stl",
+      "control": "Dimensions.Thickness@1",
+      "expected": "fin_height",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 18.05,
+          "volume_error": 9.963104341537132e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 19.95,
+          "volume_error": 1.0302167652298522e-07
+        }
+      ]
+    },
+    {
+      "case": "096-stl",
+      "control": "Dimensions.CornerRadius",
+      "expected": "fillet_radius",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 3.229490119771583e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 3.234319789768847e-08
+        }
+      ]
+    },
+    {
+      "case": "097-stl",
+      "control": "Dimensions.OuterDiameter",
+      "expected": "outer_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 5.699999999999999,
+          "volume_error": 5.409447112469934e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 6.300000000000001,
+          "volume_error": 5.4094470458565524e-08
+        }
+      ]
+    },
+    {
+      "case": "098-stl",
+      "control": "Dimensions.OuterDiameter@1,Dimensions.WallThickness@0.5",
+      "expected": "outer_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 1.4519144775348991e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 8.911347215700971e-09
+        }
+      ]
+    },
+    {
+      "case": "099-stl",
+      "control": "Dimensions.DomeRadius",
+      "expected": "radius",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 56.126,
+          "volume_error": 5.578507544790057e-09
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 62.034,
+          "volume_error": 5.581456741232671e-09
+        }
+      ]
+    },
+    {
+      "case": "100-stl",
+      "control": "Dimensions001.OuterDiameter",
+      "expected": "pin_diameter",
+      "status": "pass",
+      "trials": [
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 11.399999999999999,
+          "volume_error": 3.2399727345477913e-08
+        },
+        {
+          "passed": true,
+          "restored": true,
+          "target_mm": 12.600000000000001,
+          "volume_error": 3.1947643863716735e-08
+        }
+      ]
+    }
+  ],
+  "tool": "StepSculpt EK-ET",
+  "totals": {
+    "pass": 100
+  },
+  "track": "assisted-affine/1"
+}

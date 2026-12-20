@@ -29,7 +29,7 @@ Use a converter you are entitled to run. No application binaries are distributed
 | [L4](levels/L4.json) | .10 | 50% | 35% | 2.5% | 0/8 |
 | [L5](levels/L5.json) | .20 | 25% | 20% | 5% | 0/8 |
 
-See the [pack hashes](levels.json). Four workers and a 360-second budget were used. This is a regression ladder, not a calibrated physical sensor simulation.
+See the [pack hashes](levels.json). Four workers and a 360-second budget were used. These levels provide a synthetic regression test. They have no physical sensor calibration.
 
 ## RB-13 · Measured reconstructions
 
@@ -40,7 +40,7 @@ python scan_run.py packs/paired runs/paired adapters/stepsculpt.py
 & $fc measured.py C:\datasets\tless packs/paired --outputs runs/paired --report paired.json
 ~~~
 
-The 0.1 mm automatic whole-model run on EA–EJ produced 30 nonzero [adapter exits](tless-run.json) and [zero scored STEP files](tless-results.json). No distance statistics are available for a missing export. This is an output-coverage result. The real reconstruction track has no geometry pass threshold. Never count a fitted patch as a whole model.
+The EA–EJ and EK–ET result files were identical on this track. The 0.1 mm automatic whole-model runs on EA–EJ and the corrected EK–ET build produced identical output records with 30 nonzero [adapter exits](tless-run.json) and [zero scored STEP files](tless-results.json). No distance statistics are available for a missing export. This is an output-coverage result. The real reconstruction track has no geometry pass threshold. Never count a fitted patch as a whole model.
 
 ## RB-14 · External-500
 
@@ -61,7 +61,7 @@ The original selection sampled up to 1,500 candidates in deterministic folder ro
 python semantic_batch.py packs/mechanical-100 runs/trial runs/affine --affine --cad-python "$fc" --jobs 8
 ~~~
 
-The mapper can now bind a reference change to multiple lengths. Each `name` may carry a signed multiplier after an at sign. For example, `Dimensions.OuterDiameter@1,Dimensions.WallThickness@0.5` keeps the inside diameter constant. Restoration is verified after each sign. Floor thickness, shoulder rise, slot clearance and wall offsets have explicit mapping rules. The test is assisted by the reference and mapping development used these examples. The [coordinated run](affine100.json) matched all 95 available native files on the same EA–EJ Mechanical-100 outputs. [Single-control results](mechanical100-semantic.json) stay separate. This measures alternative parameterizations and cannot establish original design intent.
+The mapper can now bind a reference change to multiple lengths. Each `name` may carry a signed multiplier after an at sign. For example, `Dimensions.OuterDiameter@1,Dimensions.WallThickness@0.5` keeps the inside diameter constant. Restoration is verified after each sign. Floor thickness, shoulder rise, slot clearance and wall offsets have explicit mapping rules. The test is assisted by the reference and mapping development used these examples. On the corrected EK–ET build, [all 100 native models](affine100-eket.json) matched both edited references and restored their initial shape. These counts are specific to the single target dimension defined for each part. The [coordinated run](affine100.json) matched all 95 available native files on the same EA–EJ Mechanical-100 outputs. [Single-control results](mechanical100-semantic.json) stay separate. This measures alternative parameterizations and cannot establish original design intent.
 
 ## RB-16 · Commercial CAD export bridges
 
@@ -72,7 +72,7 @@ Both are assisted export helpers for `bench.py score`. They do not automate reve
 
 ## RB-17 and RB-18 · Interactive reports
 
-The [public dashboard](https://alexzogh.github.io/RebuildCAD-Bench/) includes a rotatable deviation view for five EA–EJ Mechanical-100 examples, comparison bars grouped by compatible settings, case filters and downloadable case summaries. Drag or use the arrow keys. The color scale can be stretched to distinguish tiny residuals. Default maximum is 0.1 mm. Both directions sample 1,152 points per design with independent point-to-triangle distances. The scores use the unmodified protocol. Generate new display samples with `surface_samples.py` under FreeCAD Python, passing the pack, run, destination JSON and three-digit IDs. The public samples are embedded only when generating `docs/index.html`. Use raw results for formal comparisons.
+The [public dashboard](https://alexzogh.github.io/RebuildCAD-Bench/) includes a rotatable deviation view for five EA–EJ Mechanical-100 examples, comparison bars grouped by compatible settings, case filters and downloadable case summaries. Drag or use the arrow keys. The color scale can be stretched to distinguish tiny residuals. Default maximum is 0.1 mm. Both directions sample 1,152 points per design with independent point-to-triangle distances. The scores use the unmodified protocol. Generate new display samples with `surface_samples.py` under FreeCAD Python, passing the pack, run, destination JSON and three-digit IDs. The public samples are embedded only when generating `docs/index.html`. Use raw results for formal comparisons. Developer-supplied summary downloads include the displayed case fields. The case comparison expands to list gains and losses. Switch the bar chart between score order and the known build sequence.
 
 ## RB-19 · Signed evidence and worker separation
 

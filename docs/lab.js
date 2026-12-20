@@ -40,13 +40,15 @@ function historyChart(){
  for(let group of groups.values()){
  const label=document.createElement('h3');label.textContent=group[0].suite+' · '+group[0].settings.jobs+' workers';el('history').append(label);
  let metric=el('metric').selectedIndex;
- for(let d of group.sort((x,y)=>{let score=o=>{let [n,k]=stats(o)[metric];return k?n/k:-1};return score(y)-score(x)})){
+ const sequence=['StepSculpt d1617a0','StepSculpt 8023559','StepSculpt EA-EJ','StepSculpt EK-ET corrected','StepSculpt EK-ET'];
+ const chronological=el('chronology').selectedIndex===1;
+ for(let d of group.sort((x,y)=>{if(chronological)return sequence.indexOf(x.tool)-sequence.indexOf(y.tool);let score=o=>{let [n,k]=stats(o)[metric];return k?n/k:-1};return score(y)-score(x)})){
  let [n,k]=stats(d)[metric],line=document.createElement('div'),bar=document.createElement('progress');
  line.textContent=d.tool+' · '+ratio([n,k]);line.style.marginBottom='.8rem';
  if(k){bar.max=k;bar.value=n;bar.setAttribute('aria-label',line.textContent);line.append(bar)}
  el('history').append(line)}}
 }
-el('metric').onchange=el('track').onchange=historyChart;historyChart();
+el('chronology').onchange=el('metric').onchange=el('track').onchange=historyChart;historyChart();
 el('download').onclick=()=>{let link=document.createElement('a'),d=data[el('tool').selectedIndex];link.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,2)],{type:'application/json'}));link.download='case-summary.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)};
 
 for(let [level,passes] of Object.entries(/*LEVELS*/{})){

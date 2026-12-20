@@ -1,19 +1,22 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RebuildCAD Bench • Results</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;padding:0 5vw 5rem;max-width:1280px;color:#edf4fa;background:#0b141c;font:16px/1.5 system-ui;color-scheme:dark}header,section,nav,.meter{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}header,nav{justify-content:space-between}header{padding:1.3rem 0;border-bottom:1px solid #344556}header b{font-size:19px}a,.yes{color:#6de4ca}a{text-underline-offset:4px}h1{font-size:clamp(2.3rem,5vw,4rem);letter-spacing:-.05em;margin:2rem 0 .4rem;line-height:1.1}h2{font-size:1.3rem}p,small,th{color:#afc0ce}p{max-width:75ch}select,input{font:inherit;background:#162636;border:1px solid #456176;border-radius:7px;padding:.6rem;max-width:100%}section{margin:2rem 0}article{background:#122230;border:1px solid #293f51;border-radius:12px;padding:1.3rem;flex:1;min-width:215px}strong{display:block;font-size:2rem;font-variant-numeric:tabular-nums}progress{width:100%;height:12px;accent-color:#58d8c0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{text-align:left;padding:.75rem;border-bottom:1px solid #263b4c}td:first-child{font-family:monospace}tr:hover{background:#172739}.no{color:#ffbe82}aside{overflow:auto;max-height:65vh}th{position:sticky;top:0;background:#11202d}footer{margin-top:2rem}label{display:grid;gap:.4rem;max-width:100%}#context{overflow-wrap:anywhere}button{font:inherit;background:none;border:0;color:inherit;cursor:pointer;padding:0}
+*{box-sizing:border-box}body{margin:auto;padding:0 5vw 5rem;max-width:1280px;color:#edf4fa;background:#0b141c;font:16px/1.5 system-ui;color-scheme:dark}header,section,nav,.meter{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}header,nav{justify-content:space-between}header{padding:1.3rem 0;border-bottom:1px solid #344556}header b{font-size:19px}a,.yes{color:#6de4ca}a{text-underline-offset:4px}h1{font-size:clamp(2.3rem,5vw,4rem);letter-spacing:-.05em;margin:2rem 0 .4rem;line-height:1.1}h2{font-size:1.3rem}p,small,th{color:#afc0ce}p{max-width:75ch}select,input{min-width:0;font:inherit;background:#162636;border:1px solid #456176;border-radius:7px;padding:.6rem;max-width:100%}section{margin:2rem 0}article{background:#122230;border:1px solid #293f51;border-radius:12px;padding:1.3rem;flex:1;min-width:215px}strong{display:block;font-size:2rem;font-variant-numeric:tabular-nums}progress{width:100%;height:12px;accent-color:#58d8c0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{text-align:left;padding:.75rem;border-bottom:1px solid #263b4c}td:first-child{font-family:monospace}tr:hover{background:#172739}.no{color:#ffbe82}aside{overflow:auto;max-height:65vh}th{position:sticky;top:0;background:#11202d}footer{margin-top:2rem}label{min-width:0;grid-template-columns:minmax(0,1fr);display:grid;gap:.4rem;max-width:100%}#context{overflow-wrap:anywhere}button{font:inherit;background:none;border:0;color:inherit;cursor:pointer;padding:0}
 </style>
 <header><b>◈ &nbsp; RebuildCAD Bench</b><a href="https://github.com/alexzogh/RebuildCAD-Bench">Source & test packs ↗</a></header>
 <main><h1>Reconstruction results</h1>
 <p>Explore the geometry and editable models each converter produced. All published runs here are self-reported. Automatic runs allow no operator corrections.</p>
 <nav><label>Dataset and tool<select id="tool"></select></label><label>Case selection<select id="filter"><option>All cases</option><option>STEP failures</option><option>STEP passed, native failed</option><option>Native passed</option><option>Design intent differed</option><option>No unique mapping</option></select></label></nav>
 <p id="context"></p><section id="metrics" aria-live="polite"></section>
+<details id="coordinated" hidden><summary>Coordinated edit check · 100 of 100 models matched</summary>
+<p>One reference dimension was exercised in both directions on each native model. The mapper could coordinate several CAD controls to preserve the specified design intent. This separate assisted test used known dimensions. It does not measure the automatic recovery of the original feature tree.</p>
+<a href="https://github.com/alexzogh/RebuildCAD-Bench/blob/main/docs/affine100-eket.json">Inspect the coordinated edit evidence</a></details>
 <details id="intent"><summary>Did the right dimension change? &nbsp; 62 of 67 mapped cases matched</summary>
 <p>In a separate assisted test, each change had to match a specific edited reference. All five hollow elbows regenerated but kept wall thickness constant. The reference kept the bore constant. Another 28 cases lacked a unique supported mapping and five lacked passing native results.</p>
 <a href="https://github.com/alexzogh/RebuildCAD-Bench/blob/main/docs/mechanical100-semantic.json">Inspect single edits</a><p>A second assisted test adjusted related dimensions together. This matched the requested change on all 95 available native models. Five models still had no passing native geometry.</p><a href="https://github.com/alexzogh/RebuildCAD-Bench/blob/main/docs/affine100.json">Inspect coordinated edits</a></details>
 <nav><button id="download" style="color:#6de4ca;text-decoration:underline">Download case summary ↓</button><a href="https://github.com/alexzogh/RebuildCAD-Bench/releases/tag/v1.2.0">Take the blind challenge ↗</a></nav>
 <details style="margin-top:1rem"><summary>Compare builds by track</summary>
-<section><label>Input<select id="track"><option value="stl">STL</option><option value="npy">Complete cloud</option></select></label><label>Rank by<select id="metric"><option>STEP</option><option>Native models</option><option>Signed edits</option></select></label></section>
+<section><label>Input<select id="track"><option value="stl">STL</option><option value="npy">Complete cloud</option></select></label><label>Order<select id="chronology"><option>Highest score</option><option>Build sequence</option></select></label><label>Metric<select id="metric"><option>STEP</option><option>Native models</option><option>Signed edits</option></select></label></section>
 <div id="history"></div><p>Each group uses the same pack and evaluation settings. Equal scores are tied. Self-reported examples only.</p></details>
 <!--LAB-->
 <h2>Runs with matching test settings</h2>
@@ -26,12 +29,14 @@
 const data=/*DATA*/[], el=id=>document.getElementById(id);
 let order=0;
 data.forEach((d,i)=>el('tool').add(new Option([d.suite,d.format.toUpperCase(),d.tool].join(' · '),i)));
+const featured=data.findIndex(d=>d.suite==='mechanical-500'&&d.format==='stl'&&d.tool==='StepSculpt EK-ET');
+if(featured>=0)el('tool').selectedIndex=featured;
 function row(id,items){let tr=el(id).insertRow();items.forEach(x=>{let cell=tr.insertCell();cell.textContent=x;if(['Pass','Fail'].includes(x))cell.className=x=='Pass'?'yes':'no'})}
 function stats(d){let sum=i=>d.rows.reduce((n,r)=>n+Number(r[i]),0),n=d.rows.length;return [[sum(2),n],d.settings.native?[sum(3),n]:[0,0],[sum(4),sum(5)]]}
 function ratio([a,b]){return b?a+' / '+b:'—'}
 function render(){
 let d=data[el('tool').selectedIndex];if(!d)return;
-let s=d.settings;let hasIntent=d.rows.some(r=>r[9]);el('intent').hidden=!hasIntent;
+let s=d.settings;let hasIntent=d.rows.some(r=>r[9]);el('intent').hidden=d.semantic!=='assisted-length-mapping/1';el('coordinated').hidden=d.semantic!=='assisted-affine/1';
 for(let option of [...el('filter').options].slice(4))option.disabled=!hasIntent;
  el('context').textContent=[s.mode=='run'?'Automatic':'Assisted export','FreeCAD '+s.freecad,s.jobs+' workers','Pack '+s.pack.slice(0,12)].join('   ·   ');
 for(let id of ['metrics','rows','compare'])el(id).replaceChildren();

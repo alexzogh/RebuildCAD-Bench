@@ -44,7 +44,13 @@ def features(shape):
             if v - u < 2 * math.pi - 1e-5:
                 kind = "cylindrical_arc"
             else:
-                kind = "bore" if f.Orientation == "Reversed" else "boss"
+                # Face orientation is relative to its underlying surface.
+                # Classify the physical wall by its normal towards the axis.
+                a, b, h, k = f.ParameterRange
+                angle, z = (a + b) / 2, (h + k) / 2
+                normal = f.normalAt(angle, z)
+                radial = f.valueAt(angle, z) - s.Center
+                kind = "bore" if normal.dot(radial) < 0 else "boss"
             counts[kind] += 1
             if kind == "bore":
                 bores[round(s.Radius, 2)] += 1

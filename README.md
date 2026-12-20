@@ -16,6 +16,19 @@ The [extended tests](docs/EXTENDED.md) add six scan-quality levels, 30 scan-deri
 
 **Blind-40 is open.** The [release](https://github.com/alexzogh/RebuildCAD-Bench/releases/tag/v1.2.0) contains inputs only. The original commitment is public. No reference models or answers are distributed. Both automated and assisted submissions are welcome and will be reported separately.
 
+## Mechanical-500 results
+
+All 1,000 conversions per build ran **automatically without user input** on the same 500 public synthetic designs in two representations. These are self-reported runs with FreeCAD 1.0.2, 14 workers, 360 seconds per adapter and native checks enabled.
+
+| Build | STL STEP | STL native | Cloud STEP | Cloud native | Signed edits |
+|---|---:|---:|---:|---:|---:|
+| [EA–EJ](examples/stepsculpt-eaej-500.json) | 500/500 | 475/500 | 391/500 | 391/500 | 14,440/14,440 |
+| [EK–ET](examples/stepsculpt-eket-500.json) | 500/500 | 500/500 | 416/500 | 416/500 | 14,540/14,540 |
+
+The 25 domes gained native histories in both formats. No previously passing cases were lost. Cloud misses were 25 tapered bushings, 25 island pockets, 25 hollow elbows, five pairs and four solid bends. All 30 real scan-derived T-LESS inputs failed to produce a whole STEP in both runs. Signed edit totals count attempted changes on tested controls. These results cannot predict general accuracy on unseen designs.
+
+The corrected EK–ET executable SHA-256 was `2df940e0a0797cf13800faec3b2ec301ccfba3da7417ff770858f1d2873a5e55`. The [Mechanical-8 rerun](examples/stepsculpt-eket-8.json) retained all previous passes. On [Mechanical-100](examples/stepsculpt-eket-100.json), all 100 STLs passed native checks and all 990 signed changes passed. The separate [assisted test](docs/affine100-eket.json) matched both target changes for one designated dimension per model. Mechanical-100 is a subset of Mechanical-500.
+
 ## Mechanical-100 and Mechanical-500
 
 [Interactive results](https://alexzogh.github.io/RebuildCAD-Bench/) · [Download the packs](https://github.com/alexzogh/RebuildCAD-Bench/releases/tag/v1.1.0) · [Run the extended tracks](docs/TRACKS.md) · [Submit results](https://github.com/alexzogh/RebuildCAD-Bench/issues/new?template=results.md)

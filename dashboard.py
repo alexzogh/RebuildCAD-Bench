@@ -13,8 +13,14 @@ def build(paths, dest):
     for path in paths:
         data = verify.audit(path)
         evidence = {}
-        if path.resolve() == bench.HERE / "examples/stepsculpt-mechanical100.json":
-            extra = bench.read(bench.HERE / "docs/mechanical100-semantic.json")
+        semantic_track = None
+        reports = {
+            "stepsculpt-mechanical100.json": "mechanical100-semantic.json",
+            "stepsculpt-eket-100.json": "affine100-eket.json",
+        }
+        if path.resolve().parent == bench.HERE / "examples" and path.name in reports:
+            extra = bench.read(bench.HERE / "docs" / reports[path.name])
+            semantic_track = extra["track"]
             bench.check(
                 extra["pack"] == data["settings"]["pack"]
                 and extra["tool"] == data["tool"],
@@ -46,6 +52,7 @@ def build(paths, dest):
             sets.append(
                 dict(
                     tool=data["tool"],
+                    semantic=semantic_track,
                     suite=data["suite"],
                     settings=data["settings"],
                     format=fmt,
