@@ -89,8 +89,12 @@ class Tracks(unittest.TestCase):
         data["tool"] = "</script><img src=x>"
         with tempfile.TemporaryDirectory() as root:
             f = Path(root) / "local.html"
+            local = Path(root) / "other.json"
+            bench.write(local, data)
+            dashboard.build([local], f)
             with patch("verify.audit", return_value=data):
-                dashboard.build([EXAMPLE], f)
+                with self.assertRaisesRegex(ValueError, "Semantic report mismatch"):
+                    dashboard.build([EXAMPLE], f)
             self.assertNotIn(data["tool"], f.read_text(encoding="utf8"))
 
     @unittest.skipUnless(os.getenv("CAD_PYTHON"), "Set CAD_PYTHON")
