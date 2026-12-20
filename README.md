@@ -8,6 +8,14 @@ RebuildCAD Bench runs converters locally on the same inputs, checks their output
 
 ![Offline report showing individual reconstruction and edit results](docs/report.png)
 
+## New in 1.2
+
+[Explore results and measured deviation](https://alexzogh.github.io/RebuildCAD-Bench/) · [Enter Blind-40](docs/CHALLENGE.md) · [Reproduce these runs](docs/EXTENDED.md)
+
+The [extended tests](docs/EXTENDED.md) add six scan-quality levels, 30 scan-derived T-LESS comparisons, an external 500-part CAD selection, coordinated parameter edits, assisted export bridges for Fusion and SOLIDWORKS, signed reports and a Linux adapter with restricted access. The dashboard groups results by matching settings. Select a second build to see cases gained and lost.
+
+**Blind-40 is open.** The [release](https://github.com/alexzogh/RebuildCAD-Bench/releases/tag/v1.2.0) contains inputs only. The original commitment is public. No reference models or answers are distributed. Both automated and assisted submissions are welcome and will be reported separately.
+
 ## Mechanical-100 and Mechanical-500
 
 [Interactive results](https://alexzogh.github.io/RebuildCAD-Bench/) · [Download the packs](https://github.com/alexzogh/RebuildCAD-Bench/releases/tag/v1.1.0) · [Run the extended tracks](docs/TRACKS.md) · [Submit results](https://github.com/alexzogh/RebuildCAD-Bench/issues/new?template=results.md)

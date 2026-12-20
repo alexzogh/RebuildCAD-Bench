@@ -1,0 +1,10 @@
+# Blind-40 · Open invitation
+
+Developers, labs and CAD users are invited to [submit a run](https://github.com/alexzogh/RebuildCAD-Bench/issues/new?template=results.md). Use the [input-only archive](https://github.com/alexzogh/RebuildCAD-Bench/releases/download/v1.2.0/blind40.zip) from the original [commitment](https://github.com/alexzogh/RebuildCAD-Bench/blob/v1.1.0/docs/TRACKS.md). The 40 designs have two representations each. The withheld target geometries share the public design families. This is a blind-reference challenge. The inputs become public at release, so disclose prior exposure and tuning.
+
+1. Freeze your version, command, hardware, adapter and settings before the first attempt. Record binary and adapter SHA-256 values. Check the ZIP digest against `ebf0e5ef070e77936c8fa1a0feb47c4f053d5879a28ab6a40a19e8ab3db47e74`.
+2. Run every input once in a clean directory. Budget 360 seconds per input and report concurrency. Preserve millimetres and orientation. Publish separate STL and cloud outcomes. Mark any assistance explicitly.
+3. Keep the directory names. Write `001-stl/model.step` and `001-npy/model.step` etc. Leave missing outputs missing. Keep a separate log and share only sanitized evidence with permission.
+4. Use the submission form to link a digest and reproduction instructions. Do not post binaries or native documents in issues. Arrange review of the submitted STEP files in a separate disposable environment. No server accepts uploads or executes submissions here.
+
+Custodians validate the private pack against `cba8361e2464ec36856600fc5667fc081592a86e18d25b366a0f943e20ae6fe6` and run `bench.py score` as in [the track guide](TRACKS.md). Keep answers, the seed, filenames revealing the families and individual distances private while the challenge is active. Publish only aggregate counts plus attested methodology. Reserve the independent designation for a second evaluator who actually reproduced a frozen run. Export scoring by itself establishes no automation claim.

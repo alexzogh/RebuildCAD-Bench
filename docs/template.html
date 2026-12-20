@@ -10,8 +10,14 @@
 <p id="context"></p><section id="metrics" aria-live="polite"></section>
 <details id="intent"><summary>Did the right dimension change? &nbsp; 62 of 67 mapped cases matched</summary>
 <p>In a separate assisted test, each change had to match a specific edited reference. All five hollow elbows regenerated but kept wall thickness constant. The reference kept the bore constant. Another 28 cases lacked a unique supported mapping and five lacked passing native results.</p>
-<a href="https://github.com/alexzogh/RebuildCAD-Bench/blob/main/docs/mechanical100-semantic.json">Inspect the edit evidence</a></details>
-<h2>Runs with matching test settings</h2><aside><table><thead><tr><th>Application</th><th>STEP</th><th>Native</th><th>Edits</th></tr></thead><tbody id="compare"></tbody></table></aside>
+<a href="https://github.com/alexzogh/RebuildCAD-Bench/blob/main/docs/mechanical100-semantic.json">Inspect single edits</a><p>A second assisted test adjusted related dimensions together. This matched the requested change on all 95 available native models. Five models still had no passing native geometry.</p><a href="https://github.com/alexzogh/RebuildCAD-Bench/blob/main/docs/affine100.json">Inspect coordinated edits</a></details>
+<nav><button id="download" style="color:#6de4ca;text-decoration:underline">Download case summary ↓</button><a href="https://github.com/alexzogh/RebuildCAD-Bench/releases/tag/v1.2.0">Take the blind challenge ↗</a></nav>
+<details style="margin-top:1rem"><summary>Compare builds by track</summary>
+<section><label>Input<select id="track"><option value="stl">STL</option><option value="npy">Complete cloud</option></select></label><label>Rank by<select id="metric"><option>STEP</option><option>Native models</option><option>Signed edits</option></select></label></section>
+<div id="history"></div><p>Each group uses the same pack and evaluation settings. Equal scores are tied. Self-reported examples only.</p></details>
+<!--LAB-->
+<h2>Runs with matching test settings</h2>
+<div id="delta" aria-live="polite"></div><aside><table><thead><tr><th>Application</th><th>STEP</th><th>Native</th><th>Edits</th></tr></thead><tbody id="compare"></tbody></table></aside>
 <p>Counts include missing outputs. Edit totals only cover exercised controls. The distance column shows the largest sampled deviation across both directions.</p>
 <nav><h2 id="count">Cases</h2><input id="search" type="search" placeholder="Search part or ID" aria-label="Search part or ID"></nav>
 <aside><table><thead><tr><th>Case</th><th>Design</th><th>STEP</th><th>Native</th><th>Edits</th><th><button id="sort">Max mm ↕</button></th><th>Seconds</th><th>Status</th><th>Intent test</th></tr></thead><tbody id="rows"></tbody></table></aside>
@@ -31,6 +37,18 @@ for(let option of [...el('filter').options].slice(4))option.disabled=!hasIntent;
 for(let id of ['metrics','rows','compare'])el(id).replaceChildren();
 stats(d).forEach(([a,b],i)=>{let panel=document.createElement('article'),num=document.createElement('strong'),bar=document.createElement('progress');panel.textContent=['STEP geometry','Native models','Signed edits'][i];num.textContent=ratio([a,b]);panel.append(num);if(b){bar.value=a;bar.max=b;bar.setAttribute('aria-label',panel.firstChild.textContent);panel.append(bar)}el('metrics').append(panel)});
 data.filter(x=>x.format==d.format&&JSON.stringify(x.settings)==JSON.stringify(s)).forEach(x=>row('compare',[x.tool,...stats(x).map(ratio)]));
+el('delta').replaceChildren();
+for(let other of data.filter(x=>x!==d&&x.format==d.format&&JSON.stringify(x.settings)==JSON.stringify(s))){
+ let panel=document.createElement('details'),heading=document.createElement('summary');
+ heading.textContent='Case changes relative to '+other.tool;panel.append(heading);
+ for(let k of (s.native?[2,3]:[2])){
+ let gained=[],lost=[];
+ d.rows.forEach((r,i)=>{if(r[k]!==other.rows[i][k])(r[k]?gained:lost).push(r[0])});
+ let p=document.createElement('p');p.textContent=(k===2?'STEP':'Native')+' · '+gained.length+' gained · '+lost.length+' lost';
+ panel.append(p);
+ for(let [title,ids] of [['Gained',gained],['Lost',lost]])if(ids.length){let note=document.createElement('small');note.textContent=title+' · '+ids.join(', ');panel.append(note,document.createElement('br'))}
+ }
+ el('delta').append(panel)}
 let list=d.rows.filter(r=>[true,!r[2],s.native&&r[2]&&!r[3],r[3],r[9]=='fail',r[9]=='unmapped'][el('filter').selectedIndex]&&r.slice(0,2).join(' ').toLowerCase().includes(el('search').value.toLowerCase()));
 if(order)list.sort((a,b)=>order*((a[7]??-1)-(b[7]??-1)));
 el('count').textContent=list.length+' of '+d.rows.length+' cases';
@@ -38,4 +56,6 @@ let flag=x=>x?'Pass':'Fail';
 for(let [id,name,step,native,ok,n,t,mm,status,intent] of list)row('rows',[id,name,flag(step),s.native?flag(native):'—',ratio([ok,n]),mm?.toFixed(5)??'—',t?.toFixed(2)??'—',status,intent??'-']);
 }
 el('tool').onchange=()=>{el('filter').selectedIndex=0;el('search').value='';render()};el('filter').onchange=el('search').oninput=render;el('sort').onclick=()=>{order=order===-1?1:-1;render()};render()
-</script></html>
+</script>
+<script>const surfaces=/*SURFACES*/{};
+/*LABJS*/</script></html>

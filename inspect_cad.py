@@ -145,17 +145,31 @@ def semantic(pack, key, model, control, dest, engine, python):
     try:
         if engine == "freecad":
             doc = c.App.openDocument(str(model.resolve()))
-            name, prop = control.split(".")
-            obj = doc.getObject(name)
+            # A mapped control may be an affine combination. Ratios express
+            # change in each CAD length per millimetre of reference change.
+            bindings = []
+            for token in control.split(","):
+                ref, sep, ratio = token.partition("@")
+                name, prop = ref.split(".")
+                obj = doc.getObject(name)
+                b.check(
+                    obj and obj.getTypeIdOfProperty(prop) == "App::PropertyLength",
+                    "Expected a length",
+                )
+                initial = getattr(obj, prop).Value
+                slope = float(ratio) if sep else initial / meta["mm"]
+                b.check(math.isfinite(slope) and slope != 0, "Invalid slope")
+                bindings.append((obj, prop, initial, slope))
             b.check(
-                obj and obj.getTypeIdOfProperty(prop) == "App::PropertyLength",
-                "Expected a length",
+                len({(obj.Name, prop) for obj, prop, *_ in bindings}) == len(bindings),
+                "Duplicate control",
             )
-            start = getattr(obj, prop).Value
+            start = meta["mm"]
 
             def rebuild(value, label):
                 if label != "base":
-                    setattr(obj, prop, value)
+                    for obj, prop, initial, slope in bindings:
+                        setattr(obj, prop, initial + slope * (value - start))
                 return c.body_shape(doc)
         else:
             b.check(python, "Set --python to the CAD interpreter")

@@ -1,0 +1,136 @@
+{
+  "adapter": "4f5e23d35ef0a4d09ed9577954c4d69c7f246e8ff13f31a31eb057798d929cc8",
+  "rows": [
+    {
+      "artifacts": {},
+      "case": "001-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 0.177,
+      "status": "adapter_error",
+      "step": false,
+      "title": "bolt-plate"
+    },
+    {
+      "artifacts": {},
+      "case": "002-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 0.19,
+      "status": "adapter_error",
+      "step": false,
+      "title": "stepped-hub"
+    },
+    {
+      "artifacts": {},
+      "case": "003-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 0.179,
+      "status": "adapter_error",
+      "step": false,
+      "title": "island-pocket"
+    },
+    {
+      "artifacts": {},
+      "case": "004-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 0.177,
+      "status": "adapter_error",
+      "step": false,
+      "title": "hollow-rail"
+    },
+    {
+      "artifacts": {},
+      "case": "005-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 0.169,
+      "status": "adapter_error",
+      "step": false,
+      "title": "rounded-cap"
+    },
+    {
+      "artifacts": {},
+      "case": "006-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 0.167,
+      "status": "adapter_error",
+      "step": false,
+      "title": "tapered-boss"
+    },
+    {
+      "artifacts": {},
+      "case": "007-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 0.168,
+      "status": "adapter_error",
+      "step": false,
+      "title": "quarter-bend"
+    },
+    {
+      "artifacts": {},
+      "case": "008-npy",
+      "controls": 0,
+      "edits": 0,
+      "format": "npy",
+      "native": false,
+      "passed_edits": 0,
+      "seconds": 0.187,
+      "status": "adapter_error",
+      "step": false,
+      "title": "pair"
+    }
+  ],
+  "settings": {
+    "designs": 8,
+    "formats": [
+      "npy"
+    ],
+    "freecad": "1.0.2",
+    "jobs": 4,
+    "mode": "run",
+    "native": true,
+    "pack": "655d2c8bc6929069e197e1e2e4957e94aa21427ab70bd835233ad026f431868d",
+    "protocol": "rebuildcad/1",
+    "runner": "76772c4147321986b19991f238ea5eb5b369cc530c301f6e34f68dcce4e402aa",
+    "timeout": 360,
+    "worker": "52ea3f45b2c90cb4fdc922e45e6653de26f28d27e2da48cff1b19e5be522d583"
+  },
+  "suite": "mechanical-8-degraded",
+  "summary": {
+    "npy": {
+      "controls": 0,
+      "edits": 0,
+      "inputs": 8,
+      "native": 0,
+      "passed_edits": 0,
+      "step": 0
+    }
+  },
+  "tool": "StepSculpt EA-EJ"
+}

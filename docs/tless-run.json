@@ -1,0 +1,128 @@
+{
+  "adapter": "4f5e23d35ef0a4d09ed9577954c4d69c7f246e8ff13f31a31eb057798d929cc8",
+  "jobs": 3,
+  "pairs": "780cf94dfca17387a2d87852cf5b4c5018bfd7485132536b177e921ee7384235",
+  "rows": [
+    {
+      "case": "001-scan",
+      "status": "error"
+    },
+    {
+      "case": "002-scan",
+      "status": "error"
+    },
+    {
+      "case": "003-scan",
+      "status": "error"
+    },
+    {
+      "case": "004-scan",
+      "status": "error"
+    },
+    {
+      "case": "005-scan",
+      "status": "error"
+    },
+    {
+      "case": "006-scan",
+      "status": "error"
+    },
+    {
+      "case": "007-scan",
+      "status": "error"
+    },
+    {
+      "case": "008-scan",
+      "status": "error"
+    },
+    {
+      "case": "009-scan",
+      "status": "error"
+    },
+    {
+      "case": "010-scan",
+      "status": "error"
+    },
+    {
+      "case": "011-scan",
+      "status": "error"
+    },
+    {
+      "case": "012-scan",
+      "status": "error"
+    },
+    {
+      "case": "013-scan",
+      "status": "error"
+    },
+    {
+      "case": "014-scan",
+      "status": "error"
+    },
+    {
+      "case": "015-scan",
+      "status": "error"
+    },
+    {
+      "case": "016-scan",
+      "status": "error"
+    },
+    {
+      "case": "017-scan",
+      "status": "error"
+    },
+    {
+      "case": "018-scan",
+      "status": "error"
+    },
+    {
+      "case": "019-scan",
+      "status": "error"
+    },
+    {
+      "case": "020-scan",
+      "status": "error"
+    },
+    {
+      "case": "021-scan",
+      "status": "error"
+    },
+    {
+      "case": "022-scan",
+      "status": "error"
+    },
+    {
+      "case": "023-scan",
+      "status": "error"
+    },
+    {
+      "case": "024-scan",
+      "status": "error"
+    },
+    {
+      "case": "025-scan",
+      "status": "error"
+    },
+    {
+      "case": "026-scan",
+      "status": "error"
+    },
+    {
+      "case": "027-scan",
+      "status": "error"
+    },
+    {
+      "case": "028-scan",
+      "status": "error"
+    },
+    {
+      "case": "029-scan",
+      "status": "error"
+    },
+    {
+      "case": "030-scan",
+      "status": "error"
+    }
+  ],
+  "timeout": 360
+}

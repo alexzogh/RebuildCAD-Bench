@@ -1,0 +1,3002 @@
+[
+  {
+    "faces": 13,
+    "path": "Mechanical Parts/Fasteners/Washers/Metric/DIN463_M33TabWasher.step",
+    "sha": "059415452768ed5dd75bc558cefc704630cc1165",
+    "solids": 1
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Equal Angle Bars/Angle Bar L80x80x10 EN10056 S235JR.step",
+    "sha": "a99b295e9d2194510d0d7429603644b51bd819dd",
+    "solids": 1
+  },
+  {
+    "faces": 49,
+    "path": "Mechanical Parts/Pulleys/GT2Pulley-V3.stp",
+    "sha": "0c554e4233792e4785df0c9ab3f2dd8a8602dcd4",
+    "solids": 1
+  },
+  {
+    "faces": 119,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215cx\u2077\u2044\u2083\u2082/Sprocket ANSI simplex \u215cx\u2077\u2044\u2083\u2082 z10.step",
+    "sha": "b594648aa7b139ee41ca2d25cf0f761f5422e82b",
+    "solids": 1
+  },
+  {
+    "faces": 62,
+    "path": "Architectural Parts/Doors/Metal/Slinding door 2 sheets with glass.step",
+    "sha": "1dcb3a46438e308c2fd0e22ea930fb942a6c8f35",
+    "solids": 7
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Rectangular Hollow Sections/Rectangular hollow section 160x80x6 EN10219 S235JRH.step",
+    "sha": "87d695828afcebacf41fcf84ccebe386468ca448",
+    "solids": 1
+  },
+  {
+    "faces": 19,
+    "path": "Industrial Design/Appliances/TV_50inches.step",
+    "sha": "23ffddc575c49b24bb61016fd89267da486a4764",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Electrical Parts/Servos/Emax-ES08A/servo-screw-2x7_5mm.step",
+    "sha": "c0171c821c568935ccd35bfa1490b858387a5185",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Square Hollow Sections/Square hollow section 120x120x10 EN10219 S235JRH.step",
+    "sha": "6d3e6b638797c3787f4ae388aa22f0efc9f1f534",
+    "solids": 1
+  },
+  {
+    "faces": 15,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4762 Hexagon socket head cap screws/Screw M8x40 ISO4762 8,8 A2K.step",
+    "sha": "22a7bd5cdc3f8d711d6a4ea1c7320fec2d62b859",
+    "solids": 1
+  },
+  {
+    "faces": 113,
+    "path": "Electro-pneumatic/Cylinders/PM-16-100-CYLINDER.STEP",
+    "sha": "304d7dffceb7ea94fb0b16890d3802526d78954b",
+    "solids": 4
+  },
+  {
+    "faces": 20,
+    "path": "Electro-pneumatic/Fixings/PM-25-AB-FM.STEP",
+    "sha": "712361dbb44ca542f8279ae455ab6407bfe4ed16",
+    "solids": 1
+  },
+  {
+    "faces": 12,
+    "path": "Mechanical Parts/Profiles EN/DIN1026-2 UPE-Profiles/UPE-Profile 360 DIN1026-2 S235JR.step",
+    "sha": "e063127a473eaa61be9354c3bc6e5c7ffb8879e0",
+    "solids": 1
+  },
+  {
+    "faces": 41,
+    "path": "Electrical Parts/Servos/SG-90/SG90-4-arms-horn.step",
+    "sha": "98aec0dfc4cdb0e24ed46cb2de77a826b6b34e9e",
+    "solids": 1
+  },
+  {
+    "faces": 51,
+    "path": "Architectural Parts/Doors/Glass/Simple glass door with lintel and handles.step",
+    "sha": "ffdf8dab2a80ea948229252a7c62cf49f0b23326",
+    "solids": 10
+  },
+  {
+    "faces": 133,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 5x2,5/Sprocket ISO606 simplex 5x2,5 z14.step",
+    "sha": "c35f78251457f8cf7732bb3cad5fab9b013e1eaa",
+    "solids": 1
+  },
+  {
+    "faces": 134,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 8x3,0/Sprocket ISO606 simplex 8x3,0 z18.step",
+    "sha": "ee820dd298f9b93d69859a0e51eaf19f317465ac",
+    "solids": 1
+  },
+  {
+    "faces": 40,
+    "path": "Electronics Parts/Diodes/SMD/SOD-323.step",
+    "sha": "e51021867506891e2537365ecb76c972087537aa",
+    "solids": 3
+  },
+  {
+    "faces": 94,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 1\u00bex1\u00bc/Sprocket ANSI simplex 1\u00bex1\u00bc z08.step",
+    "sha": "8ca01a31e9ae2d5c430fe4cf340ecc2ae66d6318",
+    "solids": 1
+  },
+  {
+    "faces": 17,
+    "path": "Generic objects/Scale Models/Sol Expert/1_87/Dir_A.step",
+    "sha": "423edf7205d90db80e551f24273e007768009dbc",
+    "solids": 1
+  },
+  {
+    "faces": 16,
+    "path": "Mechanical Parts/Bearings/Ball Bearings/6803-2RS_Ball_Bearing.step",
+    "sha": "a876806fd108769593a748c5ae5b88245b4b88b3",
+    "solids": 1
+  },
+  {
+    "faces": 129,
+    "path": "Electronics Parts/Connectors/SATA-connectors/sata-data.step",
+    "sha": "ea7b1f7cc8eaac0e1d9cc60649534b587cd0da81",
+    "solids": 1
+  },
+  {
+    "faces": 182,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u2075\u2044\u2081\u2086/Sprocket ANSI simplex \u00bdx\u2075\u2044\u2081\u2086 z16.step",
+    "sha": "a68ebc90fcaad4ddc996372b9c320a43c0fdcf00",
+    "solids": 1
+  },
+  {
+    "faces": 48,
+    "path": "Mechanical Parts/Fasteners/T-nuts/TNut_2020_Slot6_Sliding_M2.step",
+    "sha": "5fcbd9ff9f37d83051334b6843e337543b5fe1a2",
+    "solids": 1
+  },
+  {
+    "faces": 63,
+    "path": "Mechanical Parts/Mountings/2020_V-slot_Al_extrusion/2020x50_V_slot_profile-Part.step",
+    "sha": "aaa49a5089cddb72cb87ebf876f36f64d451eee7",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-3 HE-A-Profiles/HE-A-Profile 180 DIN1025-3 S235JR.step",
+    "sha": "6afa5c315b6298af457eff0b91528b89574392f7",
+    "solids": 1
+  },
+  {
+    "faces": 46,
+    "path": "Electronics Parts/Inductors/SMD/L_0805.step",
+    "sha": "cb662e4d8650c8c313394c47ccfc62084bbf200f",
+    "solids": 3
+  },
+  {
+    "faces": 210,
+    "path": "Electronics Parts/Buttons/THT/Electronic_Button.step",
+    "sha": "0cbeec75b311c785913d908783d4a915f24de59f",
+    "solids": 4
+  },
+  {
+    "faces": 55,
+    "path": "Mechanical Parts/Profiles EN/Misumi_profiles/misumi_profile_hfs_serie6_w8_30x30.step",
+    "sha": "358a2b85333ea521d50e0f8c1d10e890fde69dae",
+    "solids": 1
+  },
+  {
+    "faces": 63,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 6x2,8/Sprocket ISO606 simplex 6x2,8 z08.step",
+    "sha": "88044175beb0e668255c9ce06ca6455d5b44dffe",
+    "solids": 1
+  },
+  {
+    "faces": 30,
+    "path": "Pipes and tubes/Water tank 500L flat.step",
+    "sha": "15e12d961609d2b86cc10b997c71090511c41819",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Mechanical Parts/Fasteners/RetainingRings/Metric/DIN471_CLASS_A_M10RetainingRings.step",
+    "sha": "32dc0db600e5629505ca8bf675854190ea947563",
+    "solids": 1
+  },
+  {
+    "faces": 62,
+    "path": "Mechanical Parts/Profiles EN/Makerbeam/makerbeam_900mm.stp",
+    "sha": "590702886262f1338a77b6ecd6323ca3b9642454",
+    "solids": 1
+  },
+  {
+    "faces": 56,
+    "path": "Generic objects/plastic_part_PcBox.step",
+    "sha": "2b76744c182b051998c44261fdee0da84194fd65",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Architectural Parts/Construction blocks/Concrete block 9x19x19.step",
+    "sha": "2871eb3c03128011052db356b33d30b98c403691",
+    "solids": 1
+  },
+  {
+    "faces": 122,
+    "path": "Symbols/Recycling Codes/PLA.stp",
+    "sha": "d9feb5cb15d896ae652a4e8e9f1d7ef1e77c28d2",
+    "solids": 7
+  },
+  {
+    "faces": 200,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/straight/1x5-male-pin-header.step",
+    "sha": "5bbf82abc9dd18d3937d00c4f5248a9c7345e0e4",
+    "solids": 5
+  },
+  {
+    "faces": 94,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bex\u2077\u2044\u2081\u2086/Sprocket ANSI simplex \u00bex\u2077\u2044\u2081\u2086 z08.step",
+    "sha": "e63bc424983580425e1396bb92448b9a095ea60e",
+    "solids": 1
+  },
+  {
+    "faces": 182,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 2x1\u00bc/Sprocket ANSI simplex 2x1\u00bc z16.step",
+    "sha": "677a44155cd5fd9d1ec7fd1348b7b8ba3489f4f5",
+    "solids": 1
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Unequal Angle Bars/Angle Bar 100x50x6 EN10056 S235JR.step",
+    "sha": "42982cef6d5024709a840a89670e791ca0eb9809",
+    "solids": 1
+  },
+  {
+    "faces": 93,
+    "path": "Electrical Parts/fans/fan-50x50mm.step",
+    "sha": "cbe18928b8d15f73e18bb899c926fac57858f465",
+    "solids": 2
+  },
+  {
+    "faces": 194,
+    "path": "Electronics Parts/IC/SMD/14SOIC-N.step",
+    "sha": "0b1f4ca585e2b1c6d2fd039c9838849d142d685c",
+    "solids": 1
+  },
+  {
+    "faces": 12,
+    "path": "Electrical Parts/Batteries/battery-AA.step",
+    "sha": "3ac6c8d0800bc53619d0c695fe019b8d5fe17ac6",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-2 HE-B-Profiles/HE-B-Profile 400 DIN1025-2 S235JR.step",
+    "sha": "acb7375c1227464fb776805f229d60879ac27dcd",
+    "solids": 1
+  },
+  {
+    "faces": 59,
+    "path": "Industrial Design/Jewelry/Diamond/Diamond 5mm.step",
+    "sha": "be504de56b554d2fd169281df80b61a083d5f02d",
+    "solids": 1
+  },
+  {
+    "faces": 24,
+    "path": "Industrial Design/Shelf/IKEA_Kallax_77x42cm.step",
+    "sha": "80c8c2e7f1226da9087111ea08405c265ee25c8e",
+    "solids": 1
+  },
+  {
+    "faces": 47,
+    "path": "Industrial Design/Connectors/Ironsmith Parts/SAIT250_L64_H93.step",
+    "sha": "5dc1ddff09f82be086f24d76f6997214e0e335e3",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-4 HE-M-Profiles/HE-M-Profile 1000 DIN1025-4 S235JR.step",
+    "sha": "00d4dd2cf75b76c52c2396d0e6ebc9ef6578d9fb",
+    "solids": 1
+  },
+  {
+    "faces": 83,
+    "path": "Mechanical Parts/Fasteners/Shaft Couplers & Dowel Pins/Zaxis_coupling_5x8mm.step",
+    "sha": "a21a8bc865f6bbd0afa4701eaac13dd821af284d",
+    "solids": 3
+  },
+  {
+    "faces": 98,
+    "path": "Electronics Parts/Connectors/dupont-connectors/dupont-2_54mm-female-conn-1x2.step",
+    "sha": "bc4ab965651409e8417ddf35adbde9ae08ed96ba",
+    "solids": 4
+  },
+  {
+    "faces": 25,
+    "path": "Electrical Parts/Motors/Stepper/28BYJ-48/28BYJ-48_4_arms_horn.step",
+    "sha": "4fe3084506d11f91a6cb1e5bd61d51e1a390210e",
+    "solids": 1
+  },
+  {
+    "faces": 212,
+    "path": "Electronics Parts/Heatsinks/heat-sink-19x19x5mm.step",
+    "sha": "c77fcdb8b39d5a2c50dba9a4fe60ca73cda5e82f",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-5 IPE-Profiles/IPE-Profile 550 DIN1025-5 S235JR.step",
+    "sha": "912c55418854de094fcf245380682968b877c1d4",
+    "solids": 1
+  },
+  {
+    "faces": 84,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/right-angle/1x3-male-pin-header-right-angle-type-II.step",
+    "sha": "37f9996499c6de5ff0464725a1a8feea646fe33b",
+    "solids": 4
+  },
+  {
+    "faces": 13,
+    "path": "Generic objects/Scale Models/Cement mixer truck/wheel_arch.stp",
+    "sha": "aacca144c8fd24d49f43f46455fa59c1725c8e78",
+    "solids": 1
+  },
+  {
+    "faces": 110,
+    "path": "Electrical Parts/Motors/Stepper/NEMA/Old/NEMA-17_Stepper_Motor_40mm_with_connector.step",
+    "sha": "fa97a1da0c0d43bd9eab3ac7efa74e2cbe0f2694",
+    "solids": 1
+  },
+  {
+    "faces": 46,
+    "path": "Electronics Parts/Optical/SHARP/0A41SK/SHARP-0A41SK.step",
+    "sha": "b51a1aaac8ba5a82b6a8559c5a98a2bb19768a6b",
+    "solids": 1
+  },
+  {
+    "faces": 139,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/female/1x7-female-pin-header.step",
+    "sha": "29affc3624f9243f0a30aac950f01f2cfbe4f8e4",
+    "solids": 8
+  },
+  {
+    "faces": 99,
+    "path": "Electronics Parts/Fuses/SMD/F1812-505k.step",
+    "sha": "c005de85ac00af3901c0aeb26abc58709c612444",
+    "solids": 8
+  },
+  {
+    "faces": 94,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u00bc/Sprocket ANSI simplex \u00bdx\u00bc z08.step",
+    "sha": "11b98ddac756be7909bf912104ef40b0dc659205",
+    "solids": 1
+  },
+  {
+    "faces": 151,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215dx\u215c/Sprocket ANSI simplex \u215dx\u215c z13.step",
+    "sha": "2ef642321c40999de62e125a222871684551e060",
+    "solids": 1
+  },
+  {
+    "faces": 41,
+    "path": "Electronics Parts/Capacitors/SMD/capsmd4x3.step",
+    "sha": "c63647210167a2013f0f06a2bbf5eb4f606b8797",
+    "solids": 4
+  },
+  {
+    "faces": 112,
+    "path": "Electronics Parts/Resistors/R_Array_4x0603.step",
+    "sha": "552c828249bc8be6463417b04c2b996ac4b8609a",
+    "solids": 10
+  },
+  {
+    "faces": 340,
+    "path": "Architectural Parts/Windows/Fixed/Shutter.step",
+    "sha": "53c853fdc4a771a4fc546a4dee040640b2117f64",
+    "solids": 34
+  },
+  {
+    "faces": 23,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4762_Hex_Socket_Head_Cap_Screw_M4x6.step",
+    "sha": "f28bf295197fc42096ec4b8298dccfde13bf4512",
+    "solids": 1
+  },
+  {
+    "faces": 33,
+    "path": "Mechanical Parts/Bearings/linear_bearings/LMK10luu.step",
+    "sha": "3d9541c0b4b29bf5c64ad3143f3b455c8e72bfad",
+    "solids": 1
+  },
+  {
+    "faces": 102,
+    "path": "Generic objects/KeyChains/STEP/Inkscape.step",
+    "sha": "20fe890d198af4067e0551e9cb2a2ff747627484",
+    "solids": 1
+  },
+  {
+    "faces": 52,
+    "path": "Electronics Parts/Photoresistor/Photoresistor.step",
+    "sha": "2137e8e1d472005842fff567628e3aa0137e3a80",
+    "solids": 1
+  },
+  {
+    "faces": 195,
+    "path": "Electronics Parts/Switch/Limit switch/Microswitch_SPDT_Vertical.step",
+    "sha": "aa7e3c57bbeb79ce0c006cf9ff6c6220361cbde5",
+    "solids": 7
+  },
+  {
+    "faces": 114,
+    "path": "Mechanical Parts/Mountings/Gantry_plate/Gantry_plate_20mm_v_slot.step",
+    "sha": "568f4f1feb0ad926c6d65da034e7cd889a5ab613",
+    "solids": 2
+  },
+  {
+    "faces": 107,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u215b/Sprocket ANSI simplex \u00bdx\u215b z09.step",
+    "sha": "ef5cb50479ea4b8029fb648556d51e92c19eaf98",
+    "solids": 1
+  },
+  {
+    "faces": 84,
+    "path": "Mechanical Parts/Bearings/624ZZ_Ball_Bearing.stp",
+    "sha": "20b1c6a8e0615657a65d027d7591b784df8f35c4",
+    "solids": 1
+  },
+  {
+    "faces": 66,
+    "path": "Electrical Parts/Endstop/endstop.stp",
+    "sha": "347ecb44c543359e1f5423d348baaad51e3c2984",
+    "solids": 3
+  },
+  {
+    "faces": 93,
+    "path": "Computing/Storage/SD/Generic_SD_card.step",
+    "sha": "9ea41b55c0cd0b521346144cba49a1d2c8080135",
+    "solids": 1
+  },
+  {
+    "faces": 53,
+    "path": "Mechanical Parts/Mountings/SC8UU/SC8UU.step",
+    "sha": "12dfd0fe18af12cc34eded63970a63d8499989b3",
+    "solids": 3
+  },
+  {
+    "faces": 28,
+    "path": "Electrical Parts/Servos/SpringRC-SM-S4303R/SM-S4303R-small-rounded-horn.step",
+    "sha": "213ae1d9d5d86840c95517d5162ede5300de6a0b",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Industrial Design/Locks/cabinet_lock_40x42mm.step",
+    "sha": "29969642ea823548858c18828e67871a64282ccc",
+    "solids": 1
+  },
+  {
+    "faces": 43,
+    "path": "Industrial Design/Chairs/SimpleChair.step",
+    "sha": "5a6f63da62ae24a3fed19d6550a1742fe5419ad1",
+    "solids": 1
+  },
+  {
+    "faces": 171,
+    "path": "Electronics Parts/Connectors/HDMI-connectors/hdmi-connector.step",
+    "sha": "c81f35e5a7d02fb915371218b01be832147e1d12",
+    "solids": 1
+  },
+  {
+    "faces": 161,
+    "path": "Electronics Parts/Connectors/female/3pin-female-2.54mm-connector.step",
+    "sha": "f402014d290591444c9543002d369c64b096f22a",
+    "solids": 7
+  },
+  {
+    "faces": 15,
+    "path": "Mechanical Parts/Fasteners/Nuts/Metric/ISO4032_Hex_Nut_M4.step",
+    "sha": "21b7a1bf3c55fb3eafc61436b8f72be1bd972f8d",
+    "solids": 1
+  },
+  {
+    "faces": 25,
+    "path": "Electronics Parts/LEDs/led-5mm.step",
+    "sha": "fdf44da60006e9f94e03b9233f08d7a223a8b3e1",
+    "solids": 3
+  },
+  {
+    "faces": 62,
+    "path": "Architectural Parts/Roof/steel-sheets-3000mm.step",
+    "sha": "04c27a427ec63bceb94d06e49aaf0bbd1f527333",
+    "solids": 1
+  },
+  {
+    "faces": 55,
+    "path": "Industrial Design/Beds/SingleBed_900x2000mm.step",
+    "sha": "762669fe87e97d6591dccf2fdac64f4fe61f83b0",
+    "solids": 2
+  },
+  {
+    "faces": 104,
+    "path": "Electrical Parts/Breakers/Schneider_EZ9F16110_MCB/Schneider_EZ9F16110_MCB.step",
+    "sha": "2787e2f2c286916695fdddc37cfeec4cedda4110",
+    "solids": 5
+  },
+  {
+    "faces": 60,
+    "path": "Electronics Parts/Connectors/power-connectors/housing-2-54mm-2p.step",
+    "sha": "60dfbd4b9c6cb16456ec6dbab646d917237f5ab9",
+    "solids": 1
+  },
+  {
+    "faces": 40,
+    "path": "Mechanical Parts/Mountings/Corner/2020_corner_bracket-Corner.step",
+    "sha": "cdbd2f55ca29c85fb5ff03a0762f6b8b7d4e7211",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Mechanical Parts/Carpentry iron profile/Perfil_R_5853.step",
+    "sha": "2dfc8cf0c854c7b82d9cbd8f2ca6d500f6720ba2",
+    "solids": 1
+  },
+  {
+    "faces": 272,
+    "path": "Mechanical Parts/Profiles EN/Generic/Profile-20x40-B-Type_Slot6.step",
+    "sha": "f6ca45eeeafc04c0f0bea5ce5dbf5e2c030d0fca",
+    "solids": 1
+  },
+  {
+    "faces": 109,
+    "path": "Electronics Parts/Jumpers/jumper-cap-2.54mm.step",
+    "sha": "dbdfd5b577ea8cad9fdf0519dce1818a91ac2347",
+    "solids": 3
+  },
+  {
+    "faces": 23,
+    "path": "Mechanical Parts/Mountings/SK08/SK08-SK08.step",
+    "sha": "6ff557c8c58322191f94b1e2404f0b65afff93f0",
+    "solids": 1
+  },
+  {
+    "faces": 42,
+    "path": "Mechanical Parts/Mountings/Slot_T_nuts/T_type_square_nut-20S-M5.step",
+    "sha": "41625401b7a019b85944e1794ad5bcb5a9a36038",
+    "solids": 1
+  },
+  {
+    "faces": 58,
+    "path": "Architectural Parts/Doors/Wood/Single door with trims.step",
+    "sha": "5382d448ae6e95fc50e37c2cea7a1a751e8b8cb0",
+    "solids": 5
+  },
+  {
+    "faces": 30,
+    "path": "Mechanical Parts/Mountings/DIN rail EN60715/din_rail.step",
+    "sha": "815c30a4f8952adb83b689d1d2b26f20bbe70fb9",
+    "solids": 1
+  },
+  {
+    "faces": 76,
+    "path": "HVAC/Ducts/Rectangular/Conections/Extended_retangular_bend.step",
+    "sha": "dbf97edfa2d0c6671a76a454c525c8e931ec6367",
+    "solids": 4
+  },
+  {
+    "faces": 13,
+    "path": "Mechanical Parts/Fasteners/Standoff/Hex-Standoff-M3-12mm-Male-Female.step",
+    "sha": "b71d626b99c2a1b62deb0926fd9ab463fb2086a7",
+    "solids": 1
+  },
+  {
+    "faces": 32,
+    "path": "Industrial Design/Coffee Tables/IKEA_Lack_900_550_450.step",
+    "sha": "1d2ab6c174a3d137ec50ad9dc6c812e249412417",
+    "solids": 2
+  },
+  {
+    "faces": 66,
+    "path": "Logistics/Shipping Containers/Euro Palettes/Type 6/euro-palette-type6.step",
+    "sha": "a0b8309cae8d581b723ec8bd144a5b6b63a0d7da",
+    "solids": 1
+  },
+  {
+    "faces": 116,
+    "path": "Industrial Design/Tables/Wooden Folding Table.step",
+    "sha": "8870a53f4b3c70c8f9996040f02dedd1427ff1a2",
+    "solids": 14
+  },
+  {
+    "faces": 21,
+    "path": "Electrical Parts/Servos/Futaba3003/Futaba3003-horn-bolt.stp",
+    "sha": "6f4a000e14b8ce45d6ca66ffe719a17b21f630e6",
+    "solids": 1
+  },
+  {
+    "faces": 35,
+    "path": "Electronics Parts/Connectors/Audio-connectors/3-5mm-audio-jack.step",
+    "sha": "22b9616725f47adbf8f54bd4d4f233436c66654d",
+    "solids": 1
+  },
+  {
+    "faces": 86,
+    "path": "Electronics Parts/Transistors/mosfet-P55NF06L.step",
+    "sha": "8a9d5160349e8d34fa2e9bacaaf133a0c4c530ca",
+    "solids": 5
+  },
+  {
+    "faces": 42,
+    "path": "Architectural Parts/Windows/Sash/Sash window.step",
+    "sha": "53f612a4354782806fa1acdaaa508a591f2623e9",
+    "solids": 5
+  },
+  {
+    "faces": 213,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/box/2x5-pin-box-header-male-right-angle.step",
+    "sha": "784dad501703192322dd54a1f861d4a8acef6c6b",
+    "solids": 11
+  },
+  {
+    "faces": 52,
+    "path": "Electronics Parts/Transistors/Mosfet/SMD/SOT23-3.step",
+    "sha": "d60a15eba261872462f841e97cae9cafcafaccb6",
+    "solids": 4
+  },
+  {
+    "faces": 16,
+    "path": "HVAC/Ducts/Circular/Circular_duct_reduction.step",
+    "sha": "452d43eee96fc58b6e5ea3cb0f91ce29b02c2fe4",
+    "solids": 2
+  },
+  {
+    "faces": 92,
+    "path": "Electronics Parts/Buttons/SMD/sw_smd_6.0x3.8.step",
+    "sha": "7df1996da3cb810c7d1321c1ad62b6a50a6887f6",
+    "solids": 5
+  },
+  {
+    "faces": 72,
+    "path": "Computing/Storage/HDD/2-5inch-Disk-Drive-7mm-SATA.step",
+    "sha": "881a9e8d0c6acae828d81d8364eb3fa4118ac4fb",
+    "solids": 1
+  },
+  {
+    "faces": 56,
+    "path": "Architectural Parts/Windows/Casement/ThreePartLeft.stp",
+    "sha": "4479977eae369c15d494c80b5d6e4728e3bfd4a0",
+    "solids": 6
+  },
+  {
+    "faces": 29,
+    "path": "Mechanical Parts/cable-chain-links/cable-chain-link-25_5x16x12_5mm.step",
+    "sha": "8ee451e7b245d4b3f6cfc112905507b167e8a251",
+    "solids": 1
+  },
+  {
+    "faces": 59,
+    "path": "Electronics Parts/Optical/Reflective sensor/Component_IR.step",
+    "sha": "a01262905e53231111333c3bfe423d3ab779b815",
+    "solids": 1
+  },
+  {
+    "faces": 84,
+    "path": "Mechanical Parts/Profiles EN/Sigma profiles/Ayak.step",
+    "sha": "97ad860cb28041deda964280674e601db387c881",
+    "solids": 1
+  },
+  {
+    "faces": 50,
+    "path": "Electronics Parts/Buzzers/Buzzer.step",
+    "sha": "3e79f84cd7645d25db7c33900811cb4e0288f33f",
+    "solids": 1
+  },
+  {
+    "faces": 66,
+    "path": "Industrial Design/Coffee Tables/Lumber_coffee_table/Lumber_coffe_table-Coffee table.step",
+    "sha": "f1129299987af3e1b7494a2da33bbe738910c2b5",
+    "solids": 11
+  },
+  {
+    "faces": 23,
+    "path": "Mechanical Parts/Mountings/Joining_plate/T_shaped_5_holes-Plate.step",
+    "sha": "ff4ed021c0c91c56adc2fcf662526799cdb43b26",
+    "solids": 1
+  },
+  {
+    "faces": 146,
+    "path": "Electrical Parts/DCDC/LM2596S_Buck_Module_43x21/LM2596S_Buck_Module_43x21.step",
+    "sha": "f01a098be786dabd17158646566db704450c2ab2",
+    "solids": 19
+  },
+  {
+    "faces": 176,
+    "path": "Electronics Parts/Displays/LCD/lcd-4x20-backlight.step",
+    "sha": "6d4afe61aa3efe96be8cfc4f272e93de6eb2a2f2",
+    "solids": 14
+  },
+  {
+    "faces": 26,
+    "path": "Sports/Archery/Arrow Rest.step",
+    "sha": "24d9219ec97cdd52897ff0cfc2282dac7dab235e",
+    "solids": 1
+  },
+  {
+    "faces": 12,
+    "path": "Generic objects/pushpins/pushpin-model-I.step",
+    "sha": "33fb8e8fa58f957d39ca5f2f19a0acb86656b352",
+    "solids": 2
+  },
+  {
+    "faces": 60,
+    "path": "Mechanical Parts/Mountings/T8_screw_nut/Flange_nut/T8_Flange_nut.step",
+    "sha": "ad8902b0df660a69e8d60a7cbd2ef8d315339ee7",
+    "solids": 1
+  },
+  {
+    "faces": 119,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bcx\u215b/Sprocket ISO606 simplex \u00bcx\u215b z10.step",
+    "sha": "a4f95bf2175344faf19a09cdd050cc013eabd5b0",
+    "solids": 1
+  },
+  {
+    "faces": 368,
+    "path": "Architectural Parts/Windows/Sliding/Sliding_window.step",
+    "sha": "c5d2e91f804012837ad67386bfbbed26fca4875e",
+    "solids": 56
+  },
+  {
+    "faces": 78,
+    "path": "Logistics/Shipping Containers/Euro Palettes/Type 1/Pallet_EUR_1.step",
+    "sha": "928289630ff51d5b3fc0cdfe8366e694eb4fd96c",
+    "solids": 1
+  },
+  {
+    "faces": 63,
+    "path": "Electrical Parts/Batteries/yuasa_np7_12/Yuasa_NP7-12_F1.step",
+    "sha": "0157c6b4155f1377510c08bbb36b324ba0243348",
+    "solids": 6
+  },
+  {
+    "faces": 231,
+    "path": "Electrical Parts/Motors/Vacuum Pump/Mini vacuum pump.step",
+    "sha": "89e8c993309c6722491976542bd58bca79299dd4",
+    "solids": 7
+  },
+  {
+    "faces": 56,
+    "path": "Architectural Parts/Windows/Maxim-Air/Maxim Air with fixed glass.step",
+    "sha": "0f874e474cd9ad0c540e05052e51d4416ea1e5f7",
+    "solids": 6
+  },
+  {
+    "faces": 48,
+    "path": "Electronics Parts/Crystals/xtal-smd-10x4x3mm.step",
+    "sha": "d96eff005418c10550835b6cb186c83c2de68982",
+    "solids": 4
+  },
+  {
+    "faces": 18,
+    "path": "Industrial Design/Coffee Capsules/Dolce_Gusto_type_capsule.step",
+    "sha": "a5ce47c67d639f16b4ffc5c680e8aa63bbcf6eba",
+    "solids": 1
+  },
+  {
+    "faces": 300,
+    "path": "Electronics Parts/Potentiometer/Potentiometer.step",
+    "sha": "b92fca63b3616cd6d7b0577a16a887daa1b6669a",
+    "solids": 9
+  },
+  {
+    "faces": 262,
+    "path": "Electrical Parts/Motors/Stepper/EM-286/EM-286.step",
+    "sha": "b99b3399a345af36fe661c4439bf9df0f7f687ad",
+    "solids": 10
+  },
+  {
+    "faces": 152,
+    "path": "Electronics Parts/Connectors/USB-connectors/USB-2_0-type-B-jack-PCB.step",
+    "sha": "04564793db8a80e487d59aebd28dae4df28e2a41",
+    "solids": 13
+  },
+  {
+    "faces": 299,
+    "path": "Electronics Parts/Displays/TFT/3.5_RPi_tft_display_spi_480x320.step",
+    "sha": "4b47f4d38ea5e89452985047faab02ad36dbdef2",
+    "solids": 7
+  },
+  {
+    "faces": 54,
+    "path": "Electronics Parts/Headers/2mm-pitch/2x1-male-pin-header-2mm-pitch.step",
+    "sha": "c38b61ee116a62b9b5daf0336f02e8bcfd69fd59",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Electronics Parts/Rotary resistors/rotary-resistor-M64W103KB40.step",
+    "sha": "6d30fa0319fd643958618942729c220ef8591ecc",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Mountings/LM8UU/LM8UU.step",
+    "sha": "a25ecee91cdd7f990610542dd06bf915f6057e7b",
+    "solids": 2
+  },
+  {
+    "faces": 45,
+    "path": "Mechanical Parts/Fasteners/Rod/SKxx Linear Rail Shaft Support-SK8.step",
+    "sha": "fafd72c4d1fb8b48b93d52f1bdeb1cb12a523831",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Sensors/Ultrasonic Sensors/MaxSonar/MB1010/MaxSonar-MB1010.step",
+    "sha": "4e320582c23d46a00c0f6f1f2af4e1477283be42",
+    "solids": 1
+  },
+  {
+    "faces": 92,
+    "path": "Electronics Parts/Switch/Box/RoundRockerSwitch2Pins.step",
+    "sha": "e7c135478d4b24929e1fbd74c148cfb753f34481",
+    "solids": 6
+  },
+  {
+    "faces": 129,
+    "path": "Electrical Parts/Hotend/hotend-3d-printer.step",
+    "sha": "c0d19076b50ee8ba4ba1b83c5ee5aba55f3eab0c",
+    "solids": 1
+  },
+  {
+    "faces": 36,
+    "path": "Architectural Parts/Doors/Generic/Simple door.step",
+    "sha": "ed2ef60fa195af90d022f812ab7d956b4556e9b0",
+    "solids": 4
+  },
+  {
+    "faces": 22,
+    "path": "Mechanical Parts/Wheels/Wheel-RC-1:8-17mm-hex/hex_coupler/Hex_Coupler_6mm_12hex_18L.step",
+    "sha": "6dd88ee17cb87ca5cf5ea3c3826ae1ff4c656827",
+    "solids": 1
+  },
+  {
+    "faces": 30,
+    "path": "Mechanical Parts/Fasteners/Nuts/Unified/ANSI-ASME-B18.2.2_Hex_Nut_1_4-20.stp",
+    "sha": "eb3e9af559ab48921e88ba8fa85c44021962e461",
+    "solids": 1
+  },
+  {
+    "faces": 54,
+    "path": "Electronics Parts/Fuses/THT/fuse-MF-R1100.step",
+    "sha": "fad2936623d15eaf7d11f4f527b3cfe796fea6fd",
+    "solids": 1
+  },
+  {
+    "faces": 74,
+    "path": "Electrical Parts/Motors/cqrobot_37d/CQRobot_37D_90to1_64CPR.step",
+    "sha": "ce73f3e0323221d44ed31b34b3f42c3324d36ee8",
+    "solids": 12
+  },
+  {
+    "faces": 52,
+    "path": "HVAC/Ducts/Rectangular/Rectangular_duct_reduction.step",
+    "sha": "7c2bc75dbaf11b9b2eadaf348b5fb51c35af2b20",
+    "solids": 4
+  },
+  {
+    "faces": 31,
+    "path": "Architectural Parts/Building Construction/Slab adjustable scaffolder.step",
+    "sha": "2579a12f0437317e15d573d0e0e0432588b82574",
+    "solids": 1
+  },
+  {
+    "faces": 43,
+    "path": "Electrical Parts/Motors/Stepper/NEMA/Nema-17_Mount_Bracket/Nema-17_MountBracket.step",
+    "sha": "0664e1b2b9f2ee6fc363135279639f86ab01b044",
+    "solids": 1
+  },
+  {
+    "faces": 208,
+    "path": "Electronics Parts/Rotatory encoders/rotatory-encoder.step",
+    "sha": "fb750ceea524dc43d22dc197ef350cbf94a87598",
+    "solids": 7
+  },
+  {
+    "faces": 57,
+    "path": "Industrial Design/Storage/GenericDrawers_1000x600x900mm.step",
+    "sha": "4523f068a4d36e842001b21e39c6ee52cd7c243b",
+    "solids": 1
+  },
+  {
+    "faces": 127,
+    "path": "Electronics Parts/Displays/Display 7 segmentos/Archivos/Display 7 segmentos.step",
+    "sha": "e0023d71d3b7cfdd86c580156ed4614697724658",
+    "solids": 1
+  },
+  {
+    "faces": 75,
+    "path": "Electronics Parts/Connectors/Ethernet-connectors/rj45-ethernet-PCB-with-leds.step",
+    "sha": "5186711da5d59402c5ca7b352692da2eeb1b2b12",
+    "solids": 1
+  },
+  {
+    "faces": 48,
+    "path": "Architectural Parts/Wikihouse/Mallet.step",
+    "sha": "23eeeb888f03438b3a03600e46fc603e96b86f7e",
+    "solids": 4
+  },
+  {
+    "faces": 41,
+    "path": "Architectural Parts/Electric equipment/Air conditionning.stp",
+    "sha": "2a4ea2720b337d098499d134c80d209049e18993",
+    "solids": 1
+  },
+  {
+    "faces": 97,
+    "path": "Electrical Parts/Motors/DC motor/Yellow_gearmotor/L_shape/Yellow_gearmotor_L.step",
+    "sha": "b247aa4a89e5ac1233c181131b03fffe8a9582f1",
+    "solids": 6
+  },
+  {
+    "faces": 113,
+    "path": "Electronics Parts/Switch/Mini toggle switch 1P2T/Interuptor conmutador 1P2T PCB.step",
+    "sha": "91a5dc3c4acfb9d63df61e35e9d66fa48897ffcf",
+    "solids": 6
+  },
+  {
+    "faces": 73,
+    "path": "Electronics Parts/Optical/SHARP/2Y0A02/SHARP-2Y0A02.step",
+    "sha": "90361d2e096bc5990eb2948829e4ef8dfce44167",
+    "solids": 1
+  },
+  {
+    "faces": 98,
+    "path": "Electronics Parts/Switch/THT/slide-sw-spdt.step",
+    "sha": "0d24def14e119a417f0ad3f5514a8bff52e7b18c",
+    "solids": 5
+  },
+  {
+    "faces": 16,
+    "path": "HVAC/Pipes/Round_pipe_reduction.step",
+    "sha": "f516533f65f77576ee643c1d60fa7c023bb48385",
+    "solids": 2
+  },
+  {
+    "faces": 289,
+    "path": "Electrical Parts/Motor Drivers/DHB12/DHB12.stp",
+    "sha": "eae734a52f75ce9613a0ce76dcd3cb7f2c719ea1",
+    "solids": 42
+  },
+  {
+    "faces": 23,
+    "path": "Mechanical Parts/Mountings/T8_housing_bracket/T8_housing_bracket.step",
+    "sha": "dd6ddcf21e031c690a6e281a7903b02589f39fdb",
+    "solids": 1
+  },
+  {
+    "faces": 25,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Unified/ANSI-ASME-B18.2.1_Hex_Head_Cap_Screw_1_4-20x1.stp",
+    "sha": "1c3b66427d0ae41ed6a5a7f7f14934f4b2fc64ea",
+    "solids": 1
+  },
+  {
+    "faces": 67,
+    "path": "Mechanical Parts/Coupling/Hirth-joint/Hirth-joint-sample_D20x8_T16x60.step",
+    "sha": "c97a0aca7cc99298ffdd9ed9ff3b7130ce3f6a86",
+    "solids": 1
+  },
+  {
+    "faces": 12,
+    "path": "Electronics Parts/Inductors/Inductive_sensor/Inductive-Proximity-Sensor.step",
+    "sha": "dc5d34ca807c9f38c93b4a79bea70ce6d86a2781",
+    "solids": 1
+  },
+  {
+    "faces": 74,
+    "path": "Mechanical Parts/Profiles EN/Item_Compatible_Profiles/Profile_20x20_I_Type_Slot5.stp",
+    "sha": "694c19ac561d2fcd88e92cbffc882a57f67b765f",
+    "solids": 1
+  },
+  {
+    "faces": 21,
+    "path": "Mechanical Parts/Wheels/Wheel-RC-1:8-17mm-hex/Wheel-RC-1:8-17mm-hex.step",
+    "sha": "b1a08de148a236a419c8d6d6b010a6325a816bab",
+    "solids": 1
+  },
+  {
+    "faces": 56,
+    "path": "Industrial Design/Hinge/Rustic hinge/Hinge_200.step",
+    "sha": "91d34a7a596e053fbf5e68b4e4fd2c0adc03cb5b",
+    "solids": 3
+  },
+  {
+    "faces": 31,
+    "path": "Mechanical Parts/Mountings/SHF08/SHF08.step",
+    "sha": "fff67e7dd8ed94221e495eaf456e29a279211309",
+    "solids": 1
+  },
+  {
+    "faces": 310,
+    "path": "Computing/SingleBoardComputers/ESP32/ESP32_DOIT_DevKit_v1/ESP32_DOIT_DevKit_V1.step",
+    "sha": "ef8803583cc2a43bc332ae66cd84e0f70e744664",
+    "solids": 41
+  },
+  {
+    "faces": 138,
+    "path": "Logistics/Shipping Containers/Euro Palettes/Type 2/euro-palette-type2.step",
+    "sha": "0570a00faebf0c9bfa915a2d0e940e4583f5152c",
+    "solids": 1
+  },
+  {
+    "faces": 27,
+    "path": "Electrical Parts/Motors/DC motor/Pololu-Micro/Pololu-298_1-6V.step",
+    "sha": "ea1323de5891694f2551d41b52087e65a400786c",
+    "solids": 1
+  },
+  {
+    "faces": 106,
+    "path": "Architectural Parts/Windows/Tilting/Tilting window 5 modules.step",
+    "sha": "c44879f7f44f4d860bb1f3b8dc360a442fd036f6",
+    "solids": 11
+  },
+  {
+    "faces": 131,
+    "path": "Electrical Parts/Motors/DC motor/Yellow_gearmotor/straight/Yellow_gearmotor_straight.step",
+    "sha": "8716e24a8b3ca2f5d491335355e6d9032fbce476",
+    "solids": 6
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Equal Angle Bars/Angle Bar L90x90x9 EN10056 S235JR.step",
+    "sha": "bedac675796fb6594290c52d38cf0d4677e26781",
+    "solids": 1
+  },
+  {
+    "faces": 117,
+    "path": "Mechanical Parts/Pulleys/GT2_16T.step",
+    "sha": "0edcd35184273faa12c6dd643a587fcaca350b0f",
+    "solids": 1
+  },
+  {
+    "faces": 129,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215cx\u2077\u2044\u2083\u2082/Sprocket ANSI simplex \u215cx\u2077\u2044\u2083\u2082 z11.step",
+    "sha": "5645b464077a58a05d5e77977d11ad20609ef2c4",
+    "solids": 1
+  },
+  {
+    "faces": 94,
+    "path": "Architectural Parts/Doors/Metal/Double doors with glass and transom.step",
+    "sha": "e28c79d073b32eb5766711d32cc26451a382b59f",
+    "solids": 11
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Rectangular Hollow Sections/Rectangular hollow section 200x120x12 EN10219 S235JRH.step",
+    "sha": "b1f80522fc52d7a1f85b80bb87ef5e60a604226e",
+    "solids": 1
+  },
+  {
+    "faces": 25,
+    "path": "Industrial Design/Appliances/Dishwasher_600mm.step",
+    "sha": "ca220cf2ad1eb538a41b28166fadc8a7f0fb9b12",
+    "solids": 1
+  },
+  {
+    "faces": 217,
+    "path": "Electrical Parts/Servos/Emax-ES08A/Emax-es08A.step",
+    "sha": "d181aa3c5aa82528b84f843952ef1d15974084bc",
+    "solids": 6
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Square Hollow Sections/Square hollow section 50x50x6.3 EN10219 S235JRH.step",
+    "sha": "9b1a6db04e1cd58ae501df052f96c745cb776775",
+    "solids": 1
+  },
+  {
+    "faces": 15,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4762 Hexagon socket head cap screws/Screw M3x22 ISO4762 8,8 A2K.step",
+    "sha": "bafadf24456056e551c8f7e60ddbb8a2a3b71cd7",
+    "solids": 1
+  },
+  {
+    "faces": 103,
+    "path": "Electro-pneumatic/Cylinders/PM-8-125-CYLINDER.STEP",
+    "sha": "7322d914516a41f07b1c412e9cf0f5168051a65d",
+    "solids": 4
+  },
+  {
+    "faces": 20,
+    "path": "Electro-pneumatic/Fixings/PM-16-AB.STEP",
+    "sha": "3f8389ca36958491a590ef57ee735d4c64f6ab37",
+    "solids": 1
+  },
+  {
+    "faces": 12,
+    "path": "Mechanical Parts/Profiles EN/DIN1026-2 UPE-Profiles/UPE-Profile 140 DIN1026-2 S235JR.step",
+    "sha": "802b08257f3e4d86da8f4c602a7e5f0b941af060",
+    "solids": 1
+  },
+  {
+    "faces": 19,
+    "path": "Electrical Parts/Servos/SG-90/SG90-1-arm-horn.step",
+    "sha": "05d29d8dbe745d3a3ac23379a807582a81800385",
+    "solids": 1
+  },
+  {
+    "faces": 45,
+    "path": "Architectural Parts/Doors/Glass/Simple glass door with handles.step",
+    "sha": "62c39164881860a03ce4791fb67368692054b0ce",
+    "solids": 9
+  },
+  {
+    "faces": 154,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 5x2,5/Sprocket ISO606 simplex 5x2,5 z21.step",
+    "sha": "45b856cd077189018da2077f2ab1b8970e18c28d",
+    "solids": 1
+  },
+  {
+    "faces": 143,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 8x3,0/Sprocket ISO606 simplex 8x3,0 z15.step",
+    "sha": "9fa7fd91559d4c38b16f7df2f0580950ba744177",
+    "solids": 1
+  },
+  {
+    "faces": 71,
+    "path": "Electronics Parts/Diodes/SMD/DO-214AC.step",
+    "sha": "47040bef12898f78cb6c5ba518ea33f9728f2103",
+    "solids": 3
+  },
+  {
+    "faces": 119,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 1\u00bex1\u00bc/Sprocket ANSI simplex 1\u00bex1\u00bc z10.step",
+    "sha": "bdde13a8101a05217cacd3bedb79d3b32428bd36",
+    "solids": 1
+  },
+  {
+    "faces": 23,
+    "path": "Generic objects/Scale Models/Sol Expert/1_87/Dir_C.step",
+    "sha": "cabe704d0e436203f6cdc2220fb5c8e3262276c4",
+    "solids": 1
+  },
+  {
+    "faces": 16,
+    "path": "Mechanical Parts/Bearings/Ball Bearings/6201-2RS_Ball_Bearing.step",
+    "sha": "5e1b91fe557a10fc80e91e4044378bc53b403fb2",
+    "solids": 1
+  },
+  {
+    "faces": 151,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u2075\u2044\u2081\u2086/Sprocket ANSI simplex \u00bdx\u2075\u2044\u2081\u2086 z13.step",
+    "sha": "9bc50bd9841029c6f77e73e8149aadf286e1f763",
+    "solids": 1
+  },
+  {
+    "faces": 33,
+    "path": "Mechanical Parts/Fasteners/T-nuts/TNut_2020_Slot6_Sliding_M4.step",
+    "sha": "a401c4407096a7d0ee0e61138324fe35bd29168c",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-3 HE-A-Profiles/HE-A-Profile 280 DIN1025-3 S235JR.step",
+    "sha": "4e9d1e3085503264ca5d11561ab207cf5e95fcb7",
+    "solids": 1
+  },
+  {
+    "faces": 46,
+    "path": "Electronics Parts/Inductors/SMD/L_0603.step",
+    "sha": "2667ce1fa5e5cea726b762ba4c50e74ccd46174f",
+    "solids": 3
+  },
+  {
+    "faces": 136,
+    "path": "Electronics Parts/Buttons/THT/pushbutton-mini.step",
+    "sha": "0db4f6814373164ac8f52afe267580f2ee70dbc9",
+    "solids": 6
+  },
+  {
+    "faces": 126,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 6x2,8/Sprocket ISO606 simplex 6x2,8 z17.step",
+    "sha": "abeab3a1dec7e6a53a3cab7add2e138427fd3c82",
+    "solids": 1
+  },
+  {
+    "faces": 25,
+    "path": "Electrical Parts/Motors/DC motor/Motors/Motor-CC-6V-Servo-2.step",
+    "sha": "15e16a600a851f4144c2fe7b611253532f5afc5f",
+    "solids": 1
+  },
+  {
+    "faces": 15,
+    "path": "Mechanical Parts/Fasteners/RetainingRings/Metric/DIN471_CLASS_A_M20RetainingRings.step",
+    "sha": "1a790ae268c9192b562335ea42cfc153dcababda",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/Makerbeam/makerbeam_bracket_90degree.stp",
+    "sha": "e13dc52a3fa501952bfe48222f979c2af8fab3ad",
+    "solids": 1
+  },
+  {
+    "faces": 12,
+    "path": "Architectural Parts/Construction blocks/Concrete canal block 14x39x19.step",
+    "sha": "e6b738ac2e39588c072a0773a876b8210e28ae14",
+    "solids": 1
+  },
+  {
+    "faces": 144,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/straight/1x4-male-pin-header.step",
+    "sha": "9b26ec5812e689d3b341c173af2985b14def57a8",
+    "solids": 8
+  },
+  {
+    "faces": 173,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bex\u2077\u2044\u2081\u2086/Sprocket ANSI simplex \u00bex\u2077\u2044\u2081\u2086 z15.step",
+    "sha": "d4c0b40007f5669e5034ae710a62b61ddeb102bd",
+    "solids": 1
+  },
+  {
+    "faces": 163,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 2x1\u00bc/Sprocket ANSI simplex 2x1\u00bc z14.step",
+    "sha": "a062765ac4b717b42e3de1024a04071a4fe1a1ce",
+    "solids": 1
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Unequal Angle Bars/Angle Bar 80x60x6 EN10056 S235JR.step",
+    "sha": "b433b5e3e45e072a6ae7bd20fd47192d15641aef",
+    "solids": 1
+  },
+  {
+    "faces": 186,
+    "path": "Electrical Parts/fans/blower-50x50mm.step",
+    "sha": "25b9a4b4064d81e9e6834bc5f7910170480c916f",
+    "solids": 2
+  },
+  {
+    "faces": 110,
+    "path": "Electronics Parts/IC/SMD/PVQFN16.step",
+    "sha": "e54e40a00198c9902836efabcdf27e05b7e09438",
+    "solids": 18
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-2 HE-B-Profiles/HE-B-Profile 240 DIN1025-2 S235JR.step",
+    "sha": "891c4c8148521e662ff292bb6f45dc1cb36227c7",
+    "solids": 1
+  },
+  {
+    "faces": 59,
+    "path": "Industrial Design/Jewelry/Diamond/Diamond 2mm.step",
+    "sha": "e76d6e6879b7690eba861e5c7b5405d57e95733c",
+    "solids": 1
+  },
+  {
+    "faces": 24,
+    "path": "Industrial Design/Connectors/Ironsmith Parts/Footer_Type_U_L70.step",
+    "sha": "ea50e0ddb28b16bb0240397127562399a124ec28",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-4 HE-M-Profiles/HE-M-Profile 260 DIN1025-4 S235JR.step",
+    "sha": "41b2d75d06153262dd9fe7e1c71be58bf7fda6e0",
+    "solids": 1
+  },
+  {
+    "faces": 12,
+    "path": "Mechanical Parts/Fasteners/Shaft Couplers & Dowel Pins/ShaftCoupler_4mm_to_3mm_setscrew_M3.step",
+    "sha": "23f4f391a17fdd377617382a6d0f805443e50d31",
+    "solids": 1
+  },
+  {
+    "faces": 49,
+    "path": "Electronics Parts/Connectors/dupont-connectors/dupont-2_54mm-female-conn-1x1.step",
+    "sha": "5c8263dc0dbec1348f3e729497dfa47b4a5ddf0e",
+    "solids": 2
+  },
+  {
+    "faces": 15,
+    "path": "Electrical Parts/Motors/Stepper/28BYJ-48/28BYJ-48_2_arms_horn.step",
+    "sha": "f1d811d67beea92c97b312f770f9b6b251271b04",
+    "solids": 1
+  },
+  {
+    "faces": 22,
+    "path": "Electronics Parts/Heatsinks/heat-sink-8x6x5.step",
+    "sha": "b67f3e6123dbaaca9d47f8d0362ff4a0482e7e0a",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-5 IPE-Profiles/IPE-Profile 240 DIN1025-5 S235JR.step",
+    "sha": "1c4ad49d88d04ff732a918b244b896d92cc01889",
+    "solids": 1
+  },
+  {
+    "faces": 80,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/right-angle/1x2-male-pin-header-right-angle.step",
+    "sha": "856fa9646e84ecb183ea1cf5fc4ca3f1497f0ac8",
+    "solids": 4
+  },
+  {
+    "faces": 18,
+    "path": "Generic objects/Scale Models/Cement mixer truck/drum_support_side.stp",
+    "sha": "e7eb08b34f68a65af48abd7478d5c9c534039ed6",
+    "solids": 1
+  },
+  {
+    "faces": 98,
+    "path": "Electrical Parts/Motors/Stepper/NEMA/Old/NEMA-17_Stepper_Motor_26mm_with_connector.stp",
+    "sha": "281e77278e8397cff8d2fb4782d3c87555bafccc",
+    "solids": 1
+  },
+  {
+    "faces": 158,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/female/1x8-female-pin-header.step",
+    "sha": "3a52cb4cbd0d13c50e0cf4643932b29759f60f70",
+    "solids": 9
+  },
+  {
+    "faces": 26,
+    "path": "Architectural Parts/Hydro equipment/ShowerPad2x1.2m.step",
+    "sha": "a5b41d8ae33b844d1d1c479031eb2f19e26f6fb0",
+    "solids": 1
+  },
+  {
+    "faces": 119,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u00bc/Sprocket ANSI simplex \u00bdx\u00bc z10.step",
+    "sha": "da8fe1879edb3f83e8ab7eec41dea65d4b8d8381",
+    "solids": 1
+  },
+  {
+    "faces": 173,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215dx\u215c/Sprocket ANSI simplex \u215dx\u215c z15.step",
+    "sha": "8385c340fdaa260c0536a73692987bf410ca1fa3",
+    "solids": 1
+  },
+  {
+    "faces": 28,
+    "path": "Electronics Parts/Resistors/res-1_4w-220ohm.step",
+    "sha": "1e2b41763c9c583a2ee5444b66f96adf0a306daa",
+    "solids": 6
+  },
+  {
+    "faces": 16,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4762_Hex_Socket_Head_Cap_Screw_M3x20.step",
+    "sha": "077ce61bda4cb45bfea26562bc5a04acad1841e5",
+    "solids": 1
+  },
+  {
+    "faces": 28,
+    "path": "Mechanical Parts/Bearings/linear_bearings/LinearSlide-MGN7H.step",
+    "sha": "23b6d996b4272fff0a39fa6c266cd538904186fc",
+    "solids": 1
+  },
+  {
+    "faces": 158,
+    "path": "Generic objects/KeyChains/STEP/Qupzilla.step",
+    "sha": "c3249eedbb27281abedfd973d060af2b5c493bf3",
+    "solids": 1
+  },
+  {
+    "faces": 213,
+    "path": "Electronics Parts/Switch/Limit switch/Microswitch_SPDT_Horizontal_L.step",
+    "sha": "a5f7b4a7e10e984af2357cfbf4fec956404ee66e",
+    "solids": 7
+  },
+  {
+    "faces": 171,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u215b/Sprocket ANSI simplex \u00bdx\u215b z15.step",
+    "sha": "6dbad6d9317cc398506ab6da25312986c6dd45f3",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Mechanical Parts/Bearings/608ZZ_Ball_Bearing.step",
+    "sha": "865e5eab9b082236b5bc868d1723496d82b2e3bf",
+    "solids": 1
+  },
+  {
+    "faces": 77,
+    "path": "Electrical Parts/Endstop/endstopsmall.stp",
+    "sha": "7e2153ebee8b2a159656d346deb46d7f8ad3468d",
+    "solids": 8
+  },
+  {
+    "faces": 37,
+    "path": "Computing/Storage/SD/SD_card.step",
+    "sha": "92cdc4c97beb5868487b10b0783a79775f362005",
+    "solids": 1
+  },
+  {
+    "faces": 40,
+    "path": "Electrical Parts/Servos/SpringRC-SM-S4303R/SM-S4303R-2-arms-small-horn.stp",
+    "sha": "f8e76459ef532611b9ed8c6c03a3d52c37e2ddf4",
+    "solids": 1
+  },
+  {
+    "faces": 42,
+    "path": "Industrial Design/Chairs/IkeaLikeChair.step",
+    "sha": "194e415bb1012646ce26662c227cf4a026aa97a3",
+    "solids": 2
+  },
+  {
+    "faces": 220,
+    "path": "Electronics Parts/Connectors/female/3pin-buckled-female-2.54mm-connector.step",
+    "sha": "35136e284f4537d9eeb32e7088a1110abcbcb1d6",
+    "solids": 7
+  },
+  {
+    "faces": 29,
+    "path": "Mechanical Parts/Fasteners/Nuts/Metric/ISO4032_Hex_Nut_M3.step",
+    "sha": "595b38eca184b1f11f5df48d06c50c1d9ff5f798",
+    "solids": 1
+  },
+  {
+    "faces": 95,
+    "path": "Electronics Parts/LEDs/RGB-LED-5mm.step",
+    "sha": "e62b4ac0d0a94b1eeba5334324b0c3e04498e82a",
+    "solids": 5
+  },
+  {
+    "faces": 62,
+    "path": "Architectural Parts/Roof/steel-sheets-2000mm.step",
+    "sha": "8749b5ddf80e397febd7f606b75092598d6c1ee1",
+    "solids": 1
+  },
+  {
+    "faces": 134,
+    "path": "Electronics Parts/Connectors/power-connectors/terminal-block-male-straight-4-ways.step",
+    "sha": "b9797fb07d47ba0328216932cd1b2b72ae1c11e9",
+    "solids": 5
+  },
+  {
+    "faces": 14,
+    "path": "Mechanical Parts/Carpentry iron profile/Perfil_R_5852.step",
+    "sha": "d218181f27fc145532ed765b376e2a2b23ea0c99",
+    "solids": 1
+  },
+  {
+    "faces": 108,
+    "path": "Mechanical Parts/Profiles EN/Generic/Profile-20x20-B-Type_Slot6_A.step",
+    "sha": "2b594949bedaf4e9b8b4650b596b65a927658f4a",
+    "solids": 1
+  },
+  {
+    "faces": 41,
+    "path": "Mechanical Parts/Mountings/Slot_T_nuts/T_type_square_nut-30S-M6.step",
+    "sha": "3ec98ddabe56cbb8cc23138522943b82e1610f5b",
+    "solids": 1
+  },
+  {
+    "faces": 88,
+    "path": "Architectural Parts/Doors/Wood/Double sliding doors and trims.step",
+    "sha": "feb1bef70828fb73a2428b5417f46056823be8f3",
+    "solids": 10
+  },
+  {
+    "faces": 52,
+    "path": "HVAC/Ducts/Rectangular/Conections/Chamfered_rectangular_bend.step",
+    "sha": "5d4eee79543a804545d8da4c783ede127cf0bb17",
+    "solids": 2
+  },
+  {
+    "faces": 13,
+    "path": "Mechanical Parts/Fasteners/Standoff/Hex-Standoff-M3-15mm-Male-Female.step",
+    "sha": "f8ddc21aa78d0fe0496cfe9da5b18aa43732636a",
+    "solids": 1
+  },
+  {
+    "faces": 26,
+    "path": "Industrial Design/Coffee Tables/IKEA_Lack_550_550_450.step",
+    "sha": "d6e5a1d1bb0492a316bb2d3547ebc959755cb782",
+    "solids": 1
+  },
+  {
+    "faces": 30,
+    "path": "Industrial Design/Tables/GenericTable_1x2m.step",
+    "sha": "ebf936176eb8cb4ae859f325f6dc29d11215ab3b",
+    "solids": 1
+  },
+  {
+    "faces": 21,
+    "path": "Electrical Parts/Servos/Futaba3003/Futaba3003-horn-bolt-short-version.stp",
+    "sha": "38d02acc02adb997756530af93736493e87e5e4c",
+    "solids": 1
+  },
+  {
+    "faces": 42,
+    "path": "Electronics Parts/Transistors/TO-92.step",
+    "sha": "b95c2ea2a37a9829e2ada8cf8bb3753d25df0f26",
+    "solids": 4
+  },
+  {
+    "faces": 23,
+    "path": "Mechanical Parts/Soporte Spinner/Archivos/Soporte Spinner.step",
+    "sha": "391e1769c8e72ec466ea5ac9134e4c2bece9e9ca",
+    "solids": 1
+  },
+  {
+    "faces": 273,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/box/2x5-pin-box-headers-male-rigth-angle-short.step",
+    "sha": "a8de41ffe59ec9d9e11f1d03ec671ef24bb79db9",
+    "solids": 11
+  },
+  {
+    "faces": 78,
+    "path": "Electronics Parts/Buttons/SMD/SW_SPST_FSMSM.step",
+    "sha": "48cd95d06f9d1b51b742df6a84e05a7aa11767c2",
+    "solids": 1
+  },
+  {
+    "faces": 39,
+    "path": "Computing/Storage/HDD/3-5inch-Disk-Drive-SATA.step",
+    "sha": "e1fd61459be7b7668184e3a3d477ec5d551c1882",
+    "solids": 1
+  },
+  {
+    "faces": 175,
+    "path": "Mechanical Parts/Profiles EN/Sigma profiles/Ayar saci 180.stp",
+    "sha": "edcd7bcbceb513892451fd9c5e8bbf46f761ed50",
+    "solids": 1
+  },
+  {
+    "faces": 27,
+    "path": "Mechanical Parts/Mountings/Joining_plate/L_shaped_5_holes-Plate.step",
+    "sha": "1d49d1176361409e0f56ed9caaaecdde9ba4c8cb",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Generic objects/pushpins/drawing-pin-with-cover.stp",
+    "sha": "7b030ce643cf5b9519689f5c58e7f66669080c0d",
+    "solids": 2
+  },
+  {
+    "faces": 107,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bcx\u215b/Sprocket ISO606 simplex \u00bcx\u215b z09.step",
+    "sha": "2334e10e2174eb639d3cf0909cb5233db0596786",
+    "solids": 1
+  },
+  {
+    "faces": 42,
+    "path": "Architectural Parts/Windows/Sliding/Sliding 2-panes window.step",
+    "sha": "c0c7e99101e89215daf9aa0d8837aff233a1e043",
+    "solids": 5
+  },
+  {
+    "faces": 26,
+    "path": "Electronics Parts/Crystals/xtal-through-hole.step",
+    "sha": "d146e47f1de48adf0a4c115107526abb83687a2c",
+    "solids": 1
+  },
+  {
+    "faces": 136,
+    "path": "Electronics Parts/Connectors/USB-connectors/USB-2_0-type-A-Dual-Stacked-jack-PCB.step",
+    "sha": "ee50d7273c91e554ef0f843b32c315ef3d996604",
+    "solids": 1
+  },
+  {
+    "faces": 106,
+    "path": "Electronics Parts/Headers/2mm-pitch/2x2-male-pin-header-2mm-pitch.step",
+    "sha": "01355061e0d8cd80b10b6430962d26159edfc922",
+    "solids": 1
+  },
+  {
+    "faces": 45,
+    "path": "Mechanical Parts/Fasteners/Rod/SK8 SC8UU 8mm Linear Rail Shaft Support.step",
+    "sha": "6fcaec938484fe583c469018fcde68cdbc5d4ddb",
+    "solids": 2
+  },
+  {
+    "faces": 103,
+    "path": "Electronics Parts/Switch/Box/RoundRockerSwitch3Pins.step",
+    "sha": "281028d4b7b8b8993693a17964ea9b8a06e59be9",
+    "solids": 7
+  },
+  {
+    "faces": 149,
+    "path": "Electrical Parts/Hotend/CatNozzle.step",
+    "sha": "5d049091456b8416dd1fd2a8ef79cbe9651ef019",
+    "solids": 8
+  },
+  {
+    "faces": 56,
+    "path": "Electronics Parts/Fuses/THT/fuse-MF-R500.step",
+    "sha": "8da422985965a140a3b2e36026bbf94fcb5e811b",
+    "solids": 1
+  },
+  {
+    "faces": 9,
+    "path": "Mechanical Parts/Fasteners/Washers/Metric/DIN93_M10TabWasher.step",
+    "sha": "8b9864e1401694965cd5a4b641a0eb966cdaddce",
+    "solids": 1
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Equal Angle Bars/Angle Bar L110x110x10 EN10056 S235JR.step",
+    "sha": "be6895e200a4b026640015be520a97a748cbeed1",
+    "solids": 1
+  },
+  {
+    "faces": 62,
+    "path": "Mechanical Parts/Pulleys/GT2Pulley.stp",
+    "sha": "df5aef6c47e5087e1c9c5ef5ebe82b017fb10122",
+    "solids": 2
+  },
+  {
+    "faces": 138,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215cx\u2077\u2044\u2083\u2082/Sprocket ANSI simplex \u215cx\u2077\u2044\u2083\u2082 z12.step",
+    "sha": "4ad975db9c59cd28f12a3e94b37d65b2fb31cee1",
+    "solids": 1
+  },
+  {
+    "faces": 94,
+    "path": "Architectural Parts/Doors/Metal/slinding double doors with glass and transom.step",
+    "sha": "a9ffed493906af9b12b82b87dcb26457b1a19a9a",
+    "solids": 11
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Rectangular Hollow Sections/Rectangular hollow section 90x50x6.3 EN10219 S235JRH.step",
+    "sha": "cdb6a474824fc8f4ccbe38fc8d14d84aaaaa9183",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Electrical Parts/Servos/Emax-ES08A/servo-screw-1.7x6.2mm.step",
+    "sha": "a4099ea9194e893ea99c832c5d37e232f122ecf2",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Square Hollow Sections/Square hollow section 60x60x3.6 EN10219 S235JRH.step",
+    "sha": "175540df3a1ee89a74b1c356e49917362a18057d",
+    "solids": 1
+  },
+  {
+    "faces": 15,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4762 Hexagon socket head cap screws/Screw M12x180 ISO4762 8,8 A2K.step",
+    "sha": "c2a8ef342a0388cdb71909e2e8b938d9e9f2f3cc",
+    "solids": 1
+  },
+  {
+    "faces": 103,
+    "path": "Electro-pneumatic/Cylinders/PM-8-100-CYLINDER.STEP",
+    "sha": "b788ec98274d3e511838ff6c9aaddfd41f7bffe8",
+    "solids": 4
+  },
+  {
+    "faces": 20,
+    "path": "Electro-pneumatic/Fixings/PM-8-AB-FM.STEP",
+    "sha": "57c1a9779b879a90ab34c38073c6cb68f47e7371",
+    "solids": 1
+  },
+  {
+    "faces": 12,
+    "path": "Mechanical Parts/Profiles EN/DIN1026-2 UPE-Profiles/UPE-Profile 240 DIN1026-2 S235JR.step",
+    "sha": "9e2e15af14e4106d36155e6605c0dc5b84936f74",
+    "solids": 1
+  },
+  {
+    "faces": 28,
+    "path": "Electrical Parts/Servos/SG-90/SG90-2-arms-horn.step",
+    "sha": "df57779e9ae563dbcbc314aa52c4d908aac56692",
+    "solids": 1
+  },
+  {
+    "faces": 67,
+    "path": "Architectural Parts/Doors/Glass/Simple glass door with handles and transom.step",
+    "sha": "f71a786720158029999ea797ba8ebbb711c1ffc5",
+    "solids": 12
+  },
+  {
+    "faces": 151,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 5x2,5/Sprocket ISO606 simplex 5x2,5 z16.step",
+    "sha": "1502835442e99cd64ad7c861ab4eac03ebff282e",
+    "solids": 1
+  },
+  {
+    "faces": 116,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 8x3,0/Sprocket ISO606 simplex 8x3,0 z12.step",
+    "sha": "3ddc7454758d69ef69b153be92d4440938423a41",
+    "solids": 1
+  },
+  {
+    "faces": 182,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 1\u00bex1\u00bc/Sprocket ANSI simplex 1\u00bex1\u00bc z16.step",
+    "sha": "e1a89d178a24ce6d6520bc06c848447775770b2a",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Generic objects/Scale Models/Sol Expert/1_87/Pneu.step",
+    "sha": "7adc35c497b927b537270f61452da4861ea6448c",
+    "solids": 1
+  },
+  {
+    "faces": 119,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u2075\u2044\u2081\u2086/Sprocket ANSI simplex \u00bdx\u2075\u2044\u2081\u2086 z10.step",
+    "sha": "c58da818d6f7b52753820a8e60d5f2e5c4dc5c8f",
+    "solids": 1
+  },
+  {
+    "faces": 42,
+    "path": "Mechanical Parts/Fasteners/T-nuts/TNut_2020_Slot6_Sliding_M3.step",
+    "sha": "1a6f2a4b4bd91600b3eeee9b88d4dee0865f6854",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-3 HE-A-Profiles/HE-A-Profile 500 DIN1025-3 S235JR.step",
+    "sha": "bdd04dabdbf6cd2bcb588e32a5810a25a7ea2aa2",
+    "solids": 1
+  },
+  {
+    "faces": 128,
+    "path": "Electronics Parts/Inductors/SMD/L_4040.step",
+    "sha": "1052e7d24f1cb117a331bdb10be844a41fafe61f",
+    "solids": 8
+  },
+  {
+    "faces": 122,
+    "path": "Electronics Parts/Buttons/THT/pushbutton-right-angle.step",
+    "sha": "5c7b27112d2cb4883f8b801edad6089c62c81208",
+    "solids": 4
+  },
+  {
+    "faces": 147,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 6x2,8/Sprocket ISO606 simplex 6x2,8 z20.step",
+    "sha": "ad9499feb966c4dec82475222e78a5f1fb5e1fa0",
+    "solids": 1
+  },
+  {
+    "faces": 10,
+    "path": "Pipes and tubes/DN15_FIG_130.step",
+    "sha": "fd9627bca31272833ecc2137933d9a3b37c7f182",
+    "solids": 1
+  },
+  {
+    "faces": 25,
+    "path": "Electrical Parts/Motors/DC motor/Motors/Motor-CC-6V-Servo.step",
+    "sha": "7126a3030180341e87c40f74d42e42ff544359ff",
+    "solids": 1
+  },
+  {
+    "faces": 16,
+    "path": "Mechanical Parts/Fasteners/RetainingRings/Metric/DIN471_CLASS_A_M12RetainingRings.step",
+    "sha": "06c89654b0e427bd2a75381bb6157210e37f8d75",
+    "solids": 1
+  },
+  {
+    "faces": 62,
+    "path": "Mechanical Parts/Profiles EN/Makerbeam/makerbeam_150mm.stp",
+    "sha": "462fa7b7e694c7a760aa14d0c5967df57efcbf93",
+    "solids": 1
+  },
+  {
+    "faces": 53,
+    "path": "Generic objects/soft-drink-can.step",
+    "sha": "c2a083bf0b9d601e3dff5fe774457700d31f876d",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Architectural Parts/Construction blocks/Concrete block 19x19x19.step",
+    "sha": "593cf08a3af0eb92809bd6adefe4482a6c0a81b1",
+    "solids": 1
+  },
+  {
+    "faces": 66,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/straight/2x1-male-pin-header.step",
+    "sha": "d312e25f88004696858cbf9330715aac87468adf",
+    "solids": 1
+  },
+  {
+    "faces": 119,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bex\u2077\u2044\u2081\u2086/Sprocket ANSI simplex \u00bex\u2077\u2044\u2081\u2086 z10.step",
+    "sha": "af91d4e15bbe3edcdde7b698af2dc4c246bd0cba",
+    "solids": 1
+  },
+  {
+    "faces": 151,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 2x1\u00bc/Sprocket ANSI simplex 2x1\u00bc z13.step",
+    "sha": "0331d7c3372a14963a8c4a80e3d18a528600a741",
+    "solids": 1
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Unequal Angle Bars/Angle Bar 100x50x10 EN10056 S235JR.step",
+    "sha": "643066e50039adfa6cae43b4286e76c042864ee2",
+    "solids": 1
+  },
+  {
+    "faces": 34,
+    "path": "Electronics Parts/IC/SMD/Xtal-3_2x2_5.step",
+    "sha": "51cb9fc1ff23da516344d1c4930c4157d19af4d9",
+    "solids": 6
+  },
+  {
+    "faces": 17,
+    "path": "Electrical Parts/Batteries/battery-AAA.step",
+    "sha": "6800f1e5de618cac3cb7b3372fc8e30dab28f41c",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-2 HE-B-Profiles/HE-B-Profile 120 DIN1025-2 S235JR.step",
+    "sha": "e378feb5e963b105e553e2eaeb4c1b8e87775926",
+    "solids": 1
+  },
+  {
+    "faces": 59,
+    "path": "Industrial Design/Jewelry/Diamond/Diamond 3mm.step",
+    "sha": "e70c0729c1e652932a7817306781ee51f7560c84",
+    "solids": 1
+  },
+  {
+    "faces": 32,
+    "path": "Industrial Design/Connectors/Ironsmith Parts/PPA100.step",
+    "sha": "5c16759b18dcb4511947f2734c20def1e31b4c61",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-4 HE-M-Profiles/HE-M-Profile 500 DIN1025-4 S235JR.step",
+    "sha": "2c35c021e3e18857ceea03f95e19a058d86897ca",
+    "solids": 1
+  },
+  {
+    "faces": 147,
+    "path": "Electronics Parts/Connectors/dupont-connectors/dupont-2_54mm-female-conn-1x3.step",
+    "sha": "789ba12ef0e8fdb32cdfb31f433b242d2083694b",
+    "solids": 6
+  },
+  {
+    "faces": 57,
+    "path": "Electrical Parts/Motors/Stepper/28BYJ-48/28BYJ-48.step",
+    "sha": "06cb715a505281d74a509e0345a200581e33512d",
+    "solids": 3
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-5 IPE-Profiles/IPE-Profile 270 DIN1025-5 S235JR.step",
+    "sha": "a85b221090f769430e82673c252ec04bef93fbc5",
+    "solids": 1
+  },
+  {
+    "faces": 120,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/right-angle/1x3-male-pin-header-right-angle.step",
+    "sha": "fa790224cd385975ae4402c13ca08392c79b3d88",
+    "solids": 6
+  },
+  {
+    "faces": 34,
+    "path": "Generic objects/Scale Models/Cement mixer truck/cabin_bumper.stp",
+    "sha": "a879d4b984ae49e70e2e11b17d804dad343ce473",
+    "solids": 1
+  },
+  {
+    "faces": 24,
+    "path": "Electrical Parts/Motors/Stepper/NEMA/Old/NEMA-23_Stepper_Motor.step",
+    "sha": "c5e3477083ce1cdd4112657d1e5f13779347e27a",
+    "solids": 1
+  },
+  {
+    "faces": 196,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/female/1x10-female-pin-header.step",
+    "sha": "dec0dcbba73698d6b50249917c4fce8dbce74923",
+    "solids": 11
+  },
+  {
+    "faces": 182,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u00bc/Sprocket ANSI simplex \u00bdx\u00bc z16.step",
+    "sha": "1486023d72efbda8a01bd10bf0c282223a9c2f79",
+    "solids": 1
+  },
+  {
+    "faces": 182,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215dx\u215c/Sprocket ANSI simplex \u215dx\u215c z16.step",
+    "sha": "9e7a9b4b3ab714b5a9b9ccd49edebcc85c286fbe",
+    "solids": 1
+  },
+  {
+    "faces": 42,
+    "path": "Electronics Parts/Capacitors/SMD/capsmd6x7.step",
+    "sha": "140f4af81aa53832b3159c6cd930abb8af0a29de",
+    "solids": 5
+  },
+  {
+    "faces": 26,
+    "path": "Architectural Parts/Windows/Fixed/Window with 2 vertical fixed glass.step",
+    "sha": "8cbd5fd42a03b03990e3f9127eae6abd5ae4aa16",
+    "solids": 3
+  },
+  {
+    "faces": 21,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4762_Hex_Socket_Head_Cap_Screw_M6x12.step",
+    "sha": "eb3136d75aa3ce7b5c4bbfa1ea60d05f36e9e056",
+    "solids": 1
+  },
+  {
+    "faces": 22,
+    "path": "Generic objects/KeyChains/STEP/Manjaro2.step",
+    "sha": "4f39e139769d48aa7cdc132933dabfd7e86bd88f",
+    "solids": 1
+  },
+  {
+    "faces": 138,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u215b/Sprocket ANSI simplex \u00bdx\u215b z12.step",
+    "sha": "fa41677d314fed1d46b0d9e860c724300ceba6d5",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Mechanical Parts/Bearings/623ZZ_Ball_Bearing.step",
+    "sha": "852fe818c164c80fa337333d9c1675e9e7036ed1",
+    "solids": 3
+  },
+  {
+    "faces": 100,
+    "path": "Electrical Parts/Endstop/endstop-v1-2-makerbot.step",
+    "sha": "bb8187b1d705fef4da84c974de928b28f7cb8c6e",
+    "solids": 1
+  },
+  {
+    "faces": 59,
+    "path": "Computing/Storage/SD/Generic_MICRO_SD_card.step",
+    "sha": "11ca48a2af733174ef3bf66c03c1959fe2952a85",
+    "solids": 1
+  },
+  {
+    "faces": 76,
+    "path": "Electrical Parts/Servos/SpringRC-SM-S4303R/SM-S4303R-big-rounded-horn.step",
+    "sha": "1656fba101abb8d3be9385bef3d150c1ff835fda",
+    "solids": 1
+  },
+  {
+    "faces": 277,
+    "path": "Industrial Design/Chairs/Adirondack Chair.step",
+    "sha": "c4573b9a32d3903a9b709d9c9310c22d66fbec9e",
+    "solids": 36
+  },
+  {
+    "faces": 23,
+    "path": "Mechanical Parts/Fasteners/Nuts/Metric/ISO4032_Hex_Nut_M5.step",
+    "sha": "035f7042e3c4411a714f4a8ed5058cf702ee5de2",
+    "solids": 1
+  },
+  {
+    "faces": 102,
+    "path": "Electronics Parts/LEDs/T1_34.stp",
+    "sha": "c993ff403cea4c6222672811c811847e7c2fbbf5",
+    "solids": 13
+  },
+  {
+    "faces": 37,
+    "path": "Electronics Parts/Connectors/power-connectors/jack_DC_2.1mm_PCB.step",
+    "sha": "962cdd43ac96efb3175e0c1e20ab9184a8d37027",
+    "solids": 5
+  },
+  {
+    "faces": 12,
+    "path": "Mechanical Parts/Carpentry iron profile/Perfil_R_5851.step",
+    "sha": "d2a8c1114f1742b27d5dec7968904196cebd14a1",
+    "solids": 1
+  },
+  {
+    "faces": 40,
+    "path": "Mechanical Parts/Profiles EN/Generic/T-slot_20x20_90_joint.step",
+    "sha": "1fb795c2ea6fade8a0c1c4b69d01f6b2a6f58f9a",
+    "solids": 1
+  },
+  {
+    "faces": 68,
+    "path": "Architectural Parts/Doors/Wood/Single door with window and trims.step",
+    "sha": "d33a47baf758ac7db66e471d4e29ba6b53df7174",
+    "solids": 6
+  },
+  {
+    "faces": 60,
+    "path": "Industrial Design/Tables/ComputerDesk (100 x 50 x 75 cm WDH).step",
+    "sha": "2a4fb14366f7932c07b211d2a35e844f2e131e15",
+    "solids": 9
+  },
+  {
+    "faces": 93,
+    "path": "Electrical Parts/Servos/Futaba3003/Futaba3003-6-arms-horn.step",
+    "sha": "9ac8d5ced46f77f26580a2c2c1312cd0bc3019de",
+    "solids": 1
+  },
+  {
+    "faces": 26,
+    "path": "Electronics Parts/Transistors/TO-92-2.step",
+    "sha": "0d692b14269e8177d808e171c1bd7bf5b1cbe3ab",
+    "solids": 4
+  },
+  {
+    "faces": 36,
+    "path": "Architectural Parts/Windows/Casement/Simple 2-panes window.step",
+    "sha": "e8c344d27750cc84912f10a28d8ece3b0de977de",
+    "solids": 4
+  },
+  {
+    "faces": 16,
+    "path": "Mechanical Parts/Profiles EN/Sigma profiles/Avare rulo.step",
+    "sha": "9f01b76d538fa2e7f9ea287f1ee16ef1de4e5042",
+    "solids": 1
+  },
+  {
+    "faces": 12,
+    "path": "Generic objects/pushpins/drawing-pin.stp",
+    "sha": "19577137a68d8f8ae52be6104c962a2c0d3b2bb0",
+    "solids": 2
+  },
+  {
+    "faces": 182,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bcx\u215b/Sprocket ISO606 simplex \u00bcx\u215b z16.step",
+    "sha": "3ad69cdef4f8bbfa279b54617085abe2f36b4474",
+    "solids": 1
+  },
+  {
+    "faces": 62,
+    "path": "Architectural Parts/Windows/Sliding/Sliding window and two fixed vertical sheets.step",
+    "sha": "de992580bb18a5e273dd2b769499445897b30257",
+    "solids": 7
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Equal Angle Bars/Angle Bar L140x140x10 EN10056 S235JR.step",
+    "sha": "6c40c56a3825798d99396648f61974232eae5607",
+    "solids": 1
+  },
+  {
+    "faces": 78,
+    "path": "Mechanical Parts/Pulleys/GT2Pulley-V2.stp",
+    "sha": "e82cb568f36fdce4f30075027aadc7344b9c5943",
+    "solids": 3
+  },
+  {
+    "faces": 173,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215cx\u2077\u2044\u2083\u2082/Sprocket ANSI simplex \u215cx\u2077\u2044\u2083\u2082 z15.step",
+    "sha": "27dc415ee9f139a81a2b3c9ceaa99c201e198b9b",
+    "solids": 1
+  },
+  {
+    "faces": 58,
+    "path": "Architectural Parts/Doors/Metal/Single door with glass and transom.step",
+    "sha": "31cc96e1ecf48c1360d57e6130ae93f2b4060bb9",
+    "solids": 7
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Rectangular Hollow Sections/Rectangular hollow section 400x200x8 EN10219 S235JRH.step",
+    "sha": "8ea157813ddb48ce3c19b7104dae4bbd0a9f6ccd",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Industrial Design/Appliances/KitchenHood_900mm.step",
+    "sha": "14d0725ce5aa879ec07744981fa781c441727943",
+    "solids": 1
+  },
+  {
+    "faces": 22,
+    "path": "Electrical Parts/Servos/Emax-ES08A/servo-rounded-horn.step",
+    "sha": "1b0e7bcdc30beb6f20159da829e470c9a7efbb68",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Square Hollow Sections/Square hollow section 50x50x3 EN10219 S235JRH.step",
+    "sha": "51b821ad581a4a37ac69f5751ac6fde64ae7aa45",
+    "solids": 1
+  },
+  {
+    "faces": 15,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4762 Hexagon socket head cap screws/Screw M8x30 ISO4762 8,8 A2K.step",
+    "sha": "3cadb9e53daeef8f40e241c0a58658db84ac4a08",
+    "solids": 1
+  },
+  {
+    "faces": 113,
+    "path": "Electro-pneumatic/Cylinders/PM-16-80-CYLINDER.STEP",
+    "sha": "4d40a833b50a9bc8c04accb9a26793af48bc452d",
+    "solids": 4
+  },
+  {
+    "faces": 12,
+    "path": "Mechanical Parts/Profiles EN/DIN1026-2 UPE-Profiles/UPE-Profile 80 DIN1026-2 S235JR.step",
+    "sha": "c46e4dd2926c9f312d241915802f8a14c267a49f",
+    "solids": 1
+  },
+  {
+    "faces": 133,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 5x2,5/Sprocket ISO606 simplex 5x2,5 z18.step",
+    "sha": "b630ce6b17bceabd4442fe8d314d65184ce1b957",
+    "solids": 1
+  },
+  {
+    "faces": 152,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 8x3,0/Sprocket ISO606 simplex 8x3,0 z16.step",
+    "sha": "7f0e49045e0c7b5a76d4ad96e907a83c55952f04",
+    "solids": 1
+  },
+  {
+    "faces": 163,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 1\u00bex1\u00bc/Sprocket ANSI simplex 1\u00bex1\u00bc z14.step",
+    "sha": "4f2d57844fe2bc08cded58843348ef0827a9643b",
+    "solids": 1
+  },
+  {
+    "faces": 26,
+    "path": "Generic objects/Scale Models/Sol Expert/1_87/Dir_D.step",
+    "sha": "5aa742d027879dc66e4dc3b1af4ac4e977ba2e55",
+    "solids": 1
+  },
+  {
+    "faces": 173,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u2075\u2044\u2081\u2086/Sprocket ANSI simplex \u00bdx\u2075\u2044\u2081\u2086 z15.step",
+    "sha": "55d40661db7908839ca1969c729d36f5ab9e11aa",
+    "solids": 1
+  },
+  {
+    "faces": 33,
+    "path": "Mechanical Parts/Fasteners/T-nuts/TNut_2020_Slot6_Sliding_M5.step",
+    "sha": "3cd78f459638aeab28596f2fa80119a9a4f95300",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-3 HE-A-Profiles/HE-A-Profile 900 DIN1025-3 S235JR.step",
+    "sha": "bf12d3a29e06746809863a7d895372f0b3c99d0b",
+    "solids": 1
+  },
+  {
+    "faces": 110,
+    "path": "Electronics Parts/Buttons/THT/cherry-mx-basic.step",
+    "sha": "4740072d99c6d4616d7288270d897f80bae4ff2a",
+    "solids": 5
+  },
+  {
+    "faces": 70,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 6x2,8/Sprocket ISO606 simplex 6x2,8 z09.step",
+    "sha": "121c36bc1afc3d61b4e8495934d34a71e8fb6a24",
+    "solids": 1
+  },
+  {
+    "faces": 16,
+    "path": "Electrical Parts/Motors/DC motor/Motors/Motor-CC-12V-MITSUMI.step",
+    "sha": "c1d310fe2455a06f2dc2a4ab1970f89331b0a7d1",
+    "solids": 1
+  },
+  {
+    "faces": 16,
+    "path": "Mechanical Parts/Fasteners/RetainingRings/Metric/DIN471_CLASS_A_M32RetainingRings.step",
+    "sha": "a3b045787a68ff2e8fa3766b96a01e5d5a0cafb9",
+    "solids": 1
+  },
+  {
+    "faces": 15,
+    "path": "Mechanical Parts/Profiles EN/Makerbeam/makerbeam_bracket_straight.stp",
+    "sha": "4a570a2ec9fc0e9beb2430a9d27980a7deb7c5ea",
+    "solids": 1
+  },
+  {
+    "faces": 44,
+    "path": "Generic objects/key-model-1.step",
+    "sha": "741d0dbc8ec2fd21f04452a3621c3d595545d1ca",
+    "solids": 1
+  },
+  {
+    "faces": 22,
+    "path": "Architectural Parts/Construction blocks/Concrete block 14x39x19.step",
+    "sha": "5ec9e6e29c2d3f453df42d345d4901e04293b124",
+    "solids": 1
+  },
+  {
+    "faces": 216,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/straight/1x6-male-pin-header.step",
+    "sha": "56fa692572686f49f44213f38b148cc7e1060bbf",
+    "solids": 12
+  },
+  {
+    "faces": 107,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bex\u2077\u2044\u2081\u2086/Sprocket ANSI simplex \u00bex\u2077\u2044\u2081\u2086 z09.step",
+    "sha": "75b03a7716dde223916260fbafaffa013c18b869",
+    "solids": 1
+  },
+  {
+    "faces": 91,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 2x1\u00bc/Sprocket ANSI simplex 2x1\u00bc z08.step",
+    "sha": "bae346ce8af6fb12b604cbdf3156c35d3eb6a828",
+    "solids": 1
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Unequal Angle Bars/Angle Bar 120x80x12 EN10056 S235JR.step",
+    "sha": "23325b92defcc92c8b3c93efd2c464a30ea88715",
+    "solids": 1
+  },
+  {
+    "faces": 82,
+    "path": "Electronics Parts/IC/SMD/DFN-3030-8.step",
+    "sha": "f5ff3535cb9519402f87f3788a33e3fb71f2fb27",
+    "solids": 10
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-2 HE-B-Profiles/HE-B-Profile 140 DIN1025-2 S235JR.step",
+    "sha": "3fa5589ed4002597fe7bc43f0df6997bc1f0bb94",
+    "solids": 1
+  },
+  {
+    "faces": 59,
+    "path": "Industrial Design/Jewelry/Diamond/Diamond 4mm.step",
+    "sha": "a477fb9e7bb49594bb828f428b7a1e0d7b2ecad7",
+    "solids": 1
+  },
+  {
+    "faces": 65,
+    "path": "Industrial Design/Connectors/Ironsmith Parts/SAET200_L64_H83.step",
+    "sha": "bc94aed9b6a7302eab90bf42a5a5c84da705faad",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-4 HE-M-Profiles/HE-M-Profile 280 DIN1025-4 S235JR.step",
+    "sha": "611552966dd8d439bef984e7f21a030efa721728",
+    "solids": 1
+  },
+  {
+    "faces": 196,
+    "path": "Electronics Parts/Connectors/dupont-connectors/dupont-2_54mm-female-conn-1x4.step",
+    "sha": "7aa1595ede2ca59e2ba9b7b2ec53bb748dd39a40",
+    "solids": 8
+  },
+  {
+    "faces": 109,
+    "path": "Electrical Parts/Motors/Stepper/28BYJ-48/28BYJ-48_gear_horn.step",
+    "sha": "139c3203656c93b53b6145bcc0b94724046d182f",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-5 IPE-Profiles/IPE-Profile 330 DIN1025-5 S235JR.step",
+    "sha": "239bb599827d95390d9c5028c9ed4c530d21e794",
+    "solids": 1
+  },
+  {
+    "faces": 9,
+    "path": "Generic objects/Scale Models/Cement mixer truck/drum.stp",
+    "sha": "1da68b559c80359f41419f918a79b073e64e8d5e",
+    "solids": 1
+  },
+  {
+    "faces": 62,
+    "path": "Electrical Parts/Motors/Stepper/NEMA/Old/NEMA-17_Stepper_Motor_47mm.step",
+    "sha": "fd73277cf94cf7e345bdd1efd1e2164e53831d08",
+    "solids": 1
+  },
+  {
+    "faces": 120,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/female/1x6-female-pin-header.step",
+    "sha": "6b4749d3d476f827fae4196f284e0210917261bd",
+    "solids": 7
+  },
+  {
+    "faces": 23,
+    "path": "Architectural Parts/Hydro equipment/ShowerPad1x1m.step",
+    "sha": "2b5bd2ea2fa14c05f8db6bcfb0e384bef8621913",
+    "solids": 1
+  },
+  {
+    "faces": 151,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u00bc/Sprocket ANSI simplex \u00bdx\u00bc z13.step",
+    "sha": "c51a56cd522da02a5de7dae562dfe72b01bf28bf",
+    "solids": 1
+  },
+  {
+    "faces": 163,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215dx\u215c/Sprocket ANSI simplex \u215dx\u215c z14.step",
+    "sha": "480c1ab6fe0a4778ece16f8d3ee4c69c67f3aa84",
+    "solids": 1
+  },
+  {
+    "faces": 46,
+    "path": "Electronics Parts/Capacitors/SMD/C_0402.step",
+    "sha": "e909fb4834ac68dadfb40d0e3646ec3d26a4e42e",
+    "solids": 3
+  },
+  {
+    "faces": 23,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4762_Hex_Socket_Head_Cap_Screw_M4x20.step",
+    "sha": "9dbd1403eac1f9b56a19ed0dfa4b57455f4b912d",
+    "solids": 1
+  },
+  {
+    "faces": 28,
+    "path": "Mechanical Parts/Bearings/linear_bearings/LinearSlide-MGN12C.step",
+    "sha": "a204f38d146eea1e43c5462efbef3b5e751245ef",
+    "solids": 1
+  },
+  {
+    "faces": 15,
+    "path": "Generic objects/KeyChains/STEP/Terminal.step",
+    "sha": "03afb7d0fedb019a6798eca7ff6703095423cd58",
+    "solids": 1
+  },
+  {
+    "faces": 182,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u215b/Sprocket ANSI simplex \u00bdx\u215b z16.step",
+    "sha": "4c7da8c95ba9dce0b0426fca2250a1e915552970",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Mechanical Parts/Bearings/F623ZZ_Ball_Bearing.stp",
+    "sha": "f6715faf7bac40b1925fd1ab440ee172fc08733e",
+    "solids": 1
+  },
+  {
+    "faces": 93,
+    "path": "Electrical Parts/Endstop/microswitch-ESS05-EGE.step",
+    "sha": "6dc91482a52416aa2453516d5248878ea7c7cc45",
+    "solids": 6
+  },
+  {
+    "faces": 58,
+    "path": "Electrical Parts/Servos/SpringRC-SM-S4303R/SM-S4303R-4-arms-horn.stp",
+    "sha": "b0054fa468fc1e1a7e8fbc40054fde066a9bb18a",
+    "solids": 1
+  },
+  {
+    "faces": 206,
+    "path": "Industrial Design/Chairs/wooden folding chair.step",
+    "sha": "b2a4784cf06da3c34f28ff8d8669fc57febc0702",
+    "solids": 20
+  },
+  {
+    "faces": 23,
+    "path": "Mechanical Parts/Fasteners/Nuts/Metric/Nut tuerca M3.step",
+    "sha": "91e4de5290faeda502438ebc4d1dd52e2c0c0ae6",
+    "solids": 1
+  },
+  {
+    "faces": 26,
+    "path": "Electronics Parts/LEDs/led-3mm-short.step",
+    "sha": "6bffe1e6cc3855719f1dad5e924c6dee2ee0c0b1",
+    "solids": 3
+  },
+  {
+    "faces": 106,
+    "path": "Electronics Parts/Connectors/power-connectors/pcb-terminal-block-female-1x2.step",
+    "sha": "a598917521e4864482769ae06fe5dd9b8c34705b",
+    "solids": 5
+  },
+  {
+    "faces": 224,
+    "path": "Mechanical Parts/Profiles EN/Generic/Profile-40x80L-I-Type_Slot8-Body.step",
+    "sha": "bcba323734c0bce97e245555e6c29c93db227a73",
+    "solids": 1
+  },
+  {
+    "faces": 70,
+    "path": "Architectural Parts/Doors/Wood/Double doors with transom and trims.step",
+    "sha": "a637465f17a435188a1018d51727fede21bbf2cd",
+    "solids": 7
+  },
+  {
+    "faces": 65,
+    "path": "Electrical Parts/Servos/Futaba3003/Futaba3003-big-rounded-horn.stp",
+    "sha": "a7042395aadf165d87fb71d6ce2492662ff5b468",
+    "solids": 1
+  },
+  {
+    "faces": 36,
+    "path": "Architectural Parts/Windows/Casement/2PaneTopOpen.stp",
+    "sha": "1ffc7745bc6922df8a99e7bd02915301e96a98f2",
+    "solids": 4
+  },
+  {
+    "faces": 173,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bcx\u215b/Sprocket ISO606 simplex \u00bcx\u215b z15.step",
+    "sha": "c7551901829415659b60b2968a607f31ce08a475",
+    "solids": 1
+  },
+  {
+    "faces": 46,
+    "path": "Architectural Parts/Windows/Maxim-Air/Maxim Air and fixed glass.step",
+    "sha": "c3b6fde502e5d4321329bf3e8ed48349a5046250",
+    "solids": 5
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Equal Angle Bars/Angle Bar L100x100x12 EN10056 S235JR.step",
+    "sha": "e5ddb7c3f1a26c78e3cd49c1911a442af3d8d0ba",
+    "solids": 1
+  },
+  {
+    "faces": 24,
+    "path": "Mechanical Parts/Pulleys/GT2_20T_Smooth_5mm_Bore.step",
+    "sha": "fd2aaf89843a540a2381cc0c610bd84c40024283",
+    "solids": 1
+  },
+  {
+    "faces": 94,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215cx\u2077\u2044\u2083\u2082/Sprocket ANSI simplex \u215cx\u2077\u2044\u2083\u2082 z08.step",
+    "sha": "3f9ed299ac032858e0b30de77bd2854a500e7587",
+    "solids": 1
+  },
+  {
+    "faces": 62,
+    "path": "Architectural Parts/Doors/Metal/Double doors with glass.step",
+    "sha": "c8a99a586cfd94dfb2d354bd3fa1c11e447deff3",
+    "solids": 7
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Rectangular Hollow Sections/Rectangular hollow section 250x150x5 EN10219 S235JRH.step",
+    "sha": "2c324243916e97c866e1c616690b1e8a2a648aec",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Square Hollow Sections/Square hollow section 250x250x12 EN10219 S235JRH.step",
+    "sha": "c119c9c1a41f18d4c77ba2b59b2b849a762af9c7",
+    "solids": 1
+  },
+  {
+    "faces": 15,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4762 Hexagon socket head cap screws/Screw M30x100 ISO4762 8,8 A2K.step",
+    "sha": "21cd834d9fcfaa458ad865b9ba4f5db25682adfd",
+    "solids": 1
+  },
+  {
+    "faces": 14,
+    "path": "Generic objects/Scale Models/Bourjault ballpoint/Complex model/cap.stp",
+    "sha": "78884618f498f2353b554a9433dd877675c04100",
+    "solids": 1
+  },
+  {
+    "faces": 12,
+    "path": "Mechanical Parts/Profiles EN/DIN1026-2 UPE-Profiles/UPE-Profile 100 DIN1026-2 S235JR.step",
+    "sha": "9e4cd3b8b0ddd15b53fe91cd6e05328f69bc49ff",
+    "solids": 1
+  },
+  {
+    "faces": 96,
+    "path": "Architectural Parts/Doors/Glass/Double glass doors with lintel and handles.step",
+    "sha": "ab50cec26695877d2881b8656d6e5c19471a1d0e",
+    "solids": 19
+  },
+  {
+    "faces": 77,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 5x2,5/Sprocket ISO606 simplex 5x2,5 z10.step",
+    "sha": "0fd3ff90cdaf092311bbd4d973f10b67af04a2b6",
+    "solids": 1
+  },
+  {
+    "faces": 71,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 8x3,0/Sprocket ISO606 simplex 8x3,0 z09.step",
+    "sha": "8a11a6e4d6e072a1ebaf3f370bd1a9cebfbb1d84",
+    "solids": 1
+  },
+  {
+    "faces": 129,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 1\u00bex1\u00bc/Sprocket ANSI simplex 1\u00bex1\u00bc z11.step",
+    "sha": "b04a309ea966d585c725964a1f02db302b33828d",
+    "solids": 1
+  },
+  {
+    "faces": 10,
+    "path": "Generic objects/Scale Models/Sol Expert/1_87/Dir_F.step",
+    "sha": "9d5cd75ace32721f41a19d8639910797439ac4f5",
+    "solids": 1
+  },
+  {
+    "faces": 138,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u2075\u2044\u2081\u2086/Sprocket ANSI simplex \u00bdx\u2075\u2044\u2081\u2086 z12.step",
+    "sha": "1fcac1e84174a5b07096b318067b663eb602c0a0",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-3 HE-A-Profiles/HE-A-Profile 800 DIN1025-3 S235JR.step",
+    "sha": "346996693646af65e3fe8256b834eff53fd0a5d3",
+    "solids": 1
+  },
+  {
+    "faces": 142,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 6x2,8/Sprocket ISO606 simplex 6x2,8 z15.step",
+    "sha": "41fdd3a706f9b39a5bf8b3ed22fc5546c3a64853",
+    "solids": 1
+  },
+  {
+    "faces": 25,
+    "path": "Pipes and tubes/PVC Tee 32mm.step",
+    "sha": "25df00740343a8f6be784135459d453010d15da2",
+    "solids": 1
+  },
+  {
+    "faces": 16,
+    "path": "Mechanical Parts/Fasteners/RetainingRings/Metric/DIN471_CLASS_A_M24RetainingRings.step",
+    "sha": "9ccac7cdeef5cd804ab0da42c59d8f77a4934042",
+    "solids": 1
+  },
+  {
+    "faces": 19,
+    "path": "Mechanical Parts/Profiles EN/Makerbeam/makerbeam_bracket_rightangle.stp",
+    "sha": "666c23c3480c842b313990b9c91042cc0882dc1a",
+    "solids": 1
+  },
+  {
+    "faces": 31,
+    "path": "Generic objects/lego_brick.step",
+    "sha": "1dcf9dc6ace79b4759e07efecf4cb09f44758972",
+    "solids": 1
+  },
+  {
+    "faces": 22,
+    "path": "Architectural Parts/Construction blocks/Concrete block 19x39x19.step",
+    "sha": "53dd9209220284ccb3f6a2b38162ca812209f38f",
+    "solids": 1
+  },
+  {
+    "faces": 288,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/straight/1x8-male-pin-header.step",
+    "sha": "17eb872ee087c8f4697156cb87396ad532eb59eb",
+    "solids": 16
+  },
+  {
+    "faces": 138,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bex\u2077\u2044\u2081\u2086/Sprocket ANSI simplex \u00bex\u2077\u2044\u2081\u2086 z12.step",
+    "sha": "e60b75894f4fe478b0c281956b8c942ede8f6cd7",
+    "solids": 1
+  },
+  {
+    "faces": 119,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 2x1\u00bc/Sprocket ANSI simplex 2x1\u00bc z10.step",
+    "sha": "19cb5285f6c5ed1dc1884ad8f8b36153dd7bc941",
+    "solids": 1
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Unequal Angle Bars/Angle Bar 70x50x7 EN10056 S235JR.step",
+    "sha": "c7ae6193770a193c66dcf8a10768b58b2c212c4c",
+    "solids": 1
+  },
+  {
+    "faces": 63,
+    "path": "Electronics Parts/IC/SMD/DFN-8-6x5mm.step",
+    "sha": "59ec22d89f7db021c887bfef210732edff851beb",
+    "solids": 10
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-2 HE-B-Profiles/HE-B-Profile 450 DIN1025-2 S235JR.step",
+    "sha": "d84659cc6443780e375ae51fa53b2485fb8d37e5",
+    "solids": 1
+  },
+  {
+    "faces": 59,
+    "path": "Industrial Design/Jewelry/Diamond/Diamond 1mm.step",
+    "sha": "5ca326a86b35513bbbc1c41861c136dddbd1863a",
+    "solids": 1
+  },
+  {
+    "faces": 66,
+    "path": "Industrial Design/Connectors/Ironsmith Parts/SAE380_80_2.step",
+    "sha": "2d11fdbed3f671edec21269a82e4006c6dbfda0a",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-4 HE-M-Profiles/HE-M-Profile 200 DIN1025-4 S235JR.step",
+    "sha": "fde93ae54987db17c7ff8bfd818407da219498c4",
+    "solids": 1
+  },
+  {
+    "faces": 245,
+    "path": "Electronics Parts/Connectors/dupont-connectors/dupont-2_54mm-female-conn-1x5.step",
+    "sha": "8faa1c37eb5f376c4ccd58f76af046a5daf492c4",
+    "solids": 10
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-5 IPE-Profiles/IPE-Profile 120 DIN1025-5 S235JR.step",
+    "sha": "57f8a5c00bbc76ca6045dfb19ca6cb11d47a6fba",
+    "solids": 1
+  },
+  {
+    "faces": 38,
+    "path": "Generic objects/Scale Models/Cement mixer truck/chassis.stp",
+    "sha": "a2128d7c4116e8196f3f40ccfd45db30a475df71",
+    "solids": 1
+  },
+  {
+    "faces": 55,
+    "path": "Electrical Parts/Motors/Stepper/NEMA/Old/NEMA-17_Stepper_Motor_40mm.step",
+    "sha": "2be5c08d84c5045bb79cc1f4f0da69836c9ec2ea",
+    "solids": 1
+  },
+  {
+    "faces": 107,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u00bc/Sprocket ANSI simplex \u00bdx\u00bc z09.step",
+    "sha": "bd29f1cd29b45a19332b1c51e7a1dead20be2b55",
+    "solids": 1
+  },
+  {
+    "faces": 119,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215dx\u215c/Sprocket ANSI simplex \u215dx\u215c z10.step",
+    "sha": "c3721081fd5ca28bae161c506285c6d00add7df8",
+    "solids": 1
+  },
+  {
+    "faces": 41,
+    "path": "Electronics Parts/Capacitors/SMD/capsmd6_3x3.step",
+    "sha": "1e8c2a5392d802d83deb4a00393c60abaf3580c7",
+    "solids": 4
+  },
+  {
+    "faces": 36,
+    "path": "Electronics Parts/Resistors/R_0402.step",
+    "sha": "1aedaf79a2b781a60e981053539e75ef36a3589d",
+    "solids": 4
+  },
+  {
+    "faces": 36,
+    "path": "Architectural Parts/Windows/Fixed/Window with 3 vertical fixed glass.step",
+    "sha": "c12f6e24cea7101685f3f2d3dbd49ee7eb41aa79",
+    "solids": 4
+  },
+  {
+    "faces": 20,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4017_Hex_Head_Cap_Screw_M6x25.step",
+    "sha": "c1db58ecf3c0f0689235124b5c970fb049ce5c29",
+    "solids": 1
+  },
+  {
+    "faces": 178,
+    "path": "Mechanical Parts/Bearings/linear_bearings/LinearSlide-MGN15x-Block.step",
+    "sha": "ab945b3e8aa48d9c0e36f1549292405378abbf8b",
+    "solids": 1
+  },
+  {
+    "faces": 41,
+    "path": "Generic objects/KeyChains/STEP/Manjaro1.step",
+    "sha": "413e8d4ed7df27de583b5a49b29845673a0e1f2a",
+    "solids": 1
+  },
+  {
+    "faces": 129,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u215b/Sprocket ANSI simplex \u00bdx\u215b z11.step",
+    "sha": "1a4d81167bb2564e177de8904f4a8e432407470b",
+    "solids": 1
+  },
+  {
+    "faces": 34,
+    "path": "Electrical Parts/Servos/SpringRC-SM-S4303R/SM-S4303R-horn-screw.step",
+    "sha": "5f041c88785a94a2d17c9ad82f2520cc06caa98e",
+    "solids": 1
+  },
+  {
+    "faces": 13,
+    "path": "Mechanical Parts/Fasteners/Nuts/Metric/ISO4032_Hex_Nut_M10.step",
+    "sha": "45f373f866102bd69e2d4766a63c250ea5c0a1dd",
+    "solids": 1
+  },
+  {
+    "faces": 50,
+    "path": "Electronics Parts/LEDs/LED_0603.step",
+    "sha": "f44faa53dce68a9a95d62e0c5887a1117a1e13e3",
+    "solids": 5
+  },
+  {
+    "faces": 88,
+    "path": "Mechanical Parts/Profiles EN/Generic/Profile-20x20-I-Type_Slot5.step",
+    "sha": "5d7c76edff052f29016a296d24965708001dba86",
+    "solids": 1
+  },
+  {
+    "faces": 84,
+    "path": "Architectural Parts/Doors/Wood/Double doors with windows and trims.step",
+    "sha": "a5457ad7cfb7b79d1d4f7a4a5f84308f189d9b30",
+    "solids": 8
+  },
+  {
+    "faces": 65,
+    "path": "Electrical Parts/Servos/Futaba3003/Futaba3003-rounded-horn.stp",
+    "sha": "19bc29553d458a2cc2c265727739dede29776412",
+    "solids": 1
+  },
+  {
+    "faces": 76,
+    "path": "Architectural Parts/Windows/Casement/ThreeSectionTopSidesOpen.stp",
+    "sha": "aebfd06a769d0ba0f41913364f5224acff6641e9",
+    "solids": 8
+  },
+  {
+    "faces": 94,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bcx\u215b/Sprocket ISO606 simplex \u00bcx\u215b z08.step",
+    "sha": "7828de15a01ac9128c584a2efb3d50d90c622c18",
+    "solids": 1
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Equal Angle Bars/Angle Bar L40x40x3 EN10056 S235JR.step",
+    "sha": "60ba9c81d5f39ecdbbbd87087992e46fea8bd3be",
+    "solids": 1
+  },
+  {
+    "faces": 107,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215cx\u2077\u2044\u2083\u2082/Sprocket ANSI simplex \u215cx\u2077\u2044\u2083\u2082 z09.step",
+    "sha": "77ea604fa80f307c8f7b4d3a438c31b923d92876",
+    "solids": 1
+  },
+  {
+    "faces": 22,
+    "path": "Architectural Parts/Doors/Metal/Elevator doors.step",
+    "sha": "a0caa0429f3df65540440b5db2d0c7dada671346",
+    "solids": 3
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Rectangular Hollow Sections/Rectangular hollow section 300x200x16 EN10219 S235JRH.step",
+    "sha": "1f4ff3e9a949dfcb000742b13f549c3ba50411c3",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Industrial Design/Appliances/Fridge_600x600x2000mm.step",
+    "sha": "26de57a072a931abda1352e8e3067397bc7c5a3e",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/EN10219 Square Hollow Sections/Square hollow section 300x300x6 EN10219 S235JRH.step",
+    "sha": "a3e64ca5c7dc07e0f98a5812ddd7cc4072c7d00b",
+    "solids": 1
+  },
+  {
+    "faces": 15,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/ISO4762 Hexagon socket head cap screws/Screw M5x50 ISO4762 8,8 A2K.step",
+    "sha": "8b38542b53ad401a48736fc84e3db2d284e794ad",
+    "solids": 1
+  },
+  {
+    "faces": 103,
+    "path": "Electro-pneumatic/Cylinders/PM-8-80-CYLINDER.STEP",
+    "sha": "5ee528a61dae45f59ec12b07253e0a524b539ae7",
+    "solids": 4
+  },
+  {
+    "faces": 12,
+    "path": "Mechanical Parts/Profiles EN/DIN1026-2 UPE-Profiles/UPE-Profile 180 DIN1026-2 S235JR.step",
+    "sha": "6b12dcbd51f4925c485ea07c3b239115d1dc78f0",
+    "solids": 1
+  },
+  {
+    "faces": 112,
+    "path": "Architectural Parts/Doors/Glass/Double glass doors with handles and transom.step",
+    "sha": "5c54e3cbd93f24d508d7747f6bcc0561d41636ee",
+    "solids": 21
+  },
+  {
+    "faces": 88,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 5x2,5/Sprocket ISO606 simplex 5x2,5 z09.step",
+    "sha": "41b71349a3cfd26b557179ef9e5bc55c4107243e",
+    "solids": 1
+  },
+  {
+    "faces": 106,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 8x3,0/Sprocket ISO606 simplex 8x3,0 z14.step",
+    "sha": "31074ea2e6a8f8fd18581353a50d523c65890fa3",
+    "solids": 1
+  },
+  {
+    "faces": 151,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 1\u00bex1\u00bc/Sprocket ANSI simplex 1\u00bex1\u00bc z13.step",
+    "sha": "aa8bd697127f9655d215a689c26bb41324fcf454",
+    "solids": 1
+  },
+  {
+    "faces": 105,
+    "path": "Generic objects/Scale Models/Sol Expert/1_87/Jante-Arriere.step",
+    "sha": "400eaf18eb880470d99ee0de18578300af300832",
+    "solids": 1
+  },
+  {
+    "faces": 107,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u2075\u2044\u2081\u2086/Sprocket ANSI simplex \u00bdx\u2075\u2044\u2081\u2086 z09.step",
+    "sha": "c8fff490629a2227a470ddca7f2378c0a02097d4",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-3 HE-A-Profiles/HE-A-Profile 550 DIN1025-3 S235JR.step",
+    "sha": "dd623ad590df7da13103f252fc967ccb35b3547e",
+    "solids": 1
+  },
+  {
+    "faces": 105,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 6x2,8/Sprocket ISO606 simplex 6x2,8 z14.step",
+    "sha": "c4c4c808cbb8e00d394677912ecc480cece54076",
+    "solids": 1
+  },
+  {
+    "faces": 17,
+    "path": "Mechanical Parts/Fasteners/RetainingRings/Metric/DIN471_CLASS_A_M16RetainingRings.step",
+    "sha": "634683c9cbfa699bbb4e0ea746d981a67ea42976",
+    "solids": 1
+  },
+  {
+    "faces": 26,
+    "path": "Mechanical Parts/Profiles EN/Makerbeam/makerbeam_bracket_T.stp",
+    "sha": "2e6ed65397bd79cf9f0fe73e4590173e4ebeb26e",
+    "solids": 1
+  },
+  {
+    "faces": 22,
+    "path": "Architectural Parts/Construction blocks/Concrete block 9x39x19.step",
+    "sha": "be0c9e21b3ca5a1f3bd2de699a9580ddffb3366e",
+    "solids": 1
+  },
+  {
+    "faces": 108,
+    "path": "Electronics Parts/Headers/2.54mm-pitch/male/straight/1x3-male-pin-header.step",
+    "sha": "c318365f65325f8cd7edbf2e92c3eeec756db676",
+    "solids": 6
+  },
+  {
+    "faces": 151,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bex\u2077\u2044\u2081\u2086/Sprocket ANSI simplex \u00bex\u2077\u2044\u2081\u2086 z13.step",
+    "sha": "8bab7428a696e9653e6606051f2f401d9b99c3e7",
+    "solids": 1
+  },
+  {
+    "faces": 107,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex 2x1\u00bc/Sprocket ANSI simplex 2x1\u00bc z09.step",
+    "sha": "342fd9d21f0f73c182daa9fbd5f7e27758e18e84",
+    "solids": 1
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Unequal Angle Bars/Angle Bar 80x60x8 EN10056 S235JR.step",
+    "sha": "167fb2b0b93bbdf36472e41b42cd71ff6df05748",
+    "solids": 1
+  },
+  {
+    "faces": 44,
+    "path": "Electronics Parts/IC/SMD/WSON-6.step",
+    "sha": "067acd4d1f423bbced60d361f8c5a19a4082b58a",
+    "solids": 7
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-2 HE-B-Profiles/HE-B-Profile 100 DIN1025-2 S235JR.step",
+    "sha": "f51df6000e8afe996db16a3d84d0daa39678e736",
+    "solids": 1
+  },
+  {
+    "faces": 32,
+    "path": "Industrial Design/Connectors/Ironsmith Parts/PPA150.step",
+    "sha": "92b509e17dcf0afb7e40f966602add58fac2c342",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-4 HE-M-Profiles/HE-M-Profile 340 DIN1025-4 S235JR.step",
+    "sha": "9fd93b2ab1c32e5835e3d0b3958bba2ea4734e9f",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Mechanical Parts/Profiles EN/DIN1025-5 IPE-Profiles/IPE-Profile 140 DIN1025-5 S235JR.step",
+    "sha": "120211a2ccd5fd0622c834a5cfb9e941bb50ce13",
+    "solids": 1
+  },
+  {
+    "faces": 26,
+    "path": "Generic objects/Scale Models/Cement mixer truck/cabin_door.stp",
+    "sha": "67ef44f8a2ef53eb3149de5e95a0a47bad73ff07",
+    "solids": 1
+  },
+  {
+    "faces": 129,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u00bc/Sprocket ANSI simplex \u00bdx\u00bc z11.step",
+    "sha": "122b766d9c6af7c27b2e781231c92b85d05345cd",
+    "solids": 1
+  },
+  {
+    "faces": 107,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215dx\u215c/Sprocket ANSI simplex \u215dx\u215c z09.step",
+    "sha": "ec0e8e12b524d599b003c8e9a3f5520000544c35",
+    "solids": 1
+  },
+  {
+    "faces": 46,
+    "path": "Electronics Parts/Capacitors/SMD/C_1206.step",
+    "sha": "186ffcbcdef1d64ac7dced581f229d08ea22f0a7",
+    "solids": 3
+  },
+  {
+    "faces": 16,
+    "path": "Architectural Parts/Windows/Fixed/Simple window fixed.step",
+    "sha": "97864e6353b826ff16997c6da1a5102ec4c02417",
+    "solids": 2
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Fasteners/Bolts & Screws/Metric/DIN913_Setscrew_M3x3.step",
+    "sha": "07ddd04667bd9f1bc5076d9cbfacdebd3309f37d",
+    "solids": 1
+  },
+  {
+    "faces": 38,
+    "path": "Mechanical Parts/Bearings/linear_bearings/LinearSlide-MGN12-Rail.step",
+    "sha": "07a021252ef3d14d45d9422577a108beef1fab23",
+    "solids": 1
+  },
+  {
+    "faces": 163,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bdx\u215b/Sprocket ANSI simplex \u00bdx\u215b z14.step",
+    "sha": "4b6201e728cedf0f5cdf11ee15822530b1cce08a",
+    "solids": 1
+  },
+  {
+    "faces": 18,
+    "path": "Electrical Parts/Servos/SpringRC-SM-S4303R/SM-S4303R-bottom-screws.step",
+    "sha": "7d9d88d629e0defb2e5b5a06739d9b36535047a5",
+    "solids": 1
+  },
+  {
+    "faces": 30,
+    "path": "Mechanical Parts/Fasteners/Nuts/Metric/ISO4032_Hex_Nut_M6.step",
+    "sha": "090e6aa2eaa70379b77ef562facd28bb02ef67ab",
+    "solids": 1
+  },
+  {
+    "faces": 26,
+    "path": "Electronics Parts/LEDs/led-3mm-long.step",
+    "sha": "817a2e706ed88a99854ca4c6245df56899d602f0",
+    "solids": 3
+  },
+  {
+    "faces": 147,
+    "path": "Mechanical Parts/Profiles EN/Generic/Profile-40x40L-I-Type_Slot8.step",
+    "sha": "c1ba3cfca76cfad82b6172674eb75d2aa55e669a",
+    "solids": 1
+  },
+  {
+    "faces": 64,
+    "path": "Architectural Parts/Doors/Wood/Single door with transom and trims.step",
+    "sha": "b23cbcc408c93fb9bd91a79411c496357364542a",
+    "solids": 6
+  },
+  {
+    "faces": 27,
+    "path": "Generic objects/Scale Models/Bourjault ballpoint/Simplified model/asm_bourjault_ballpoint.stp",
+    "sha": "9bc9c88970582b93009fbb8167f39d7565489937",
+    "solids": 6
+  },
+  {
+    "faces": 18,
+    "path": "Electrical Parts/Servos/Futaba3003/Futaba3003-shaft-bolt.stp",
+    "sha": "7045faa56f605353d2d97d2b4ec45130e234fe3d",
+    "solids": 1
+  },
+  {
+    "faces": 129,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u00bcx\u215b/Sprocket ISO606 simplex \u00bcx\u215b z11.step",
+    "sha": "b372df15ec3aeaeadc30e1bfac2559495fa2bba2",
+    "solids": 1
+  },
+  {
+    "faces": 15,
+    "path": "Mechanical Parts/Fasteners/Washers/Metric/DIN463_M7TabWasher.step",
+    "sha": "41ad1686dfa7f627e7126c9493c5de168c7a5489",
+    "solids": 1
+  },
+  {
+    "faces": 11,
+    "path": "Mechanical Parts/Profiles EN/EN10056 Equal Angle Bars/Angle Bar L200x200x18 EN10056 S235JR.step",
+    "sha": "482a9ab18f82529f13cccb54eca54cc264468ea1",
+    "solids": 1
+  },
+  {
+    "faces": 151,
+    "path": "Mechanical Parts/Chains/Sprocket/ISO 606/Simplex \u215cx\u2077\u2044\u2083\u2082/Sprocket ANSI simplex \u215cx\u2077\u2044\u2083\u2082 z13.step",
+    "sha": "0d0e30577e3d8652e6c522e3cb685623a2568fd1",
+    "solids": 1
+  }
+]

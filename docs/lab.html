@@ -1,0 +1,11 @@
+<h2>Inspect a reconstructed surface</h2>
+<p>StepSculpt EA–EJ · Mechanical-100 STL examples. Drag to orbit or focus the model and use arrow keys. Colors run from turquoise at zero to orange at the displayed limit.</p>
+<nav><label>Part<select id="part"></select></label><label>Sample direction<select id="direction"><option>Reference → STEP</option><option>STEP → reference</option></select></label><label>Zoom<input type="range" id="zoom" min=".5" max="3" step=".1" value="1"></label><button id="reset">Reset view</button></nav>
+<canvas width="960" height="560" id="surface" tabindex="0" style="touch-action:none;width:100%;background:radial-gradient(#203846,#0a121a);margin:.8rem 0;border-radius:12px" aria-label="Rotatable surface deviation point cloud"></canvas>
+<label style="display:block"><input id="scale" type="checkbox"> Stretch colors to sample range</label>
+<p id="surfaceNote" aria-live="polite"></p><small>1,152 illustrative samples per direction. The acceptance table below uses its own fixed test samples.</small>
+
+<details><summary>Scan quality · six levels of noise and missing surface</summary>
+<p>EA–EJ build · Mechanical-8 synthetic clouds. Each bar counts automated whole models out of eight. Noise, coverage, density and outliers change together.</p>
+<div id="quality"></div><p>In a separate real-world evaluation, 0 of 30 T-LESS inputs returned a whole model at a 0.1 mm setting.</p>
+<a href="https://github.com/alexzogh/RebuildCAD-Bench/blob/main/docs/EXTENDED.md">Read the evaluation guide</a></details>

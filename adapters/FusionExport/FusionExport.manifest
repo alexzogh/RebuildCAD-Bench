@@ -1,0 +1,1 @@
+{"autodeskProduct":"Fusion360","type":"script","author":"RebuildCAD Bench","description":{"":"Export active reconstructed BRep for assisted scoring."},"version":"1.0.0","supportedOS":"windows|mac","editEnabled":true}

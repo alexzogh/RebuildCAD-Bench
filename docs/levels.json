@@ -1,0 +1,61 @@
+{
+  "levels": [
+    {
+      "level": "L0",
+      "pack": "3ae016dbb9c8c11cbe4568c93b8e1df126a3bb06b075f04f393d06479a6444fb",
+      "parameters": null
+    },
+    {
+      "level": "L1",
+      "pack": "2ba58a8014b599e03858d09b03fadff3004a2f457f4351ce7fb798905c4d587c",
+      "parameters": {
+        "density": 0.9,
+        "noise": 0.015,
+        "outliers": 0.0,
+        "retain": 1.0
+      }
+    },
+    {
+      "level": "L2",
+      "pack": "c133f3f29a245bcba4932c4e19f7eb191b76fd690d1c53a1c5e97b0ff0cc99be",
+      "parameters": {
+        "density": 0.75,
+        "noise": 0.035,
+        "outliers": 0.005,
+        "retain": 0.9
+      }
+    },
+    {
+      "level": "L3",
+      "pack": "23e6943d694e544bc6d9117aabed04e95fdf330a8be7728d23abf60e43f1a8ff",
+      "parameters": {
+        "density": 0.5,
+        "noise": 0.05,
+        "outliers": 0.01,
+        "retain": 0.75
+      }
+    },
+    {
+      "level": "L4",
+      "pack": "129abf570aa3edce377276534b037507b94979d1c386f89a69004fb7190a7caa",
+      "parameters": {
+        "density": 0.35,
+        "noise": 0.1,
+        "outliers": 0.025,
+        "retain": 0.5
+      }
+    },
+    {
+      "level": "L5",
+      "pack": "655d2c8bc6929069e197e1e2e4957e94aa21427ab70bd835233ad026f431868d",
+      "parameters": {
+        "density": 0.2,
+        "noise": 0.2,
+        "outliers": 0.05,
+        "retain": 0.25
+      }
+    }
+  ],
+  "source": "3ae016dbb9c8c11cbe4568c93b8e1df126a3bb06b075f04f393d06479a6444fb",
+  "version": 1
+}

@@ -53,6 +53,32 @@ def build(paths, dest):
                 )
             )
     html = (bench.HERE / "docs/template.html").read_text(encoding="utf8")
+    docs = bench.HERE / "docs"
+    public = dest.resolve() == docs / "index.html"
+    lab = (docs / "lab.html").read_text(encoding="utf8")
+    surfaces = bench.read(docs / "surfaces.json") if public else {}
+    if not public:
+        lab = "<div hidden>" + lab + "</div>"
+    html = (
+        html.replace("<!--LAB-->", lab)
+        .replace(
+            "/*SURFACES*/{}",
+            json.dumps(surfaces, separators=(",", ":")).replace("<", "\\u003c"),
+        )
+        .replace("/*LABJS*/", (docs / "lab.js").read_text(encoding="utf8"))
+    )
+    if public:
+        ladder = bench.read(docs / "levels.json")
+        levels = {}
+        for item in ladder["levels"]:
+            run = verify.audit(docs / "levels" / (item["level"] + ".json"))
+            bench.check(
+                run["settings"]["pack"] == item["pack"]
+                and run["summary"]["npy"]["inputs"] == 8,
+                "Wrong level",
+            )
+            levels[item["level"]] = run["summary"]["npy"]["step"]
+        html = html.replace("/*LEVELS*/{}", json.dumps(levels))
     dest.write_bytes(
         html.replace(
             "/*DATA*/[]",
