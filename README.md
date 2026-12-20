@@ -1,5 +1,7 @@
 # RebuildCAD Bench
 
+[Reviewer guide and RB21–RB30 roadmap](docs/ROADMAP.md)
+
 How often can a converter turn a mesh or point cloud into a geometrically faithful solid? When it produces a native model, can its dimensions actually be changed?
 
 RebuildCAD Bench runs converters locally on the same inputs, checks their output against reference CAD, and shows exactly which parts improved or regressed. The common test accepts **STEP from any application**. An optional FreeCAD test exercises editable dimensions. The runner needs no StepSculpt installation or account.
