@@ -215,6 +215,9 @@ def evaluate(args, case, kind):
             edits=len(trials),
             passed_edits=sum(t["pass"] for t in trials),
             fully_constrained=result["fully_constrained"],
+            container_kinds=result.get(
+                "container_kinds", sorted({t.get("container", "varset") for t in trials})
+            ),
         )
         return dict(row, status="native_pass" if row["native"] else "native_failed")
     except ValueError as e:

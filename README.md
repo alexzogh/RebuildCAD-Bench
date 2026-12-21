@@ -6,9 +6,31 @@ How often can a converter turn a mesh or point cloud into a geometrically faithf
 
 RebuildCAD Bench runs converters locally on the same inputs, checks their output against reference CAD, and shows exactly which parts improved or regressed. The common test accepts **STEP from any application**. An optional FreeCAD test exercises editable dimensions. The runner needs no StepSculpt installation or account.
 
-[Download Mechanical-8 v1](https://github.com/alexzogh/RebuildCAD-Bench/releases/download/v1.0.0/mechanical-8-v1.zip) · [Scoring rules](docs/PROTOCOL.md) · [Add a converter](#test-a-converter)
+[Download Mechanical-8 v1](https://github.com/alexzogh/RebuildCAD-Bench/releases/download/v1.0.0/mechanical-8-v1.zip) · [Protocol v1](docs/PROTOCOL.md) · [Protocol v2](docs/PROTOCOL-V2.md) · [Add a converter](#test-a-converter)
 
 ![Offline report showing individual reconstruction and edit results](docs/report.png)
+
+## Protocol v2 (`rebuildcad/2`, converter-neutral)
+
+[Protocol v2 specification](docs/PROTOCOL-V2.md) · [Converter adapters](adapters/README.md)
+
+The decoupled v2 runner ([v2/bench.py](v2/bench.py) + [v2/cad_worker.py](v2/cad_worker.py)) runs alongside the frozen v1 runner (`bench.py` / `cad_worker.py` remain byte-identical so existing v1 hashes and attestations stay valid) and scores both `rebuildcad/1` and `rebuildcad/2` packs:
+
+- **10k+ surface sampling:** `v2/cad_worker.py` probes 10,000 area-weighted points plus ≥16 probes on every B-Rep face in both directions so small features cannot escape sampling.
+- **Multi-container native discovery:** discovers independent length controls across `App::VarSet`, `Spreadsheet::Sheet` named aliases, and named driving `Sketcher::SketchObject` constraints, and enforces parametric preservation via `python v2/bench.py compare --fail-on-control-loss`.
+- **Externalized semantic mapping rules:** `semantic_batch.py` has no vendor-specific parameter names in core code; converter-supplied affine rules are passed via `--mapping-rules` (hashed by SHA-256) and reported separately in `passed_by_mapping_kind`.
+- **Deterministic `SO(3)` rotated packs:** `mechanical.py <out> <size> <seed> --rotate` generates pose-randomized benchmarks to test frame invariance.
+- **Neutral open-source baseline:** [adapters/freecad_mesh_to_shape.py](adapters/freecad_mesh_to_shape.py) converts `.stl` meshes with stock FreeCAD (`Mesh.Mesh` → `makeShapeFromMesh(0.05)` → `removeSplitter()` → `Part.makeSolid()`) to `model.step` + a static `Part::Feature` `model.FCStd` (and cleanly rejects point clouds).
+
+### Stock FreeCAD baseline on Mechanical-20 (`rebuildcad/2`)
+
+Run automatically via `v2/bench.py` (`--formats stl --native --jobs 4 --timeout 360`, FreeCAD 1.0.2, Mechanical-20 `seed=rb1`):
+
+| Adapter | STL → STEP | STL native | Controls | Signed edits | Worst `max_mm` |
+|---|---:|---:|---:|---:|---:|
+| [FreeCAD 1.0.2 Mesh-to-Shape](adapters/freecad_mesh_to_shape.py) | 20/20 | 0/20 | 0 | 0/0 | 0.000004 |
+
+Static mesh-to-B-Rep conversion passes STEP geometry on every clean synthetic STL (`10,032–10,288` forward and `10,128–426,896` reverse samples per case) while scoring **0/20** on native editability, illustrating why the native editability track separates parametric reverse engineering from static B-Rep wrapping.
 
 ## New in 1.2
 

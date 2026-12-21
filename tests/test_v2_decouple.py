@@ -135,6 +135,116 @@ class DecouplingTests(unittest.TestCase):
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertIn("V2_CAD_OK", proc.stdout)
 
+    def test_freecad_baseline_rejects_point_cloud(self):
+        adapter = bench.HERE / "adapters/freecad_mesh_to_shape.py"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cloud = root / "input.npy"
+            cloud.write_bytes(b"placeholder")
+            job = root / "job"
+            job.mkdir()
+            proc = subprocess.run(
+                [sys.executable, str(adapter), str(cloud), str(job)],
+                capture_output=True,
+                text=True,
+                timeout=30,
+            )
+            self.assertNotEqual(proc.returncode, 0)
+            self.assertIn("point clouds", proc.stderr.lower())
+            self.assertFalse((job / "model.step").exists())
+            self.assertFalse((job / "model.FCStd").exists())
+
+    def test_v2_distances_matches_bruteforce_with_freecad(self):
+        fc = os.environ.get("CAD_PYTHON")
+        if not fc:
+            self.skipTest("Set CAD_PYTHON for FreeCAD integration")
+        script = "\n".join(
+            [
+                "import importlib.util, numpy as np",
+                f"s1 = importlib.util.spec_from_file_location('cw1', r'{bench.HERE / 'cad_worker.py'}')",
+                "cw1 = importlib.util.module_from_spec(s1); s1.loader.exec_module(cw1)",
+                f"s2 = importlib.util.spec_from_file_location('cw2', r'{bench.HERE / 'v2/cad_worker.py'}')",
+                "cw2 = importlib.util.module_from_spec(s2); s2.loader.exec_module(cw2)",
+                "rng = np.random.default_rng(7)",
+                "tri = rng.uniform(-20, 20, (120, 3, 3))",
+                "pts = rng.uniform(-25, 25, (90, 3))",
+                "ref = np.array(cw1.distances(pts, tri))",
+                "fast = np.array(cw2.distances(pts, tri))",
+                "diff = float(np.max(np.abs(fast - ref)))",
+                "assert diff < 1e-12, diff",
+                "print('DIST_EXACT_OK', diff)",
+            ]
+        )
+        proc = subprocess.run([fc, "-c", script], capture_output=True, text=True, timeout=60)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("DIST_EXACT_OK", proc.stdout)
+
+    def test_v2_runner_scores_v1_pack_with_freecad_baseline(self):
+        fc = os.environ.get("CAD_PYTHON")
+        if not fc:
+            self.skipTest("Set CAD_PYTHON for FreeCAD integration")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            pack = root / "pack_v1"
+            out = root / "run_v2"
+            gen = subprocess.run(
+                [fc, str(bench.HERE / "mechanical.py"), str(pack), "1", "rb1"],
+                cwd=str(bench.HERE),
+                capture_output=True,
+                text=True,
+                timeout=120,
+            )
+            self.assertEqual(gen.returncode, 0, gen.stderr)
+            manifest = json.loads((pack / "manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(manifest["schema"], "rebuildcad/1")
+
+            env = dict(os.environ, CAD_PYTHON=fc)
+            run = subprocess.run(
+                [
+                    sys.executable,
+                    str(bench.HERE / "v2/bench.py"),
+                    "run",
+                    str(pack),
+                    str(out),
+                    "--adapter",
+                    str(bench.HERE / "adapters/freecad_mesh_to_shape.py"),
+                    "--tool",
+                    "FreeCAD Mesh-to-Shape",
+                    "--cad-python",
+                    fc,
+                    "--formats",
+                    "stl",
+                    "--native",
+                    "--jobs",
+                    "1",
+                ],
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=180,
+            )
+            self.assertEqual(run.returncode, 0, run.stdout + "\n" + run.stderr)
+            res = json.loads((out / "results.json").read_text(encoding="utf-8"))
+            self.assertEqual(res["settings"]["protocol"], "rebuildcad/2")
+            self.assertEqual(
+                res["summary"]["stl"],
+                {
+                    "inputs": 1,
+                    "step": 1,
+                    "native": 0,
+                    "edits": 0,
+                    "passed_edits": 0,
+                    "controls": 0,
+                },
+            )
+            row = res["rows"][0]
+            self.assertTrue(row["step"])
+            self.assertFalse(row["native"])
+            self.assertGreaterEqual(row["geometry"]["forward"]["samples"], 10000)
+            self.assertGreaterEqual(row["geometry"]["reverse"]["samples"], 10000)
+            self.assertTrue((out / "001-stl/job/model.step").is_file())
+            self.assertTrue((out / "001-stl/job/model.FCStd").is_file())
+
 
 if __name__ == "__main__":
     unittest.main()

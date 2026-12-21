@@ -110,35 +110,139 @@ def build(root, source):
     return names
 
 
+def _pt_tri_dist2_pairs(
+    pts, tri_idx, a, b, c, e0, e1, e2, n, length, denom, d0, d1, d2, s0, s1, s2
+):
+    aa, bb, cc = a[tri_idx], b[tri_idx], c[tri_idx]
+    inside = length[tri_idx] > 0
+    best = np.full(len(tri_idx), np.inf)
+    for v, e, s, d in (
+        (aa, e0[tri_idx], s0[tri_idx], d0[tri_idx]),
+        (bb, e1[tri_idx], s1[tri_idx], d1[tri_idx]),
+        (cc, e2[tri_idx], s2[tri_idx], d2[tri_idx]),
+    ):
+        delta = pts - v
+        inside &= np.einsum("ij,ij->i", delta, s) >= 0
+        t = np.clip(np.einsum("ij,ij->i", delta, e) / d, 0.0, 1.0)
+        diff = delta - t[:, None] * e
+        best = np.minimum(best, np.einsum("ij,ij->i", diff, diff))
+    if np.any(inside):
+        ti = tri_idx[inside]
+        dp = np.einsum("ij,ij->i", pts[inside] - aa[inside], n[ti])
+        best[inside] = (dp * dp) / denom[ti]
+    return best
+
+
 def distances(points, tri):
     """Closest point on any edge or inside a triangular face, in mm."""
+    points = np.asarray(points, dtype=np.float64)
+    tri = np.asarray(tri, dtype=np.float64)
+    if len(points) == 0:
+        return []
+    try:
+        from scipy.spatial import cKDTree
+    except ImportError:
+        cKDTree = None
 
     def dot(x, y):
         return np.einsum("ij,ij->i", x, y)
 
-    a, b, c = tri.transpose(1, 0, 2)
-    vertices = (a, b, c)
-    edges = (b - a, c - b, a - c)
-    normal = np.cross(edges[0], edges[1])
+    a, b, c = tri[:, 0], tri[:, 1], tri[:, 2]
+    e0, e1, e2 = b - a, c - b, a - c
+    normal = np.cross(e0, e1)
     length = dot(normal, normal)
     denom = np.maximum(length, 1e-300)
-    edge2 = [np.maximum(dot(e, e), 1e-300) for e in edges]
-    sides = [np.cross(normal, e) for e in edges]
-    out = []
-    for p in points:
-        inside = length > 0
-        best = np.full(len(a), np.inf)
-        for v, e, s, d in zip(vertices, edges, sides, edge2):
-            delta = p - v
-            inside &= dot(delta, s) >= 0
-            diff = delta - np.clip(dot(delta, e) / d, 0, 1)[:, None] * e
-            best = np.minimum(best, dot(diff, diff))
-        best[inside] = dot(p - a, normal)[inside] ** 2 / denom[inside]
-        out.append(math.sqrt(float(best.min())))
-    return out
+    d0 = np.maximum(dot(e0, e0), 1e-300)
+    d1 = np.maximum(dot(e1, e1), 1e-300)
+    d2 = np.maximum(dot(e2, e2), 1e-300)
+    s0, s1, s2 = np.cross(normal, e0), np.cross(normal, e1), np.cross(normal, e2)
+
+    if cKDTree is None or len(tri) <= 64 or len(points) <= 64:
+        vertices = (a, b, c)
+        edges = (e0, e1, e2)
+        edge2 = (d0, d1, d2)
+        sides = (s0, s1, s2)
+        out = []
+        for p in points:
+            inside = length > 0
+            best = np.full(len(a), np.inf)
+            for v, e, s, d in zip(vertices, edges, sides, edge2):
+                delta = p - v
+                inside &= dot(delta, s) >= 0
+                diff = delta - np.clip(dot(delta, e) / d, 0, 1)[:, None] * e
+                best = np.minimum(best, dot(diff, diff))
+            best[inside] = dot(p - a, normal)[inside] ** 2 / denom[inside]
+            out.append(math.sqrt(float(best.min())))
+        return out
+
+    # Exact spatial acceleration via radius-stratified cKDTree pruning.
+    # For each triangle with centroid c_j and bounding radius r_j, any triangle
+    # closer than upper bound u must satisfy ||p - c_j|| <= u + r_max_stratum.
+    args = (a, b, c, e0, e1, e2, normal, length, denom, d0, d1, d2, s0, s1, s2)
+    centers = (a + b + c) / 3.0
+    radii = np.maximum.reduce(
+        [
+            np.linalg.norm(a - centers, axis=1),
+            np.linalg.norm(b - centers, axis=1),
+            np.linalg.norm(c - centers, axis=1),
+        ]
+    )
+    best2 = np.full(len(points), np.inf)
+    k0 = min(4, len(tri))
+    _, nn = cKDTree(centers).query(points, k=k0)
+    if k0 == 1:
+        nn = nn[:, None]
+    for col in range(k0):
+        best2 = np.minimum(best2, _pt_tri_dist2_pairs(points, nn[:, col], *args))
+
+    bins = np.digitize(radii, [0.5, 2.0, 8.0, 32.0])
+    pair_budget = 200000
+    for b_id in range(4, -1, -1):
+        idx = np.flatnonzero(bins == b_id)
+        if len(idx) == 0:
+            continue
+        rmax = float(radii[idx].max())
+        if len(idx) <= 64:
+            for tid in idx:
+                tidx = np.full(len(points), tid, dtype=np.intp)
+                best2 = np.minimum(best2, _pt_tri_dist2_pairs(points, tidx, *args))
+            continue
+        tree = cKDTree(centers[idx])
+        _, near = tree.query(points, k=1)
+        best2 = np.minimum(best2, _pt_tri_dist2_pairs(points, idx[near], *args))
+        ub = np.sqrt(best2)
+        chunk = 4096
+        for start in range(0, len(points), chunk):
+            end = min(start + chunk, len(points))
+            cands = tree.query_ball_point(
+                points[start:end], ub[start:end] + rmax + 1e-9
+            )
+            p_buf = []
+            t_buf = []
+            queued = 0
+            for offset, hits in enumerate(cands):
+                if not hits:
+                    continue
+                if queued and queued + len(hits) > pair_budget:
+                    p_idx = np.concatenate(p_buf)
+                    t_local = np.concatenate(t_buf)
+                    d2 = _pt_tri_dist2_pairs(points[p_idx], idx[t_local], *args)
+                    np.minimum.at(best2, p_idx, d2)
+                    p_buf.clear()
+                    t_buf.clear()
+                    queued = 0
+                p_buf.append(np.full(len(hits), start + offset, dtype=np.intp))
+                t_buf.append(np.asarray(hits, dtype=np.intp))
+                queued += len(hits)
+            if queued:
+                p_idx = np.concatenate(p_buf)
+                t_local = np.concatenate(t_buf)
+                d2 = _pt_tri_dist2_pairs(points[p_idx], idx[t_local], *args)
+                np.minimum.at(best2, p_idx, d2)
+    return np.sqrt(best2).tolist()
 
 
-def directed(a, b, protocol="rebuildcad/1"):
+def directed(a, b, protocol="rebuildcad/2"):
     # Compare to the *boundary*, including samples inside the other solid.
     # Solid distance would silently give zeros for interior points.
     boundary = triangles(b)
@@ -168,7 +272,7 @@ def directed(a, b, protocol="rebuildcad/1"):
 def compare(a, b, protocol=None):
     import os
 
-    proto = protocol or os.environ.get("REBUILDCAD_PROTOCOL", "rebuildcad/1")
+    proto = protocol or os.environ.get("REBUILDCAD_PROTOCOL", "rebuildcad/2")
     checked(a)
     checked(b)
     result = {
@@ -341,6 +445,9 @@ def native(reference, path):
             s.FullyConstrained for s in sketches
         )
         result["trials"] = edit(doc, shape)
+        result["container_kinds"] = sorted(
+            {t["container"] for t in result["trials"]}
+        )
         result["pass"] = (
             result["fully_constrained"]
             and bool(result["trials"])
