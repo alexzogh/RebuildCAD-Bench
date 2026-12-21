@@ -1,6 +1,12 @@
-"""Conservative, reference-assisted FreeCAD control mapping. Never an automatic score."""
+"""Converter-neutral, reference-assisted semantic edit mapper.
+
+Core mapping logic contains no converter-specific parameter names. Assisted
+multi-parameter affine rules must be supplied explicitly via `--mapping-rules`
+so their provenance and SHA-256 are recorded in the report.
+"""
 
 import argparse
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -8,78 +14,85 @@ import bench as b
 
 
 def choose(case, trials):
-    labels = {"wall": "WallThickness", "fillet_radius": "CornerRadius"}
-    keyword = (
-        "Diameter" if "diameter" in case["control"] else labels.get(case["control"])
-    )
-    if not keyword:
+    """Neutral single-control discovery by value match and generic CAD keyword."""
+    labels = {
+        "wall": ("WallThickness", "Wall"),
+        "fillet_radius": ("CornerRadius", "FilletRadius", "Radius"),
+        "radius": ("Radius",),
+        "depth": ("Depth", "PocketDepth"),
+        "fin_height": ("FinHeight", "Height"),
+    }
+    if "diameter" in case["control"]:
+        keywords = ("Diameter",)
+    else:
+        keywords = labels.get(case["control"], ())
+    if not keywords:
         return []
     return sorted(
         {
             row["control"]
             for row in trials
             if abs(row["original_mm"] - case["mm"]) < 0.001
-            and keyword in row["control"]
+            and any(k in row["control"] for k in keywords)
         }
     )
 
 
-def correspondence(case, trials):
+def _eval_target(expr, values, mm):
+    """Safely evaluate declarative affine predicates without eval()."""
+    expr = expr.strip()
+    if expr == "mm":
+        return mm
+    for sep, sign in ((" - 2*mm", -2.0), (" + 2*mm", 2.0), (" - mm", -1.0), (" + mm", 1.0)):
+        if expr.endswith(sep):
+            ref = expr[: -len(sep)].strip()
+            if ref not in values:
+                return None
+            return values[ref] + sign * mm
+    return None
+
+
+def apply_rules(case, trials, rules):
+    """Apply declarative converter-supplied affine rules, falling back to `choose`."""
     values = {t["control"]: t["original_mm"] for t in trials}
-
-    def matches(name, target):
-        return abs(values.get("Dimensions." + name, float("inf")) - target) < 0.001
-
     mm = case["mm"]
-    if (
-        case["control"] == "outer_diameter"
-        and matches("OuterDiameter", mm)
-        and "Dimensions.WallThickness" in values
-    ):
-        return ["Dimensions.OuterDiameter@1,Dimensions.WallThickness@0.5"]
-    if case["control"] == "radius" and matches("DomeRadius", mm):
-        return ["Dimensions.DomeRadius"]
-    if case["control"] == "depth":
-        if matches("FloorThickness", values.get("Dimensions.Thickness", 0) - mm):
-            return ["Dimensions.FloorThickness@-1"]
-        if matches("StationZ2Rise", mm) and "Dimensions.Thickness" in values:
-            return ["Dimensions.StationZ2Rise@1,Dimensions.Thickness@-1"]
-    if case["control"] == "wall":
-        if (
-            matches("Cutout1StartX", mm)
-            and matches("Cutout1StartY", mm)
-            and all(
-                matches("Cutout1" + k, values.get("Dimensions." + k, 0) - 2 * mm)
-                for k in ("Length", "Width")
-            )
-        ):
-            return [
-                "Dimensions.Cutout1StartX,Dimensions.Cutout1StartY,Dimensions.Cutout1Length@-2,Dimensions.Cutout1Width@-2"
-            ]
-        if (
-            matches("WallX1", mm)
-            and matches("FloorZ1", mm)
-            and matches("WallX2", values.get("Dimensions.Length", 0) - mm)
-        ):
-            return ["Dimensions.WallX1,Dimensions.FloorZ1,Dimensions.WallX2@-1"]
-        if all(matches(k, mm) for k in ["FloorZ1", "WebGapX1", "WebGapX2"]):
-            return ["Dimensions.FloorZ1,Dimensions.WebGapX1,Dimensions.WebGapX2"]
-        if (
-            matches("Boss1Width", mm)
-            and matches("Thickness", mm)
-            and "Dimensions.Boss1Height" in values
-        ):
-            return [
-                "Dimensions.Boss1Width,Dimensions.Thickness,Dimensions.Boss1Height@-1"
-            ]
-    if case["control"] == "fin_height" and matches(
-        "Thickness", mm + values.get("Dimensions.FloorZ1", -1)
-    ):
-        return ["Dimensions.Thickness@1"]
+    for rule in rules:
+        if rule.get("control") != case["control"]:
+            continue
+        if any(k not in values for k in rule.get("require_present", [])):
+            continue
+        ok = True
+        for name, target_expr in rule.get("require_value", {}).items():
+            target = _eval_target(target_expr, values, mm)
+            if target is None or name not in values or abs(values[name] - target) >= 0.001:
+                ok = False
+                break
+        if not ok:
+            continue
+        for name, target_expr in rule.get("require_expr", {}).items():
+            target = _eval_target(target_expr, values, mm)
+            if target is None or name not in values or abs(values[name] - target) >= 0.001:
+                ok = False
+                break
+        if ok:
+            return [rule["mapping"]]
     return choose(case, trials)
 
 
-def batch(pack, run, out, cad, jobs, fmt, affine=False):
+def load_rules(path):
+    data = b.read(path)
+    b.check(data.get("schema") == "rebuildcad-mapping/1", "Unsupported mapping schema")
+    return data["rules"], b.sha(path)
+
+
+def correspondence(case, trials, rules=None):
+    """Map a reference control using neutral discovery or supplied affine rules."""
+    if rules is not None:
+        return apply_rules(case, trials, rules)
+    return choose(case, trials)
+
+
+def batch(pack, run, out, cad, jobs, fmt, affine=False, mapping_rules=None):
     spec = b.validate(pack)
     data = b.read(run / "results.json")
     b.check(
@@ -88,6 +101,13 @@ def batch(pack, run, out, cad, jobs, fmt, affine=False):
         and fmt in data["settings"]["formats"],
         "Wrong run",
     )
+    rules, rules_sha = (None, None)
+    if mapping_rules is not None:
+        rules, rules_sha = load_rules(mapping_rules)
+    elif affine:
+        raise ValueError(
+            "--affine requires an explicit converter rule file via --mapping-rules"
+        )
     index = {r["case"]: r for r in data["rows"]}
     out.mkdir(parents=True)
 
@@ -102,8 +122,8 @@ def batch(pack, run, out, cad, jobs, fmt, affine=False):
             b.sha(model) == index[key]["artifacts"]["model.FCStd"],
             "Changed native output",
         )
-        controls = (correspondence if affine else choose)(
-            case, b.read(root / "native.json")["data"]["trials"]
+        controls = correspondence(
+            case, b.read(root / "native.json")["data"]["trials"], rules
         )
         if len(controls) != 1:
             return dict(result, status="unmapped")
@@ -129,7 +149,7 @@ def batch(pack, run, out, cad, jobs, fmt, affine=False):
 
     with ThreadPoolExecutor(jobs) as pool:
         rows = list(pool.map(one, spec["cases"]))
-    report(data, rows, out / "summary.json", affine)
+    report(data, rows, out / "summary.json", rules is not None, rules_sha)
 
 
 def collect(case, fmt, evidence):
@@ -141,10 +161,13 @@ def collect(case, fmt, evidence):
     status = "pass" if evidence["passed"] else "fail"
     if len(evidence["trials"]) != 2:
         status = "error"
+    ctrl = evidence["control"]
+    kind = "affine" if ("," in ctrl or "@" in ctrl) else "single_control"
     return dict(
         case=case["id"] + "-" + fmt,
         expected=case["control"],
-        control=evidence["control"],
+        control=ctrl,
+        mapping_kind=kind,
         status=status,
         trials=[
             dict(
@@ -158,21 +181,23 @@ def collect(case, fmt, evidence):
     )
 
 
-def report(data, rows, dest, affine=False):
-    from collections import Counter
-
+def report(data, rows, dest, affine=False, rules_sha=None):
     totals = Counter(r["status"] for r in rows)
-    print(totals)
-    b.write(
-        dest,
-        dict(
-            tool=data["tool"],
-            pack=data["settings"]["pack"],
-            track="assisted-affine/1" if affine else "assisted-length-mapping/1",
-            totals=totals,
-            rows=rows,
-        ),
+    by_kind = Counter(
+        r.get("mapping_kind", "unmapped") for r in rows if r["status"] == "pass"
     )
+    print(totals)
+    payload = dict(
+        tool=data["tool"],
+        pack=data["settings"]["pack"],
+        track="assisted-affine/1" if affine else "assisted-length-mapping/1",
+        totals=totals,
+        passed_by_mapping_kind=dict(by_kind),
+        rows=rows,
+    )
+    if rules_sha:
+        payload["mapping_rules_sha256"] = rules_sha
+    b.write(dest, payload)
 
 
 if __name__ == "__main__":
@@ -183,5 +208,15 @@ if __name__ == "__main__":
     p.add_argument("--jobs", type=int, default=1)
     p.add_argument("--format", default="stl")
     p.add_argument("--affine", action="store_true")
+    p.add_argument("--mapping-rules", type=lambda s: Path(s).resolve())
     a = p.parse_args()
-    batch(a.pack, a.run, a.out, a.cad_python, a.jobs, a.format, a.affine)
+    batch(
+        a.pack,
+        a.run,
+        a.out,
+        a.cad_python,
+        a.jobs,
+        a.format,
+        a.affine,
+        a.mapping_rules,
+    )

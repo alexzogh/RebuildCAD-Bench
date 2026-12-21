@@ -8,18 +8,27 @@ import bench
 import verify
 
 
-def build(paths, dest):
+def build(paths, dest, semantic_map=None):
     sets = []
+    semantic_map = dict(semantic_map or {})
+    index_file = bench.HERE / "docs/semantic_index.json"
+    default_index = bench.read(index_file) if index_file.is_file() else {}
     for path in paths:
         data = verify.audit(path)
         evidence = {}
         semantic_track = None
-        reports = {
-            "stepsculpt-mechanical100.json": "mechanical100-semantic.json",
-            "stepsculpt-eket-100.json": "affine100-eket.json",
-        }
-        if path.resolve().parent == bench.HERE / "examples" and path.name in reports:
-            extra = bench.read(bench.HERE / "docs" / reports[path.name])
+        extra_path = semantic_map.get(path.name)
+        if extra_path is None:
+            sidecar = path.with_suffix(".semantic.json")
+            if sidecar.is_file():
+                extra_path = sidecar
+            elif (
+                path.resolve().parent == bench.HERE / "examples"
+                and path.name in default_index
+            ):
+                extra_path = bench.HERE / "docs" / default_index[path.name]
+        if extra_path is not None and Path(extra_path).is_file():
+            extra = bench.read(Path(extra_path))
             semantic_track = extra["track"]
             bench.check(
                 extra["pack"] == data["settings"]["pack"]

@@ -12,21 +12,31 @@ from mechanical import design
 
 
 def helix(edge):
-    """Detect constant-pitch Z helices on spline edges (a thread cue)."""
+    """Detect constant-pitch helices on spline edges in arbitrary 3D orientation."""
     if edge.Length < 0.1 or "Spline" not in type(edge.Curve).__name__:
         return False
     np = c.np
     pts = np.array([list(v) for v in edge.discretize(Number=49)])
-    x, y, z = pts.T
-    if np.ptp(z) < 0.1 or min(np.ptp(x), np.ptp(y)) < 0.1:
-        return False
-    cx, cy, _ = np.linalg.lstsq(
-        np.column_stack((2 * x, 2 * y, np.ones_like(x))), x * x + y * y, rcond=None
-    )[0]
-    theta = np.unwrap(np.arctan2(y - cy, x - cx))
-    if abs(theta[-1] - theta[0]) < 6.2 or np.ptp(np.hypot(x - cx, y - cy)) > 0.02:
-        return False
-    return bool(np.max(np.abs(np.polyval(np.polyfit(theta, z, 1), theta) - z)) < 0.02)
+    centered = pts - pts.mean(axis=0)
+    _, _, vh = np.linalg.svd(centered, full_matrices=False)
+    # Try the three principal axes (handles both tall and shallow helical coils).
+    for axis_idx in (0, 2, 1):
+        z_ax = vh[axis_idx]
+        other = [vh[k] for k in range(3) if k != axis_idx]
+        x = centered @ other[0]
+        y = centered @ other[1]
+        z = centered @ z_ax
+        if np.ptp(z) < 0.1 or min(np.ptp(x), np.ptp(y)) < 0.1:
+            continue
+        cx, cy, _ = np.linalg.lstsq(
+            np.column_stack((2 * x, 2 * y, np.ones_like(x))), x * x + y * y, rcond=None
+        )[0]
+        theta = np.unwrap(np.arctan2(y - cy, x - cx))
+        if abs(theta[-1] - theta[0]) < 6.2 or np.ptp(np.hypot(x - cx, y - cy)) > 0.02:
+            continue
+        if float(np.max(np.abs(np.polyval(np.polyfit(theta, z, 1), theta) - z))) < 0.02:
+            return True
+    return False
 
 
 def features(shape):
@@ -60,23 +70,51 @@ def features(shape):
             counts[kind.lower()] += 1
     counts["equal_bore_groups"] = sum(n >= 2 for n in bores.values())
     counts["helical_edges"] = sum(helix(e) for e in shape.Edges)
-    z = shape.BoundBox
+    np = c.np
+    all_verts = np.array([list(v.Point) for v in shape.Vertexes]) if shape.Vertexes else np.zeros((0, 3))
     for f in shape.Faces:
+        if type(f.Surface).__name__ != "Plane" or len(f.OuterWire.Edges) < 4 or not len(all_verts):
+            continue
+        n = f.normalAt(0, 0)
+        n_vec = np.array([n.x, n.y, n.z], dtype=float)
+        norm = float(np.linalg.norm(n_vec))
+        if norm < 1e-9:
+            continue
+        n_vec /= norm
+        f_verts = np.array([list(v.Point) for v in f.Vertexes])
+        if not len(f_verts):
+            continue
+        # Project solid and face vertices onto the face's outward normal.
+        solid_h = all_verts @ n_vec
+        face_h = float(np.mean(f_verts @ n_vec))
+        if face_h >= float(solid_h.max()) - 0.01:
+            continue
+        # Build orthonormal in-plane basis (u, v) aligned with the face's own edge
+        # so recessed-floor detection is rotation-invariant without misclassifying walls.
+        u_vec = None
+        for edge in f.OuterWire.Edges:
+            ev = [v.Point for v in edge.Vertexes]
+            if len(ev) >= 2:
+                d = np.array([ev[1].x - ev[0].x, ev[1].y - ev[0].y, ev[1].z - ev[0].z], dtype=float)
+                d = d - float(np.dot(d, n_vec)) * n_vec
+                dn = float(np.linalg.norm(d))
+                if dn > 1e-6:
+                    u_vec = d / dn
+                    break
+        if u_vec is None:
+            ref_vec = np.array([1.0, 0.0, 0.0]) if abs(n_vec[0]) < 0.8 else np.array([0.0, 1.0, 0.0])
+            u_vec = np.cross(n_vec, ref_vec)
+            u_vec /= np.linalg.norm(u_vec)
+        v_vec = np.cross(n_vec, u_vec)
+        su, sv = all_verts @ u_vec, all_verts @ v_vec
+        fu, fv = f_verts @ u_vec, f_verts @ v_vec
         if (
-            type(f.Surface).__name__ == "Plane"
-            and f.normalAt(0, 0).z > 0.999
-            and f.BoundBox.ZMax < z.ZMax - 0.01
-            and len(f.OuterWire.Edges) >= 4
+            float(fu.min()) > float(su.min()) + 0.01
+            and float(fu.max()) < float(su.max()) - 0.01
+            and float(fv.min()) > float(sv.min()) + 0.01
+            and float(fv.max()) < float(sv.max()) - 0.01
         ):
-            # Recess floor has raised material beyond all four sides.
-            a = f.BoundBox
-            if (
-                a.XMin > z.XMin + 0.01
-                and a.XMax < z.XMax - 0.01
-                and a.YMin > z.YMin + 0.01
-                and a.YMax < z.YMax - 0.01
-            ):
-                counts["pocket_floor"] += 1
+            counts["pocket_floor"] += 1
     return +counts
 
 

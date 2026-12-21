@@ -1,0 +1,64 @@
+{
+  "schema": "rebuildcad-mapping/1",
+  "converter": "StepSculpt",
+  "note": "Converter-supplied assisted affine correspondence rules. Kept outside core benchmark logic so the evaluator remains converter-neutral.",
+  "rules": [
+    {
+      "control": "outer_diameter",
+      "require_value": {"Dimensions.OuterDiameter": "mm"},
+      "require_present": ["Dimensions.WallThickness"],
+      "mapping": "Dimensions.OuterDiameter@1,Dimensions.WallThickness@0.5"
+    },
+    {
+      "control": "radius",
+      "require_value": {"Dimensions.DomeRadius": "mm"},
+      "mapping": "Dimensions.DomeRadius"
+    },
+    {
+      "control": "depth",
+      "require_expr": {"Dimensions.FloorThickness": "Dimensions.Thickness - mm"},
+      "mapping": "Dimensions.FloorThickness@-1"
+    },
+    {
+      "control": "depth",
+      "require_value": {"Dimensions.StationZ2Rise": "mm"},
+      "require_present": ["Dimensions.Thickness"],
+      "mapping": "Dimensions.StationZ2Rise@1,Dimensions.Thickness@-1"
+    },
+    {
+      "control": "wall",
+      "require_value": {"Dimensions.Cutout1StartX": "mm", "Dimensions.Cutout1StartY": "mm"},
+      "require_expr": {
+        "Dimensions.Cutout1Length": "Dimensions.Length - 2*mm",
+        "Dimensions.Cutout1Width": "Dimensions.Width - 2*mm"
+      },
+      "mapping": "Dimensions.Cutout1StartX,Dimensions.Cutout1StartY,Dimensions.Cutout1Length@-2,Dimensions.Cutout1Width@-2"
+    },
+    {
+      "control": "wall",
+      "require_value": {"Dimensions.WallX1": "mm", "Dimensions.FloorZ1": "mm"},
+      "require_expr": {"Dimensions.WallX2": "Dimensions.Length - mm"},
+      "mapping": "Dimensions.WallX1,Dimensions.FloorZ1,Dimensions.WallX2@-1"
+    },
+    {
+      "control": "wall",
+      "require_value": {
+        "Dimensions.FloorZ1": "mm",
+        "Dimensions.WebGapX1": "mm",
+        "Dimensions.WebGapX2": "mm"
+      },
+      "mapping": "Dimensions.FloorZ1,Dimensions.WebGapX1,Dimensions.WebGapX2"
+    },
+    {
+      "control": "wall",
+      "require_value": {"Dimensions.Boss1Width": "mm", "Dimensions.Thickness": "mm"},
+      "require_present": ["Dimensions.Boss1Height"],
+      "mapping": "Dimensions.Boss1Width,Dimensions.Thickness,Dimensions.Boss1Height@-1"
+    },
+    {
+      "control": "fin_height",
+      "require_expr": {"Dimensions.Thickness": "Dimensions.FloorZ1 + mm"},
+      "mapping": "Dimensions.Thickness@1"
+    }
+  ]
+}
